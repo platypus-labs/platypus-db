@@ -428,10 +428,19 @@
   margin: 0 0 0 -14px;
 }
 
+/* The box of the mascot's canvas: a holiday hat (SeasonHat) sits on it as on the progress bar. */
 .welcome-mascot {
+  position: relative;
   display: block;
+  flex: none;
   width: 128px;
   height: 128px;
+}
+
+.welcome-mascot img {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 /* shortcut: the wordmark is cut out of the 1600×400 banner (x 500–1400, y 120–300) shown at

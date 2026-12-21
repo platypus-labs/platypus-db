@@ -2,6 +2,8 @@
 // something useful while the wait lasts. Without `value` and `max` it walks back and forth.
 import { useEffect, useRef, useState } from "react";
 import { t } from "../i18n";
+import { type Season, seasonOf } from "../season";
+import { SeasonHat } from "./SeasonHat";
 import arm from "../assets/brand/parts/arm.png";
 import body from "../assets/brand/parts/body.png";
 import bottom from "../assets/brand/parts/bottom.png";
@@ -13,9 +15,21 @@ import tail from "../assets/brand/parts/tail.png";
 /** How long each tip stays up. */
 const TIP_SECONDS = 6;
 
-function tips(says: string[]): string[] {
+function greeting(season: Season): string {
+  const greetings: Record<Season, string> = {
+    newyear: t("Happy New Year! May your queries be fast."),
+    christmas: t("Merry Christmas from the platypus!"),
+    carnival: t("At Carnival any prank goes, except DROP TABLE."),
+    easter: t("Happy Easter! The platypus lays eggs too, you know."),
+    halloween: t("Happy Halloween! Nothing is scarier than a DELETE without WHERE."),
+  };
+  return greetings[season];
+}
+
+function tips(says: string[], season: Season | null): string[] {
   return [
     ...says,
+    ...(season ? [greeting(season)] : []),
     t("Drivers are downloaded once and shared by every connection of that database."),
     t("The command palette finds any action by its name."),
     t("Ctrl+Enter runs the statement under the cursor."),
@@ -59,7 +73,7 @@ function useHat(enabled: boolean): Hat {
 
 /** The mascot in the parts of docs/brand/parts, stacked back to front on one canvas: the
  *  feet step, the rest bobs, the tail wags and the arm swings (platypus-progress.css). */
-function Platypus() {
+function Platypus({ season }: { season: Season | null }) {
   const layer = (name: string, src: string) => <img className={`platypus-part platypus-${name}`} src={src} alt="" draggable={false} />;
   return (
     <span className="platypus-sprite" aria-hidden="true">
@@ -72,13 +86,17 @@ function Platypus() {
           {layer("body", body)}
           <span className="platypus-headwrap">
             {layer("head", head)}
-            <svg className="platypus-hat" viewBox="0 0 64 44" aria-hidden="true" focusable="false">
-              <ellipse className="hat-brim" cx="32" cy="36" rx="31" ry="6.5" />
-              <path className="hat-crown" d="M13 36 C11.5 23 14 12 21 8.5 C26 6 38 6 43 8.5 C50 12 52.5 23 51 36 Z" />
-              <path className="hat-band" d="M12.4 31 Q32 37.5 51.6 31 L51.2 36 Q32 41.5 12.8 36 Z" />
-              <path className="hat-dent" d="M22 9.5 Q32 14.5 42 9.5" />
-              <path className="hat-light" d="M17.5 30 C16.5 22 18 14 22.5 11" />
-            </svg>
+            {season ? (
+              <SeasonHat season={season} />
+            ) : (
+              <svg className="platypus-hat" viewBox="0 0 64 44" aria-hidden="true" focusable="false">
+                <ellipse className="hat-brim" cx="32" cy="36" rx="31" ry="6.5" />
+                <path className="hat-crown" d="M13 36 C11.5 23 14 12 21 8.5 C26 6 38 6 43 8.5 C50 12 52.5 23 51 36 Z" />
+                <path className="hat-band" d="M12.4 31 Q32 37.5 51.6 31 L51.2 36 Q32 41.5 12.8 36 Z" />
+                <path className="hat-dent" d="M22 9.5 Q32 14.5 42 9.5" />
+                <path className="hat-light" d="M17.5 30 C16.5 22 18 14 22.5 11" />
+              </svg>
+            )}
           </span>
           {layer("arm", arm)}
         </span>
@@ -102,7 +120,9 @@ export function PlatypusProgress({ value, max, label, compact = false, says = []
   const known = max != null && max > 0 && value !== undefined;
   const fraction = known ? Math.min(1, Math.max(0, value / max)) : 0;
   const [tip, setTip] = useState(0);
-  const hat = useHat(!compact);
+  // On a holiday its hat stays on for the whole wait, instead of coming and going.
+  const [season] = useState(() => seasonOf(new Date()));
+  const hat = useHat(!compact && !season);
 
   useEffect(() => {
     if (compact) return;
@@ -110,7 +130,7 @@ export function PlatypusProgress({ value, max, label, compact = false, says = []
     return () => clearInterval(timer);
   }, [compact]);
 
-  const all = compact ? [] : tips(says);
+  const all = compact ? [] : tips(says, season);
   return (
     <div
       className={`platypus-progress${compact ? " compact" : ""}${known ? "" : " indeterminate"}${known && fraction >= 1 ? " done" : ""}`}
@@ -138,7 +158,7 @@ export function PlatypusProgress({ value, max, label, compact = false, says = []
           <span className="platypus-notes" aria-hidden="true">
             ♪ ♫
           </span>
-          <Platypus />
+          <Platypus season={season} />
         </div>
       </div>
     </div>

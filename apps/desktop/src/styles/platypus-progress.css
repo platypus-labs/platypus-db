@@ -108,6 +108,11 @@
   transform-origin: 50% 85%;
 }
 
+/* A holiday hat (SeasonHat) stays on, with or without motion. */
+.platypus-hat.season-hat {
+  display: block;
+}
+
 .hat-brim {
   fill: #7d4d24;
   stroke: #3d2410;

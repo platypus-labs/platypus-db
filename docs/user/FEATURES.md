@@ -891,6 +891,10 @@ through the MCP server.
 - **Icons and animations**: the icon family of the whole app, Lucide, Tabler or Phosphor (the
   databases' logos stay); short animations as panels, dialogs, menus and tabs open, never on
   the data: like the system (its "reduce motion"), on, reduced to short fades, or off.
+- **Holidays**: on the welcome screen and on the progress bars the platypus wears a hat for the
+  season, and wishes it among the tips: Christmas (8 December to 6 January), New Year (31
+  December and 1 January), Carnival (the two weeks up to Shrove Tuesday), Easter (Palm Sunday
+  to Easter Monday) and Halloween (24 October to 1 November).
 - **Theme files** (Settings → Themes): Export saves the theme in use, with your custom colors,
   as JSON (`{"platypus_theme": 1, "name", "light": {…}, "dark": {…}}`, both variants for
   System); Import previews a file's theme, lists the keys and colors it skips, and applies it

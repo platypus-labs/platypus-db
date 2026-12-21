@@ -3,10 +3,12 @@ import { open } from "@tauri-apps/plugin-dialog";
 import { shortcutLabel, useActions } from "../actions";
 import { api, DATA_FILE_EXTENSIONS, type SavedConnection, toCommandError } from "../api";
 import { DriverIcon } from "../components/DriverPicker";
+import { SeasonHat } from "../components/SeasonHat";
 import { typeBadge } from "../connections";
 import bannerOnDark from "../assets/brand/platypus-db-on-dark.png";
 import bannerOnLight from "../assets/brand/platypus-db-on-light.png";
 import mascot from "../assets/brand/platypus-mascot.png";
+import { seasonOf } from "../season";
 import { Icon } from "../ui/Icon";
 import { language, t } from "../i18n";
 import { openScriptFile } from "../scripts/scripts";
@@ -106,6 +108,7 @@ export async function pickDataFile(): Promise<string | null> {
 /** What the workspace shows with no tab open. */
 export function Welcome({ empty, version, onNew, onImport, onExport, onOpenFile, onSample, onError, connections, onOpenConnection }: Props) {
   const [sampleBusy, setSampleBusy] = useState(false);
+  const [season] = useState(() => seasonOf(new Date()));
   const recent = useRecent(connections);
   const scripts = useRecentScripts(connections);
   async function pickFile() {
@@ -122,7 +125,10 @@ export function Welcome({ empty, version, onNew, onImport, onExport, onOpenFile,
     <div className="welcome">
       <div className="welcome-intro">
         <h1 className="welcome-brand">
-          <img className="welcome-mascot" src={mascot} alt="" />
+          <span className="welcome-mascot">
+            <img src={mascot} alt="" />
+            {season && <SeasonHat season={season} />}
+          </span>
           {/* The wordmark of the banner, without its head: the whole platypus stands beside it. */}
           <span className="wordmark banner-on-light" role="img" aria-label="PlatypusDB" style={{ backgroundImage: `url(${bannerOnLight})` }} />
           <span className="wordmark banner-on-dark" role="img" aria-label="PlatypusDB" style={{ backgroundImage: `url(${bannerOnDark})` }} />
