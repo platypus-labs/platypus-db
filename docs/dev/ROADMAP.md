@@ -1133,7 +1133,7 @@ Le istruzioni di init di una connessione arrivate dal file condiviso non girano 
 letto quel testo: al collegamento un dialogo mostra l'SQL (sola lettura) e chiede se eseguirlo
 (`platypus-sync/src/init_approval.rs`, `check_init` in `commands/connections.rs`); l'approvazione resta
 solo su questa macchina (impostazione `shared.init_approved.<id>`, hash del testo) e un testo cambiato
-chiede di nuovo, mentre quello scritto dall'utente in locale non chiede mai. Scenari E2E scritti ma non eseguiti (vedi "Correzioni aperte").
+chiede di nuovo, mentre quello scritto dall'utente in locale non chiede mai. Scenari E2E verificati su Windows.
 
 | Funzionalità | Prio | Origine |
 |---|---|---|
