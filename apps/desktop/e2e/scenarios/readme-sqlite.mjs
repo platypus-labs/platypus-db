@@ -185,6 +185,8 @@ export async function prepare(page) {
   await page.eval(`window.__e2eBeforeReload = true; location.reload()`);
   await page.waitFor(`window.__e2eBeforeReload === undefined && document.querySelector('.tree-row') !== null`, 30_000);
   await page.eval(STEADY_CURSORS);
+  // The pictures stay for the whole year: the platypus without its holiday hat.
+  await page.eval(`document.head.append(Object.assign(document.createElement('style'), { textContent: '.platypus-hat.season-hat { display: none }' }))`);
   await wide(page);
   await page.waitFor(`document.fonts.status === 'loaded'`);
 }
