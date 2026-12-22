@@ -6,10 +6,25 @@ All notable changes to PlatypusDB are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.6.14] - 2026-12-22
+
 ### Added
 
+- **Holiday hats**: on the welcome screen and on the progress bars the platypus wears a hat for
+  Christmas, New Year, Carnival, Easter and Halloween, by the date of the computer, with a greeting
+  among its tips.
 - **The user guide in German, Spanish, French, Portuguese and Chinese**: all 25 pages, shown in the
   Help dialog in the app's language and published on the site next to the Italian ones.
+
+### Changed
+
+- **"Agents" are now "AI assistants"** in the interface, the guide and the site, in every language:
+  Settings › AI assistants, AI assistant access in a connection's form. Settings, connections and
+  the MCP server work as before.
+
+### Security
+
+- `cookie` 0.18.3, and `vite` 8.4.5 for those who run the development server.
 
 ## [0.6.13] - 2026-11-25
 
@@ -664,7 +679,8 @@ First release: a desktop SQL client for PostgreSQL, MySQL, MariaDB and SQLite.
 - Dark and light themes, installers for Windows, macOS and Linux, and automatic updates.
 - `platypus` CLI to run queries from the terminal.
 
-[Unreleased]: https://github.com/platypus-labs/platypus-db/compare/v0.6.13...HEAD
+[Unreleased]: https://github.com/platypus-labs/platypus-db/compare/v0.6.14...HEAD
+[0.6.14]: https://github.com/platypus-labs/platypus-db/compare/v0.6.13...v0.6.14
 [0.6.13]: https://github.com/platypus-labs/platypus-db/compare/v0.6.12...v0.6.13
 [0.6.12]: https://github.com/platypus-labs/platypus-db/compare/v0.6.10...v0.6.12
 [0.6.10]: https://github.com/platypus-labs/platypus-db/compare/v0.6.9...v0.6.10
