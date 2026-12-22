@@ -1,14 +1,14 @@
 [← User guide](README.md)
 
-# Use PlatypusDB from an agent
+# Use PlatypusDB from an AI assistant
 
 Claude Code, Codex, Cursor and other MCP clients can use your saved connections through
 PlatypusDB's MCP server. This page is the short path; every tool, limit and setting is in the
 reference, [AGENTS.md](../AGENTS.md).
 
-## Connect an agent
+## Connect an AI assistant
 
-1. Open Settings (`Ctrl+,`) › **Agents** › **Setup**.
+1. Open Settings (`Ctrl+,`) › **AI assistants** › **Setup**.
 2. Find your client in the list (Claude Desktop, Claude Code, Codex, Cursor, Windsurf,
    Antigravity, Gemini CLI). Click **Install**: the app asks, saves a copy of the client's file
    beside it, and writes the server in it. For a client not listed, copy the entry by hand from the
@@ -18,10 +18,10 @@ reference, [AGENTS.md](../AGENTS.md).
 
 ## Choose what each connection allows
 
-![Settings, Agents, the Security page](../../screenshots/guide/agents-security.png)
+![Settings, AI assistants, the Security page](../../screenshots/guide/agents-security.png)
 
-1. Settings › **Agents** › **Security** lists your connections. A connection's own form has the
-   same choice, under **Agents** on its **Appearance and safety** page.
+1. Settings › **AI assistants** › **Security** lists your connections. A connection's own form has the
+   same choice, under **AI assistants** on its **Appearance and safety** page.
 2. Choose **Off**, **Read only** (the default) or **Read and write**.
 
 Production and read-only connections are never more than read only: the panel says "Not available:
@@ -30,35 +30,35 @@ project starts with **Off** on your computer.
 
 ## Limits and masking
 
-- In **Security**, **Limits for agents** caps, per connection, the rows, bytes and seconds of a
+- In **Security**, **Limits for AI assistants** caps, per connection, the rows, bytes and seconds of a
   result or statement, the calls per minute, and the estimated rows or plan cost of a read, above
   which the read is refused with its plan. Empty means no limit beyond the fixed caps.
-- Sensitive columns read as `••••••` for agents, as in the grid while masking. Tick **Show agents
+- Sensitive columns read as `••••••` for AI assistants, as in the grid while masking. Tick **Show AI assistants
   the values of sensitive columns** on a connection to show them. See [Safety](safety.md).
 
 ## Changes wait for you
 
-On a **Read and write** connection, each change an agent wants to run opens a dialog in the app
-with the statement, in the editor's colors and laid out on SQL databases (**Show it as the agent
+On a **Read and write** connection, each change an AI assistant wants to run opens a dialog in the app
+with the statement, in the editor's colors and laid out on SQL databases (**Show it as the AI assistant
 sent it** shows the text that runs, to the letter), the rows the database expects it to change and
 its plan. Click **Refuse** (the
-agent reads your reason), **Allow once**, or **Allow for this session**. After five minutes
+AI assistant reads your reason), **Allow once**, or **Allow for this session**. After five minutes
 without an answer it is refused, and with the app closed the changes are refused.
-Settings › **Safety** › **Ask before agents change data** turns the questions off.
+Settings › **Safety** › **Ask before AI assistants change data** turns the questions off.
 
-An agent can also propose, without running anything:
+An AI assistant can also propose, without running anything:
 
 - SQL with `propose_sql`: it opens in a new editor tab, for you to read and run.
 - Rows to insert, update or delete with `propose_edits`: the table opens in its data viewer with
   them as pending changes, for you to save or discard (see [Edit data](edit-data.md)).
 
-## See what agents did
+## See what AI assistants did
 
-Settings › **Agents** › **Activity** lists every tool call by session, with a filter and **Export
-CSV**. Their queries are in the history under the agent's name.
+Settings › **AI assistants** › **Activity** lists every tool call by session, with a filter and **Export
+CSV**. Their queries are in the history under the AI assistant's name.
 
-Above the list, **Summary per agent and session** (folded until you open it) adds up the calls the
-filters select: one row per agent and, under it, one per session, with the period, the calls, the
+Above the list, **Summary per AI assistant and session** (folded until you open it) adds up the calls the
+filters select: one row per AI assistant and, under it, one per session, with the period, the calls, the
 tables read, the rows returned, the changes allowed, the changes refused and the errors.
 **Export Markdown** and **Export HTML** save it as a document to share; the HTML is one file with
 no script and nothing loaded from outside.
@@ -79,4 +79,4 @@ no script and nothing loaded from outside.
 
 ## When it does not work
 
-See [Troubleshooting](troubleshooting.md#an-agent-does-not-see-a-connection).
+See [Troubleshooting](troubleshooting.md#an-ai-assistant-does-not-see-a-connection).

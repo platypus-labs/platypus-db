@@ -34,7 +34,7 @@ const PANELS: {
   { title: msg("Themes"), keywords: "theme import export JSON colors appearance file", render: () => <ThemesPanel /> },
   { title: msg("Master password"), keywords: "password encryption credentials keyring", render: () => <MasterPasswordPanel /> },
   { title: msg("Sync"), keywords: "synchronize encrypted folder cloud passphrase backup computers devices share", render: () => <SyncPanel /> },
-  { title: msg("Agents"), keywords: "MCP AI assistant", render: () => <AgentsPanel /> },
+  { title: msg("AI assistants"), keywords: "MCP AI assistant", render: () => <AgentsPanel /> },
   { title: msg("Drivers"), keywords: "ODBC ADBC Oracle Instant Client download", render: () => <DriversPanel /> },
   {
     title: msg("Plugins"),
@@ -67,7 +67,7 @@ const PANELS: {
 const NAV_GROUPS: { label: string; pages: string[] }[] = [
   { label: msg("Interface"), pages: ["Appearance", "Navigator", "SQL editor", "Results", "Toolbar", "Tabs", "Themes", "Keyboard shortcuts"] },
   { label: msg("Data and safety"), pages: ["Safety", "Connections", "Performance", "Master password", "Sync", "Driver updates"] },
-  { label: msg("Tools"), pages: ["Agents", "Drivers", "Plugins", "Plugin catalog", "Diagnostics"] },
+  { label: msg("Tools"), pages: ["AI assistants", "Drivers", "Plugins", "Plugin catalog", "Diagnostics"] },
 ];
 
 /** The icon and one line about each page, shown above its content. */
@@ -85,7 +85,7 @@ const PAGE_HEAD: Record<string, { icon: IconName; about: string }> = {
   "Themes": { icon: "theme", about: msg("Import and export the color themes.") },
   "Master password": { icon: "key", about: msg("Protects saved passwords with one password of yours.") },
   "Sync": { icon: "refresh", about: msg("Keep your settings and connections in step across computers.") },
-  "Agents": { icon: "agent", about: msg("Connect assistants and tools that work with your databases.") },
+  "AI assistants": { icon: "agent", about: msg("Connect assistants and tools that work with your databases.") },
   "Drivers": { icon: "database", about: msg("Database drivers installed and available to download.") },
   "Plugins": { icon: "extension", about: msg("Add-ons that extend PlatypusDB.") },
   "Plugin catalog": { icon: "download", about: msg("Plugins from an index you choose, checked before they install.") },
@@ -163,7 +163,7 @@ function moveTab(
 }
 
 /** The guide page (a key of help/pages.ts) that explains each Settings page that has one. */
-const GUIDE_PAGE: Record<string, string> = { Agents: "agents", Safety: "safety" };
+const GUIDE_PAGE: Record<string, string> = { "AI assistants": "agents", Safety: "safety" };
 
 function PageHeader({ page }: { page: string }) {
   const head = PAGE_HEAD[page];

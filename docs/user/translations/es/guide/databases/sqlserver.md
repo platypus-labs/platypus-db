@@ -1,4 +1,4 @@
-<!-- source: 3830a0c639a7 -->
+<!-- source: d9992bf698b5 -->
 [← Bases de datos](README.md)
 
 # SQL Server y Azure SQL
@@ -74,11 +74,11 @@ Navegar necesita lo que el inicio de sesión puede ver. Las pestañas de adminis
   dejan fuera de una comparación.
 - El modo terminal ejecuta `sqlcmd`, si está en el PATH.
 
-## Agentes
+## Asistentes de IA
 
-En SQL Server, solo la comprobación de la sentencia impide las escrituras a los agentes de solo
-lectura (sin sesión de solo lectura en el servidor); la transacción de un agente se revierte.
-`server_activity` y `top_queries` funcionan. Consulta [Agentes y la CLI](../../../../AGENTS.md).
+En SQL Server, solo la comprobación de la sentencia impide las escrituras a los asistentes de IA de solo
+lectura (sin sesión de solo lectura en el servidor); la transacción de un asistente de IA se revierte.
+`server_activity` y `top_queries` funcionan. Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

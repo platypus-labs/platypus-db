@@ -1,4 +1,4 @@
-<!-- source: 6fd0f54f48e3 -->
+<!-- source: 7212f6a3978a -->
 [← Database](README.md)
 
 # Snowflake, BigQuery, Databricks, Trino e altri driver ADBC
@@ -74,12 +74,12 @@ colonne con la chiamata dei metadati di ADBC.
   modifiche.
 - La modalità terminale non è disponibile.
 
-## Agenti
+## Assistenti AI
 
 `run_query`, `sample_rows` e gli altri strumenti funzionano, nei limiti dei controlli. Senza una
-sessione in sola lettura lato server, gli agenti in sola lettura si affidano al solo controllo delle
+sessione in sola lettura lato server, gli assistenti AI in sola lettura si affidano al solo controllo delle
 istruzioni. Le istruzioni che agiscono al di fuori di esso vengono chieste prima di girare: `query()`
-di Trino e le funzioni `SYSTEM$` di Snowflake. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+di Trino e le funzioni `SYSTEM$` di Snowflake. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

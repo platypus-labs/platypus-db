@@ -1,4 +1,4 @@
-<!-- source: fd0bf4386fb3 -->
+<!-- source: 1301dd2321c0 -->
 [← Database](README.md)
 
 # Oracle
@@ -62,11 +62,11 @@ abbandona la sessione (la sua transazione viene annullata e si apre una nuova co
 - Niente schede sessioni, lock, dashboard, istruzioni, utenti o parametri.
 - La modalità terminale non è disponibile.
 
-## Agenti
+## Assistenti AI
 
-Gli agenti in sola lettura si affidano solo al controllo delle istruzioni: qui Oracle non ha una
+Gli assistenti AI in sola lettura si affidano solo al controllo delle istruzioni: qui Oracle non ha una
 sessione in sola lettura lato server. Un'istruzione che chiama un package Oracle, come `UTL_HTTP`,
-viene chiesta prima dell'esecuzione, come una modifica. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+viene chiesta prima dell'esecuzione, come una modifica. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

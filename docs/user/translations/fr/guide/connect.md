@@ -1,4 +1,4 @@
-<!-- source: 284fda1cc34a -->
+<!-- source: 4a7f4bdec235 -->
 [← Guide utilisateur](README.md)
 
 # Se connecter à une base de données
@@ -26,7 +26,7 @@ point après le nom d'une page indique qu'elle contient des réglages.
 - **Général** : hôte, port, utilisateur, base de données et origine du mot de passe (voir plus bas).
 - **Apparence et sécurité** : l'environnement (Développement, Test ou Production), une couleur, la
   case **Lecture seule (refuse les modifications de données)**, les cases qui bloquent les exports et la
-  modification des données, et l'accès des agents. Voir [Sécurité](safety.md) et [Agents](agents.md).
+  modification des données, et l'accès des assistants IA. Voir [Sécurité](safety.md) et [Assistants IA](agents.md).
 - **Réseau** : tunnel SSH, mode SSL et certificats, proxy, redirection de port et commandes autour de la
   connexion.
 - **Initialisation** : un fichier de variables, un schéma ou un fuseau horaire par défaut, et des instructions
@@ -40,7 +40,7 @@ Dans **Général**, le mot de passe vient de l'une de ces sources :
   serveur pour lequel il a été enregistré : si vous changez l'hôte, le port ou les serveurs SSH
   intermédiaires, l'application vous demande de saisir le mot de passe pour ce test. Une autre base de
   données du même serveur PostgreSQL ou MySQL n'est pas un autre serveur.
-- **Demander à chaque fois** : saisi à chaque connexion. Les agents ne peuvent pas ouvrir une telle
+- **Demander à chaque fois** : saisi à chaque connexion. Les assistants IA ne peuvent pas ouvrir une telle
   connexion.
 - **Fichier .pgpass** (PostgreSQL uniquement ; l'hôte, le port, la base de données et l'utilisateur de
   la connexion choisissent la ligne, comme le fait libpq).
@@ -74,8 +74,8 @@ Un mot de passe principal garde les mots de passe enregistrés dans un fichier c
 3. Pour revenir au trousseau, cliquez sur **Désactiver…** sur la même page. **Verrouiller maintenant**
    verrouille aussitôt.
 
-Il est impossible de le récupérer : sans lui, les mots de passe enregistrés sont perdus. Les agents ne peuvent
-pas le saisir (voir [Dépannage](troubleshooting.md#un-agent-ne-voit-pas-une-connexion)).
+Il est impossible de le récupérer : sans lui, les mots de passe enregistrés sont perdus. Les assistants IA ne peuvent
+pas le saisir (voir [Dépannage](troubleshooting.md#un-assistant-ia-ne-voit-pas-une-connexion)).
 
 ## TLS
 

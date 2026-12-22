@@ -39,9 +39,9 @@ export function AgentLimitFields({
   };
   return (
     <fieldset className="agent-limits" data-field="agent_limits">
-      <legend>{t("Limits for agents")}</legend>
+      <legend>{t("Limits for AI assistants")}</legend>
       <p className="muted small">
-        {t("Empty means no limit beyond the fixed cap. A limit only tightens: an agent that asks for more gets the connection's maximum.")}
+        {t("Empty means no limit beyond the fixed cap. A limit only tightens: an AI assistant that asks for more gets the connection's maximum.")}
       </p>
       {FIELDS.map((f) => {
         const invalid = parseLimit(draft[f.key] ?? "") === null;

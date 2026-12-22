@@ -1,4 +1,4 @@
-<!-- source: 3830a0c639a7 -->
+<!-- source: d9992bf698b5 -->
 [← Database](README.md)
 
 # SQL Server e Azure SQL
@@ -72,11 +72,11 @@ La navigazione richiede ciò che il login può vedere. Le schede di amministrazi
   fuori da un confronto.
 - La modalità terminale esegue `sqlcmd`, se è nel PATH.
 
-## Agenti
+## Assistenti AI
 
-Su SQL Server il solo controllo delle istruzioni blocca le scritture degli agenti in sola lettura
-(nessuna sessione in sola lettura lato server); la transazione di un agente viene annullata.
-`server_activity` e `top_queries` funzionano. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+Su SQL Server il solo controllo delle istruzioni blocca le scritture degli assistenti AI in sola lettura
+(nessuna sessione in sola lettura lato server); la transazione di un assistente AI viene annullata.
+`server_activity` e `top_queries` funzionano. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

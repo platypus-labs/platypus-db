@@ -16,9 +16,9 @@ import { enqueue, settle, type Verdict, type Waiting, type WriteRequest } from "
 defineSetting<boolean>({
   key: "agents.confirm_writes",
   section: "Safety",
-  label: msg("Ask before agents change data"),
+  label: msg("Ask before AI assistants change data"),
   description: msg(
-    "On connections agents may change, each change waits for your answer in PlatypusDB, with its estimated rows and plan. Without the app open, agents' changes are refused.",
+    "On connections AI assistants may change, each change waits for your answer in PlatypusDB, with its estimated rows and plan. Without the app open, AI assistants' changes are refused.",
   ),
   default: true,
   control: { type: "boolean" },

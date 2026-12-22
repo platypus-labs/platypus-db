@@ -101,7 +101,7 @@ export default async function (page, { dir }) {
     const ok = await mcp.call("run_query", { connection: COMMAND, sql: "SELECT 'reachable' AS s" });
     assert.match(ok.text, /reachable/, ok.text);
 
-    await settings(page, "Agents");
+    await settings(page, "AI assistants");
     await page.waitFor(`${accessOf(VAULTED)} !== undefined`);
     // The note comes once the page has asked whether the vault is on: give it the time.
     await page.waitFor(`document.querySelector('.agents-panel [data-notice="vault"]') !== null`, 10_000).catch(() => {});

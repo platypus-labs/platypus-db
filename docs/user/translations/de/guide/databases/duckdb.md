@@ -1,4 +1,4 @@
-<!-- source: 728e6511c5f7 -->
+<!-- source: 2e6cd990f960 -->
 [← Datenbanken](README.md)
 
 # DuckDB
@@ -64,14 +64,14 @@ Datei teilen sich eine Instanz. Der Terminalmodus wird deshalb nicht angeboten.
   Tabelle sie neu an und kopiert ihre Zeilen.
 - Importe laufen über den Appender von DuckDB, in der Transaktion der Sitzung.
 
-## Agenten
+## KI-Assistenten
 
-Ein schreibgeschützter Agent und eine schreibgeschützte Verbindung öffnen die Datenbankdatei nur lesend, wenn
+Ein schreibgeschützter KI-Assistent und eine schreibgeschützte Verbindung öffnen die Datenbankdatei nur lesend, wenn
 keine andere Sitzung der App sie schon offen hält; eine In-Memory-Datenbank oder eine Datendatei ist nie
-schreibgeschützt, und die Prüfung der Anweisung hält dort Schreibzugriffe auf. Die DuckDB-Sitzungen der Agenten
+schreibgeschützt, und die Prüfung der Anweisung hält dort Schreibzugriffe auf. Die DuckDB-Sitzungen der KI-Assistenten
 können weder andere Dateien lesen oder schreiben noch Erweiterungen laden und schließen die Datei nach jedem
 Aufruf, damit die App sie öffnen kann. `query_across_databases` läuft in einem eigenen DuckDB, das die App wie
-dieses herunterlädt. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+dieses herunterlädt. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

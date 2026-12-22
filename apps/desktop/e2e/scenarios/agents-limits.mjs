@@ -34,7 +34,7 @@ async function chooseInSecurity(page, name) {
   await page.waitFor(`document.querySelector('.sidebar-header') !== null`);
   await page.key(",", "Comma", 188, CTRL);
   await page.waitFor(`document.querySelector('.modal.settings') !== null`, 10_000);
-  await page.eval(`document.querySelector('.modal.settings [role="tab"][data-section="Agents"]').click()`);
+  await page.eval(`document.querySelector('.modal.settings [role="tab"][data-section="AI assistants"]').click()`);
   await page.waitFor(`document.querySelector('[data-agents-page="security"]') !== null`, 10_000);
   await page.eval(`document.querySelector('[data-agents-page="security"]').click()`);
   await page.waitFor(`${row(name)} !== null`);

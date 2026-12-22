@@ -105,7 +105,7 @@ export default async function (page, { dir }) {
 
   await page.waitFor(`document.querySelector('.sidebar-header') !== null`);
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.eval(`document.querySelector('[data-agents-page="activity"]').click()`);
   await page.waitFor(`${panel}.hidden === false`);
   await page.waitFor(`${callTools}.length === 9`);
@@ -160,7 +160,7 @@ export default async function (page, { dir }) {
 
   // Markdown: one table whose rows hold together, the name escaped, the figures as shown.
   const md = await exportTo(page, "export-report-md", join(dir, "agent-report.md"));
-  assert.ok(md.startsWith("# Agent report\n"), md);
+  assert.ok(md.startsWith("# AI assistant report\n"), md);
   assert.ok(!md.includes(HOSTILE), "the tag is not written as it is");
   assert.ok(md.includes("&lt;img src=x onerror=alert(1)&gt;"));
   const lines = md.split("\n").filter((l) => l.startsWith("|"));

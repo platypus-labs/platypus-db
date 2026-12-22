@@ -196,7 +196,7 @@ closed, and the next statement opens a new one. Cancelling a statement in a tran
 transaction back: the server ends a transaction whose operation is killed, and what the statement
 did is unknown.
 
-## Agents
+## AI assistants
 
 `run_query`, `sample_rows` (`find({}).limit(n)`) and the rest work with mongosh statements; a
 statement that is not a plain query is asked about first. Refused on MongoDB: `explain`,
@@ -208,7 +208,7 @@ which you save or discard as your own edits. A document is named by `_id` alone;
 `_id` is sent as its 24 hexadecimal digits and read as an `ObjectId` because the collection's
 `_id` is one. Values are checked by the rules of the grid's save (see above), before anything
 opens. Sensitive columns are masked by top-level field only: a sensitive field inside a document is
-not told apart. See [Agents and the CLI](../../AGENTS.md).
+not told apart. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

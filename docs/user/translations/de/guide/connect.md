@@ -1,4 +1,4 @@
-<!-- source: 284fda1cc34a -->
+<!-- source: 4a7f4bdec235 -->
 [← Benutzerhandbuch](README.md)
 
 # Mit einer Datenbank verbinden
@@ -27,8 +27,8 @@ Das Formular hat vier Seiten: **Allgemein**, **Darstellung und Sicherheit**, **N
 - **Allgemein**: Host, Port, Benutzer, Datenbank und woher das Passwort kommt (siehe unten).
 - **Darstellung und Sicherheit**: die Umgebung (Entwicklung, Test oder Produktion), eine Farbe, das
   Kästchen **Schreibgeschützt (lehnt Datenänderungen ab)**, die Kästchen, die Exporte und
-  Datenbearbeitung sperren, und der Zugriff der Agenten. Siehe [Sicherheit](safety.md) und
-  [Agenten](agents.md).
+  Datenbearbeitung sperren, und der Zugriff der KI-Assistenten. Siehe [Sicherheit](safety.md) und
+  [KI-Assistenten](agents.md).
 - **Netzwerk**: SSH-Tunnel, SSL-Modus und Zertifikate, Proxy, Portweiterleitung und Befehle rund um
   die Verbindung.
 - **Initialisierung**: eine Variablendatei, ein Standardschema oder eine Zeitzone und Anweisungen, die
@@ -42,7 +42,7 @@ Unter **Allgemein** kommt das Passwort aus einer dieser Quellen:
   an den Server, für den es gespeichert wurde: Änderst du den Host, den Port oder die SSH-Server auf
   dem Weg, fragt es dich, das Passwort für diesen Test einzugeben. Eine andere Datenbank desselben
   PostgreSQL- oder MySQL-Servers ist kein anderer Server.
-- **Jedes Mal fragen**: wird bei jeder Verbindung eingegeben. Agenten können eine solche Verbindung
+- **Jedes Mal fragen**: wird bei jeder Verbindung eingegeben. KI-Assistenten können eine solche Verbindung
   nicht öffnen.
 - **.pgpass-Datei** (nur PostgreSQL; Host, Port, Datenbank und Benutzer der Verbindung wählen die
   Zeile, wie es libpq macht).
@@ -76,9 +76,9 @@ Schlüsselbund.
 3. Um zum Schlüsselbund zurückzukehren, klicke auf derselben Seite auf **Ausschalten…**. **Jetzt
    sperren** sperrt sofort.
 
-Es lässt sich nicht wiederherstellen: Ohne es sind die gespeicherten Passwörter verloren. Agenten
+Es lässt sich nicht wiederherstellen: Ohne es sind die gespeicherten Passwörter verloren. KI-Assistenten
 können es nicht eingeben (siehe
-[Fehlerbehebung](troubleshooting.md#ein-agent-sieht-eine-verbindung-nicht)).
+[Fehlerbehebung](troubleshooting.md#ein-ki-assistent-sieht-eine-verbindung-nicht)).
 
 ## TLS
 

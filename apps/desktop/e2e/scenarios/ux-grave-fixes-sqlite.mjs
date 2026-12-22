@@ -86,7 +86,7 @@ async function driverTiles(page) {
 
 async function agentSecurity(page, dir) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.eval(`document.querySelector('[data-agents-page="security"]').click()`);
   const level = (v) => `document.querySelector('.agent-level[data-level="${v}"] input')`;
   await page.waitFor(`${accessOf("Grave db")} === 'Read and write'`);

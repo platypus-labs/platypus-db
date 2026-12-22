@@ -1,4 +1,4 @@
-<!-- source: 284fda1cc34a -->
+<!-- source: 4a7f4bdec235 -->
 [← Guia do usuário](README.md)
 
 # Conectar a um banco de dados
@@ -25,7 +25,7 @@ Um ponto depois do nome de uma página indica que ela contém configurações.
 - **Geral**: host, porta, usuário, banco de dados e de onde vem a senha (abaixo).
 - **Aparência e segurança**: o ambiente (Desenvolvimento, Teste ou Produção), uma cor, a caixa
   **Somente leitura (recusa alterações nos dados)**, as caixas que impedem exportações e edição de
-  dados, e o acesso dos agentes. Veja [Segurança](safety.md) e [Agentes](agents.md).
+  dados, e o acesso dos assistentes de IA. Veja [Segurança](safety.md) e [Assistentes de IA](agents.md).
 - **Rede**: túnel SSH, modo SSL e certificados, proxy, port forward e comandos em volta da
   conexão.
 - **Inicialização**: um arquivo de variáveis, um schema ou fuso horário padrão, e instruções que
@@ -39,7 +39,7 @@ Em **Geral**, a senha vem de uma destas fontes:
   qual ela foi salva: se você mudar o host, a porta ou os servidores SSH do caminho, o app pede que
   você digite a senha para esse teste. Outro banco de dados do mesmo servidor PostgreSQL ou MySQL
   não é outro servidor.
-- **Perguntar sempre**: digitada a cada conexão. Agentes não conseguem abrir uma conexão assim.
+- **Perguntar sempre**: digitada a cada conexão. Assistentes de IA não conseguem abrir uma conexão assim.
 - **Arquivo .pgpass** (só PostgreSQL; o host, a porta, o banco de dados e o usuário da conexão
   escolhem a linha, como faz a libpq).
 - **Comando de shell**: um comando que imprime a senha.
@@ -72,8 +72,8 @@ Uma senha mestra mantém as senhas salvas em um arquivo criptografado, em vez do
 3. Para voltar ao chaveiro, clique em **Desativar…** na mesma página. **Bloquear agora** bloqueia
    na hora.
 
-Ela não pode ser recuperada: sem ela, as senhas salvas se perdem. Agentes não conseguem digitá-la
-(veja [Solução de problemas](troubleshooting.md#um-agente-não-vê-uma-conexão)).
+Ela não pode ser recuperada: sem ela, as senhas salvas se perdem. Assistentes de IA não conseguem digitá-la
+(veja [Solução de problemas](troubleshooting.md#um-assistente-de-ia-não-vê-uma-conexão)).
 
 ## TLS
 
@@ -89,7 +89,7 @@ servidores que autenticam clientes por certificado, informe o **Certificado de c
 
 1. Na página **Rede**, marque **Conectar por um túnel SSH**.
 2. Preencha **Host SSH**, a porta e **Usuário SSH**.
-3. Autentique com uma senha, um **Arquivo da chave privada** (e sua frase secreta) ou o **Agente
+3. Autentique com uma senha, um **Arquivo da chave privada** (e sua frase secreta) ou o **Assistente de IA
    SSH**. Para um bastion, adicione um **Jump host** (**Passando antes por um jump host**).
 4. Clique em **Testar conexão**.
 

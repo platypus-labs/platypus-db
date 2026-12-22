@@ -29,7 +29,7 @@ export const withEffectiveAgentAccess = (c: SavedConnection): SavedConnection =>
   agent_access: effectiveAgentAccess(c),
 });
 
-/** The "Agent access" field of the connection dialog. */
+/** The "AI assistant access" field of the connection dialog. */
 export function AgentAccessField({
   conn,
   onChange,
@@ -41,13 +41,13 @@ export function AgentAccessField({
   const kept = !!conn.restrictions?.no_export;
   return (
     <label className="field">
-      <span>{t("Agent access")}</span>
+      <span>{t("AI assistant access")}</span>
       <select
         value={effectiveAgentAccess(conn)}
         onChange={(e) => onChange(e.target.value as AgentAccess)}
         data-field="agent_access"
         disabled={kept}
-        title={t("What agents such as Claude Code or Codex may do through PlatypusDB's MCP server")}
+        title={t("What AI assistants such as Claude Code or Codex may do through PlatypusDB's MCP server")}
       >
         {AGENT_ACCESS.map((a) => (
           <option key={a.value} value={a.value} disabled={limit && a.value === "read_write"}>
@@ -59,10 +59,10 @@ export function AgentAccessField({
         <span className="muted small" data-field="agent_access_note">
           {t(
             kept
-              ? "Agents do not see a connection whose data is not exported."
+              ? "AI assistants do not see a connection whose data is not exported."
               : isProduction(conn)
-                ? "Production connections are read-only for agents."
-                : "Read-only connections are read-only for agents too.",
+                ? "Production connections are read-only for AI assistants."
+                : "Read-only connections are read-only for AI assistants too.",
           )}
         </span>
       )}

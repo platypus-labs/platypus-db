@@ -1,4 +1,4 @@
-<!-- source: eeb36912ad18 -->
+<!-- source: 9179478da068 -->
 [← Database](README.md)
 
 # SQLite
@@ -22,7 +22,7 @@ mancante è un errore (più probabilmente un refuso o un'unità non montata), e 
 relativo che non esiste: indica il percorso completo. Un file che non è un database SQLite viene
 rifiutato quando ti colleghi.
 
-Una connessione in sola lettura (e un agente in sola lettura) apre il file in sola lettura, così è
+Una connessione in sola lettura (e un assistente AI in sola lettura) apre il file in sola lettura, così è
 SQLite stesso a rifiutare una scrittura. Le impostazioni SSL, SSH e proxy non valgono per un database
 incorporato.
 
@@ -47,17 +47,17 @@ Quelli del sistema operativo: l'app deve poter leggere il file, e scrivere il fi
   database SQL.
 - La modalità terminale esegue `sqlite3`, se è nel PATH.
 
-## Agenti
+## Assistenti AI
 
-Gli agenti in sola lettura e le connessioni in sola lettura aprono il file in sola lettura, ed
+Gli assistenti AI in sola lettura e le connessioni in sola lettura aprono il file in sola lettura, ed
 eseguono le query con `query_only`. `estimate_change` su SQLite non ha una stima delle righe da dare.
-Vedi [Agenti e la CLI](../../../../AGENTS.md).
+Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 
 - Un altro processo può tenere occupato il file: l'app aspetta fino a 5 secondi per un file occupato,
   poi lo segnala SQLite.
-- Un'istruzione di un agente che chiama `load_extension(…)` viene chiesta prima, come una modifica.
+- Un'istruzione di un assistente AI che chiama `load_extension(…)` viene chiesta prima, come una modifica.
 
 ## Provato su
 

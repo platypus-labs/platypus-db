@@ -1,4 +1,4 @@
-<!-- source: 4ddccaa8076a -->
+<!-- source: 73483f11284b -->
 [← Guida](../README.md)
 
 # Database
@@ -113,9 +113,9 @@ OpenSearch, che lo rifiutano.
 Per niente testati: Azure SQL, Supabase, Neon, AlloyDB, il cloud di Turso, Snowflake, BigQuery,
 Databricks e IBM Db2.
 
-## Agenti
+## Assistenti AI
 
-[Agenti e la CLI](../../../../AGENTS.md) funziona su tutti i database qui sopra. Le differenze sono in
+[Assistenti AI e la CLI](../../../../AGENTS.md) funziona su tutti i database qui sopra. Le differenze sono in
 ogni pagina: come si crea una sessione di sola lettura (il server rifiuta le scritture su
 PostgreSQL, CockroachDB, YugabyteDB, MySQL, MariaDB, SQLite, DuckDB e ClickHouse; ovunque altrove
 c'è solo il controllo dell'istruzione), e cosa viene rifiutato (`explain` su MongoDB, Redis,

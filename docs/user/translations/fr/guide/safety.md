@@ -1,4 +1,4 @@
-<!-- source: db93b8bc91b0 -->
+<!-- source: 1523a45b6b0f -->
 [← Guide utilisateur](README.md)
 
 # Travailler en sécurité : production, lecture seule, confirmations, masquage
@@ -17,7 +17,7 @@ Tout ce qui suit est aussi dans [FEATURES.md](../../../FEATURES.md#transactions-
 Dès lors, chaque modification sur cette connexion est listée, avec ses instructions, dans une boîte de
 dialogue intitulée « Modifications sur `<name>` (production) », et ne s'exécute qu'après votre confirmation.
 Paramètres (`Ctrl+,`) › **Sécurité** › **Demander avant les modifications sur les connexions de production**
-le désactive pour toute l'application. Les agents ne dépassent jamais la lecture seule sur une connexion de
+le désactive pour toute l'application. Les assistants IA ne dépassent jamais la lecture seule sur une connexion de
 production.
 
 ## Mettre une connexion en lecture seule
@@ -32,14 +32,14 @@ production.
 3. Ne sont pas proposés du tout : **Importer des données…**, **Importer des données dans une nouvelle
    table…**, **Coller un CSV comme nouvelle table…**, **Générer des données…**, **Exécuter un fichier
    SQL…**, la création d'objets, l'enregistrement dans le concepteur de tables, et la modification de
-   lignes dans la grille. Les agents restent en lecture seule.
+   lignes dans la grille. Les assistants IA restent en lecture seule.
 
 Le bouton cadenas d'un onglet d'éditeur met seulement cet onglet en lecture seule, sans changer la
 connexion enregistrée. C'est le seul cas où l'on demande : l'éditeur affiche le même message avec un bouton
 **Exécuter quand même**, et le client en ligne de commande demande « Exécuter quand même ? ».
 
 La même page a deux autres cases : **Pas d'export** (ses données ne vont ni dans un fichier, ni dans une autre
-base, ni à un agent) et **Pas de modification des données** (les lignes changent seulement en SQL, pas dans
+base, ni à un assistant IA) et **Pas de modification des données** (les lignes changent seulement en SQL, pas dans
 la grille, les imports ou les données générées).
 
 ## Confirmations
@@ -51,7 +51,7 @@ Paramètres › **Sécurité** › **Avant les modifications** :
   lignes ? » et indique à peu près combien de lignes.
 - **Avertir quand une transaction reste ouverte pendant (minutes)** : 10 par défaut, 0 n'avertit jamais.
 - **Ajouter un LIMIT aux requêtes qui n'en ont pas (lignes)** : 0 (par défaut) n'en ajoute jamais.
-- **Demander avant que les agents modifient des données** : voir [Agents](agents.md).
+- **Demander avant que les assistants IA modifient des données** : voir [Assistants IA](agents.md).
 
 ## Annuler une modification
 
@@ -70,19 +70,19 @@ palette de commandes, pour obtenir le script qui les remet en place.
    `*token*`, `*email*` et d'autres par défaut ; `*` remplace n'importe quels caractères) et par type. Vous
    pouvez aussi marquer une colonne dans l'onglet de sa table.
 
-Les agents lisent aussi les colonnes sensibles masquées, sauf si vous cochez **Montrer aux agents les
-valeurs des colonnes sensibles** pour cette connexion dans Paramètres › Agents › **Sécurité**. Un champ
-sensible à l'intérieur d'un document MongoDB (`user.password`) est lui aussi masqué. Quand un agent demande
+Les assistants IA lisent aussi les colonnes sensibles masquées, sauf si vous cochez **Montrer aux assistants IA les
+valeurs des colonnes sensibles** pour cette connexion dans Paramètres › Assistants IA › **Sécurité**. Un champ
+sensible à l'intérieur d'un document MongoDB (`user.password`) est lui aussi masqué. Quand un assistant IA demande
 sur quoi vous travaillez, une colonne lue sous un autre nom (`SELECT email AS contact`) est elle aussi
 masquée ; si l'instruction la cache derrière une sous-requête, tout le résultat partagé est masqué.
 
-Une règle ou une marque supprimée hors de l'application (un agent avec des outils de fichiers qui modifie
-`settings.toml` ou `catalog.db`) n'atteint pas les agents tant que vous ne l'acceptez pas : l'application
-demande, et Paramètres › Agents › **Sécurité** la liste, avec un moyen de l'accepter ou de l'annuler. Une
+Une règle ou une marque supprimée hors de l'application (un assistant IA avec des outils de fichiers qui modifie
+`settings.toml` ou `catalog.db`) n'atteint pas les assistants IA tant que vous ne l'acceptez pas : l'application
+demande, et Paramètres › Assistants IA › **Sécurité** la liste, avec un moyen de l'accepter ou de l'annuler. Une
 règle ajoutée hors de l'application s'applique aussitôt. Cela ne couvre que les modifications de ces fichiers.
-Un agent qui peut lancer des commandes sous votre utilisateur peut lire la base de données par d'autres
+Un assistant IA qui peut lancer des commandes sous votre utilisateur peut lire la base de données par d'autres
 voies, ou lire le trousseau du système où se trouve le sceau : pour garder des valeurs hors de portée d'un tel
-agent, lancez-le sous un autre utilisateur et donnez à la connexion un utilisateur de base de données sans
+assistant IA, lancez-le sous un autre utilisateur et donnez à la connexion un utilisateur de base de données sans
 accès à ces colonnes.
 
 Une réponse vaut pour ce que la question listait : si les fichiers changent de nouveau pendant qu'elle est

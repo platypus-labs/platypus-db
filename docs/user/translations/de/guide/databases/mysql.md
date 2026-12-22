@@ -1,4 +1,4 @@
-<!-- source: 6f25d7181e09 -->
+<!-- source: 7be60080c208 -->
 [← Datenbanken](README.md)
 
 # MySQL und MariaDB
@@ -66,12 +66,12 @@ Zum Durchsuchen reicht, was die Anmeldung sehen kann. Die Verwaltungs-Tabs lesen
   `INSERT`-Anweisungen.
 - Fehler nennen den Server, von dem sie kommen, z. B. `Unknown column 'x' in 'field list' (MySQL 5.7.44)`.
 
-## Agenten
+## KI-Assistenten
 
-Schreibgeschützte Agenten und schreibgeschützte Verbindungen führen `SET SESSION TRANSACTION READ ONLY`
+Schreibgeschützte KI-Assistenten und schreibgeschützte Verbindungen führen `SET SESSION TRANSACTION READ ONLY`
 aus, und ihre Abfragen laufen in einer schreibgeschützten Transaktion. `server_activity` und
 `top_queries` funktionieren. Eine `@variable`, temporäre Tabelle oder ein `SET` von MySQL oder MariaDB,
-das ein Agent-Aufruf gemacht hat, ist im nächsten noch da. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+das ein KI-Assistent-Aufruf gemacht hat, ist im nächsten noch da. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

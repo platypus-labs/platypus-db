@@ -1,4 +1,4 @@
-<!-- source: eeb36912ad18 -->
+<!-- source: 9179478da068 -->
 [← Bases de datos](README.md)
 
 # SQLite
@@ -22,7 +22,7 @@ falta es un error (lo más probable es una errata o una unidad sin montar), y ta
 relativa que no existe: indica la ruta completa. Un archivo que no es una base de datos SQLite se
 rechaza al conectar.
 
-Una conexión de solo lectura (y un agente de solo lectura) abre el archivo en solo lectura, así que
+Una conexión de solo lectura (y un asistente de IA de solo lectura) abre el archivo en solo lectura, así que
 el propio SQLite rechaza una escritura. Los ajustes de SSL, SSH y proxy no se aplican a una base de
 datos embebida.
 
@@ -47,17 +47,17 @@ journal) para cambiar algo. Si el archivo está ocupado, se espera antes de dar 
   base de datos SQL.
 - El modo terminal ejecuta `sqlite3`, si está en el PATH.
 
-## Agentes
+## Asistentes de IA
 
-Los agentes de solo lectura y las conexiones de solo lectura abren el archivo en solo lectura, y
+Los asistentes de IA de solo lectura y las conexiones de solo lectura abren el archivo en solo lectura, y
 ejecutan sus consultas con `query_only`. `estimate_change` no tiene estimación de filas que dar en
-SQLite. Consulta [Agentes y la CLI](../../../../AGENTS.md).
+SQLite. Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 
 - Otro proceso puede tener el archivo: la app espera hasta 5 segundos con un archivo ocupado, y luego
   SQLite lo notifica.
-- La sentencia de un agente que llama a `load_extension(…)` se pregunta antes, como un cambio.
+- La sentencia de un asistente de IA que llama a `load_extension(…)` se pregunta antes, como un cambio.
 
 ## Probado en
 

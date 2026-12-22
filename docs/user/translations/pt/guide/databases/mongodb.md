@@ -1,4 +1,4 @@
-<!-- source: 81c6c1d2c8d1 -->
+<!-- source: 1a0a6b4cd144 -->
 [← Bancos de dados](README.md)
 
 # MongoDB
@@ -202,7 +202,7 @@ a transação aparece como fechada, e a próxima instrução abre uma nova. Canc
 transação desfaz a transação: o servidor encerra uma transação cuja operação é morta, e o que a
 instrução fez é desconhecido.
 
-## Agentes
+## Assistentes de IA
 
 `run_query`, `sample_rows` (`find({}).limit(n)`) e o resto funcionam com instruções do mongosh; uma
 instrução que não é uma consulta simples é perguntada antes. Recusados no MongoDB: `explain`,
@@ -214,7 +214,7 @@ que você salva ou descarta como as suas próprias edições. Um documento é no
 `_id` `ObjectId` é enviado como os 24 dígitos hexadecimais dele e lido como um `ObjectId` porque o
 `_id` da coleção é um. Os valores são verificados pelas regras do salvamento da grade (veja acima),
 antes de qualquer coisa abrir. As colunas sensíveis são mascaradas só por campo de nível superior: um
-campo sensível dentro de um documento não é distinguido. Veja [Agentes e a CLI](../../../../AGENTS.md).
+campo sensível dentro de um documento não é distinguido. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

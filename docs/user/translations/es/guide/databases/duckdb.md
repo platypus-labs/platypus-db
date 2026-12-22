@@ -1,4 +1,4 @@
-<!-- source: 728e6511c5f7 -->
+<!-- source: 2e6cd990f960 -->
 [← Bases de datos](README.md)
 
 # DuckDB
@@ -65,15 +65,15 @@ terminal.
   así que cambiar una tabla la crea de nuevo y copia sus filas.
 - Las importaciones pasan por el appender de DuckDB, en la transacción de la sesión.
 
-## Agentes
+## Asistentes de IA
 
-Un agente de solo lectura, y una conexión de solo lectura, abren el archivo de la base de datos en
+Un asistente de IA de solo lectura, y una conexión de solo lectura, abren el archivo de la base de datos en
 solo lectura, cuando ninguna otra sesión de la app lo tiene ya abierto; una base de datos en memoria o
 un archivo de datos nunca es de solo lectura, y la comprobación de la sentencia impide allí las
-escrituras. Las sesiones DuckDB de los agentes no pueden leer ni escribir otros archivos ni cargar
+escrituras. Las sesiones DuckDB de los asistentes de IA no pueden leer ni escribir otros archivos ni cargar
 extensiones, y cierran el archivo después de cada llamada para que la app pueda abrirlo.
 `query_across_databases` se ejecuta en un DuckDB propio que la app descarga igual que este. Consulta
-[Agentes y la CLI](../../../../AGENTS.md).
+[Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

@@ -1,4 +1,4 @@
-<!-- source: b5b424fa73d7 -->
+<!-- source: 7272ec170ae2 -->
 [← Datenbanken](README.md)
 
 # ClickHouse
@@ -57,13 +57,13 @@ Das Durchsuchen liest `system.databases`, `system.tables`, `system.columns` und
 - **Keine Transaktionen**: Die Symbolleiste für manuellen Commit ist ausgeblendet; jede Anweisung wirkt allein.
 - Keine Fremdschlüssel oder Unique-Constraints (der Primärschlüssel ordnet die Daten nur).
 
-## Agenten
+## KI-Assistenten
 
-Ein schreibgeschützter Agent und eine schreibgeschützte Verbindung senden jede Anweisung außer `SET` mit
+Ein schreibgeschützter KI-Assistent und eine schreibgeschützte Verbindung senden jede Anweisung außer `SET` mit
 `readonly = 1`, sodass der Server Schreibzugriffe und die Tabellenfunktionen ablehnt, die andere Server oder
-seine Dateien erreichen (`url`, `s3`, `remote`, `file` und ähnliche). Die Anweisung eines Agenten wird
+seine Dateien erreichen (`url`, `s3`, `remote`, `file` und ähnliche). Die Anweisung eines KI-Assistenten wird
 außerdem gegen eine Liste von Tabellenfunktionen geprüft, die nur lokale Daten lesen. Siehe
-[Agenten und die CLI](../../../../AGENTS.md). Der Terminalmodus ist nicht verfügbar: `clickhouse-client` nutzt den
+[KI-Assistenten und die CLI](../../../../AGENTS.md). Der Terminalmodus ist nicht verfügbar: `clickhouse-client` nutzt den
 nativen Port.
 
 ## Bekannte Grenzen

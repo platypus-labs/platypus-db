@@ -1,4 +1,4 @@
-<!-- source: db93b8bc91b0 -->
+<!-- source: 1523a45b6b0f -->
 [← Benutzerhandbuch](README.md)
 
 # Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung
@@ -17,7 +17,7 @@ Alles hier steht auch in [FEATURES.md](../../../FEATURES.md#transactions-and-saf
 Von da an wird jede Änderung auf dieser Verbindung in einem Dialog mit dem Titel „Änderungen auf
 `<name>` (Produktion)“ mit den Anweisungen aufgelistet und läuft erst nach deiner Bestätigung.
 Einstellungen (`Ctrl+,`) › **Sicherheit** › **Vor Änderungen auf Produktionsverbindungen fragen**
-schaltet das für die App aus. Agenten sind auf einer Produktionsverbindung nie mehr als „Nur lesen“.
+schaltet das für die App aus. KI-Assistenten sind auf einer Produktionsverbindung nie mehr als „Nur lesen“.
 
 ## Eine Verbindung schreibgeschützt machen
 
@@ -30,7 +30,7 @@ schaltet das für die App aus. Agenten sind auf einer Produktionsverbindung nie 
    Verbindung“).
 3. Gar nicht angeboten werden: **Daten importieren…**, **Daten in eine neue Tabelle importieren…**,
    **CSV als neue Tabelle einfügen…**, **Daten generieren…**, **SQL-Datei ausführen…**, das Anlegen
-   von Objekten, das Speichern im Tabellen-Designer und das Bearbeiten von Zeilen im Raster. Agenten
+   von Objekten, das Speichern im Tabellen-Designer und das Bearbeiten von Zeilen im Raster. KI-Assistenten
    bleiben „Nur lesen“.
 
 Die Schloss-Schaltfläche eines Editor-Tabs macht nur diesen Tab schreibgeschützt, ohne die gespeicherte
@@ -38,7 +38,7 @@ Verbindung zu ändern. Das ist der eine Fall, der nachfragt: Der Editor zeigt di
 Schaltfläche **Trotzdem ausführen**, und der Kommandozeilen-Client fragt „Trotzdem ausführen?“.
 
 Dieselbe Seite hat zwei weitere Kästchen: **Keine Exporte** (ihre Daten gehen in keine Datei, keine
-andere Datenbank und an keinen Agenten) und **Keine Datenbearbeitung** (Zeilen ändern sich nur per
+andere Datenbank und an keinen KI-Assistenten) und **Keine Datenbearbeitung** (Zeilen ändern sich nur per
 SQL, nicht im Raster, durch Importe oder generierte Daten).
 
 ## Bestätigungen
@@ -51,7 +51,7 @@ Einstellungen › **Sicherheit** › **Vor Änderungen**:
 - **Warnen, wenn eine Transaktion offen bleibt für (Minuten)**: standardmäßig 10, bei 0 gibt es nie
   eine Warnung.
 - **Abfragen ohne LIMIT ein LIMIT hinzufügen (Zeilen)**: 0 (der Standard) fügt nie eines hinzu.
-- **Fragen, bevor Agenten Daten ändern**: siehe [Agenten](agents.md).
+- **Fragen, bevor KI-Assistenten Daten ändern**: siehe [KI-Assistenten](agents.md).
 
 ## Eine Änderung rückgängig machen
 
@@ -71,20 +71,20 @@ zurückholt.
    (`*password*`, `*token*`, `*email*` und weitere standardmäßig; `*` steht für beliebige Zeichen) und
    nach Typ. Du kannst eine Spalte auch im Tab ihrer Tabelle markieren.
 
-Agenten lesen die sensiblen Spalten ebenfalls maskiert, außer du hakst für diese Verbindung in
-Einstellungen › Agenten › **Sicherheit** **Agenten die Werte sensibler Spalten zeigen** an. Ein
-sensibles Feld in einem MongoDB-Dokument (`user.password`) wird ebenfalls maskiert. Wenn ein Agent
+KI-Assistenten lesen die sensiblen Spalten ebenfalls maskiert, außer du hakst für diese Verbindung in
+Einstellungen › KI-Assistenten › **Sicherheit** **KI-Assistenten die Werte sensibler Spalten zeigen** an. Ein
+sensibles Feld in einem MongoDB-Dokument (`user.password`) wird ebenfalls maskiert. Wenn ein KI-Assistent
 fragt, woran du gerade arbeitest, wird auch eine Spalte maskiert, die unter anderem Namen gelesen wird
 (`SELECT email AS contact`); versteckt die Anweisung sie hinter einer Unterabfrage, wird das ganze
 geteilte Ergebnis maskiert.
 
-Eine Regel oder Markierung, die außerhalb der App entfernt wurde (ein Agent mit Dateitools, der
-`settings.toml` oder `catalog.db` bearbeitet), erreicht Agenten erst, wenn du sie annimmst: Die App
-fragt nach, und Einstellungen › Agenten › **Sicherheit** listet sie auf, mit der Möglichkeit, sie
+Eine Regel oder Markierung, die außerhalb der App entfernt wurde (ein KI-Assistent mit Dateitools, der
+`settings.toml` oder `catalog.db` bearbeitet), erreicht KI-Assistenten erst, wenn du sie annimmst: Die App
+fragt nach, und Einstellungen › KI-Assistenten › **Sicherheit** listet sie auf, mit der Möglichkeit, sie
 anzunehmen oder rückgängig zu machen. Eine außerhalb der App hinzugefügte gilt sofort. Das betrifft
-Änderungen an diesen Dateien und nichts darüber hinaus. Ein Agent, der Befehle als dein Benutzer
+Änderungen an diesen Dateien und nichts darüber hinaus. Ein KI-Assistent, der Befehle als dein Benutzer
 ausführen kann, kann die Datenbank auf anderen Wegen lesen oder den Schlüsselbund des Systems, in dem
-das Siegel liegt: Um Werte vor einem solchen Agenten zu schützen, führe ihn als anderen Benutzer aus und
+das Siegel liegt: Um Werte vor einem solchen KI-Assistenten zu schützen, führe ihn als anderen Benutzer aus und
 gib der Verbindung einen Datenbankbenutzer ohne Zugriff auf diese Spalten.
 
 Eine Antwort gilt für das, was die Frage aufgelistet hat: Ändern sich die Dateien erneut, während sie

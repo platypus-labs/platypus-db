@@ -1,4 +1,4 @@
-<!-- source: 2a42aace96dc -->
+<!-- source: 6ba458ada913 -->
 [← Bases de datos](README.md)
 
 # Elasticsearch y OpenSearch
@@ -68,11 +68,11 @@ inicio de sesión puede ver; no hay pestañas de administración.
   consultas, importación SQL, instantáneas antes de cambios ni modo terminal.
 - El visor de datos no tiene barra de filtro y orden.
 
-## Agentes
+## Asistentes de IA
 
 `run_query` y `sample_rows` funcionan con peticiones de consola y SQL, y una petición que cambia datos
 se pregunta antes. Rechazados en Elasticsearch y OpenSearch: `explain`, `get_er_diagram`,
-`propose_edits` y `query_across_databases`. Consulta [Agentes y la CLI](../../../../AGENTS.md).
+`propose_edits` y `query_across_databases`. Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

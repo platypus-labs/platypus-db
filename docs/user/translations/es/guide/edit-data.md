@@ -1,4 +1,4 @@
-<!-- source: 19e81b2b8673 -->
+<!-- source: 61d85de2a48e -->
 [← Guía del usuario](README.md)
 
 # Editar datos
@@ -55,11 +55,11 @@ Desde el menú de la cuadrícula, o el botón `…` del editor de la celda: los 
 binarias y el texto UTF-8 a las columnas de texto. Los archivos de más de 50 MB piden confirmación
 antes; los de más de 200 MB se rechazan.
 
-## Filas propuestas por un agente
+## Filas propuestas por un asistente de IA
 
-Cuando un agente llama a `propose_edits`, la tabla se abre en su visor de datos con las filas
+Cuando un asistente de IA llama a `propose_edits`, la tabla se abre en su visor de datos con las filas
 propuestas como cambios pendientes, coloreadas como las tuyas. No se escribe nada hasta que las
-guardes; descártalas para rechazarlas. Consulta [Agentes](agents.md).
+guardes; descártalas para rechazarlas. Consulta [Asistentes de IA](agents.md).
 
 ## Más
 

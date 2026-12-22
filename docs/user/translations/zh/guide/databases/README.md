@@ -1,4 +1,4 @@
-<!-- source: 4ddccaa8076a -->
+<!-- source: 73483f11284b -->
 [← 指南](../README.md)
 
 # 数据库
@@ -86,6 +86,6 @@ PostgreSQL、MySQL、SQL Server、SQLite、libSQL、ClickHouse、MongoDB、Redis
 
 完全没有测试过的：Azure SQL、Supabase、Neon、AlloyDB、Turso 的云服务、Snowflake、BigQuery、Databricks 和 IBM Db2。
 
-## 代理
+## AI 助手
 
-[代理和 CLI](../../../../AGENTS.md)适用于上面的每一种数据库。差异见各页面：只读会话是如何建立的（在 PostgreSQL、CockroachDB、YugabyteDB、MySQL、MariaDB、SQLite、DuckDB 和 ClickHouse 上由服务器拒绝写入；其他地方只靠语句检查），以及哪些会被拒绝（MongoDB、Redis、Elasticsearch 和 Cassandra 上的 `explain`；MongoDB、Redis 和 Elasticsearch 上的 `get_er_diagram`；凡是表格不按键编辑行的地方的 `propose_edits`：Redis、Elasticsearch、Cassandra、ClickHouse 和 ADBC 数据库；在 MongoDB 上它按 `_id` 指明文档）。`server_activity` 和 `top_queries` 适用于 PostgreSQL、MySQL、MariaDB 和 SQL Server。
+[AI 助手和 CLI](../../../../AGENTS.md)适用于上面的每一种数据库。差异见各页面：只读会话是如何建立的（在 PostgreSQL、CockroachDB、YugabyteDB、MySQL、MariaDB、SQLite、DuckDB 和 ClickHouse 上由服务器拒绝写入；其他地方只靠语句检查），以及哪些会被拒绝（MongoDB、Redis、Elasticsearch 和 Cassandra 上的 `explain`；MongoDB、Redis 和 Elasticsearch 上的 `get_er_diagram`；凡是表格不按键编辑行的地方的 `propose_edits`：Redis、Elasticsearch、Cassandra、ClickHouse 和 ADBC 数据库；在 MongoDB 上它按 `_id` 指明文档）。`server_activity` 和 `top_queries` 适用于 PostgreSQL、MySQL、MariaDB 和 SQL Server。

@@ -58,13 +58,13 @@ read:
 - **No transactions**: the manual-commit toolbar is hidden; every statement takes effect alone.
 - No foreign keys or unique constraints (the primary key only orders the data).
 
-## Agents
+## AI assistants
 
-A read-only agent, and a read-only connection, send every statement except `SET` with
+A read-only AI assistant, and a read-only connection, send every statement except `SET` with
 `readonly = 1`, so the server refuses writes and the table functions that reach other servers or
-its files (`url`, `s3`, `remote`, `file` and the like). An agent's statement is also checked
+its files (`url`, `s3`, `remote`, `file` and the like). An AI assistant's statement is also checked
 against a list of table functions that read local data only. See
-[Agents and the CLI](../../AGENTS.md). Terminal mode is not available: `clickhouse-client` uses
+[AI assistants and the CLI](../../AGENTS.md). Terminal mode is not available: `clickhouse-client` uses
 the native port.
 
 ## Known limits

@@ -56,7 +56,7 @@ save_password = false
 
 async function openAgents(page) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`document.querySelector('.agents-panel [data-client="claude_code"]') !== null`);
   await page.eval(`document.querySelector('[data-client="claude_code"]').click()`);
   await page.waitFor(`document.querySelector('[data-field="claude_command"]') !== null`);

@@ -13,7 +13,7 @@ reference, area by area; these pages link to it for the details.
 | Load a file into a table, or send a table to a file or another database | [Import and export](import-export.md) |
 | Work on production without accidents | [Safety](safety.md) |
 | Organize connections in projects, share a query or a project with a colleague | [Projects and sharing](projects-sharing.md) |
-| Let Claude Code, Codex or another agent use my connections | [Agents](agents.md) |
-| Fix a connection, a driver download, an agent or an update | [Troubleshooting and FAQ](troubleshooting.md) |
+| Let Claude Code, Codex or another AI assistant use my connections | [AI assistants](agents.md) |
+| Fix a connection, a driver download, an AI assistant or an update | [Troubleshooting and FAQ](troubleshooting.md) |
 
 Keys are in [SHORTCUTS.md](../SHORTCUTS.md); on macOS use `Cmd` instead of `Ctrl`.

@@ -105,7 +105,7 @@ to the package manager.
   one (8 characters at least) it is encrypted (Argon2id and AES-256-GCM) and may carry the
   saved passwords, SSH and jump host ones included. Like a shared project, the file never carries
   certificate or key paths, password commands or the shell commands run around a connection.
-  Import it from *Import connections › PlatypusDB*: the connections get new ids, agents are
+  Import it from *Import connections › PlatypusDB*: the connections get new ids, AI assistants are
   kept out of them until you let them in, and an encrypted file asks for its password. The
   format is described in [CONNECTIONS_FILE.md](CONNECTIONS_FILE.md).
 - **Folders**: connections inside a project go in nested folders (drag them, or *Move to
@@ -154,7 +154,7 @@ to the package manager.
   went.
 - **Connection types** Development, Test and Production, with colors and a read-only flag. The
   connection form groups its fields under *Connection* and *Authentication*; type, color,
-  read-only and agents' access are on the *Appearance and safety* page.
+  read-only and AI assistants' access are on the *Appearance and safety* page.
   Production shows a red PROD badge and opens in manual commit. A read-only connection runs only
   statements that read and call nothing that acts outside the transaction or on the server's
   files (`pg_terminate_backend`, `dblink_exec`, `GET_LOCK`, `LOAD_FILE`, DuckDB's `read_csv`…),
@@ -225,7 +225,7 @@ to the package manager.
   name or type (emails, phones, passwords…), and the *Sensitive* column of the object tab marks
   a column sensitive or not over the rules, kept with the notes. Masking hides them, the data
   viewer's headers say which they are, and an export can keep, mask or leave them out.
-- **Agents read the notes too**: `describe_table`, `list_objects` and the table resource add your
+- **AI assistants read the notes too**: `describe_table`, `list_objects` and the table resource add your
   notes and tags (and, on columns, whether you marked them sensitive, never their values), and
   `search_objects` finds objects by comment, note or `#tag`. See [AGENTS.md](AGENTS.md).
 - **Used by**, in a table's tab: for each column, the views, routines and triggers of its schema
@@ -719,7 +719,7 @@ stops the rest, and the ones before it stay. Undo script puts the old values bac
 `_source` of a deleted document (a document with a generated `_id` is left to delete by hand).
 `_delete_by_query` and `_update_by_query` without a query (or with `match_all`), and
 `DELETE /_all`, ask first like a `DELETE` without `WHERE`, and say how many documents the index
-has. Read-only connections run only the requests and the SQL that read. Agents get the same checks
+has. Read-only connections run only the requests and the SQL that read. AI assistants get the same checks
 through the MCP server.
 
 ## Transactions and safety
@@ -741,12 +741,12 @@ through the MCP server.
 - Before an `UPDATE` or `DELETE` of one table runs from the editor, the rows it changes (up to
   10,000) are kept as the statements that put them back: **Restore…** in the transaction log, or
   *Snapshots before changes…* in the palette, opens that script. On by default.
-- A connection can forbid **exports** (no file, other database or agent gets its data) and
+- A connection can forbid **exports** (no file, other database or AI assistant gets its data) and
   **data editing** (rows change only by SQL: no grid edits, imports or generated rows).
 - **Mask sensitive data** (Ctrl+Alt+M) shows the sensitive columns (named in Settings › Safety
   by name or type, or marked in the table's tab) as dots while the screen is shared; copies keep
-  the values. Agents read them masked on their own (`run_query`, `sample_rows`, what the user shares of a
-  tab), unless Settings › Agents › Security shows them on that connection.
+  the values. AI assistants read them masked on their own (`run_query`, `sample_rows`, what the user shares of a
+  tab), unless Settings › AI assistants › Security shows them on that connection.
 - With a master password, the app can **lock** after some idle minutes, closing the production
   connections; *Lock PlatypusDB* in the palette locks it at once.
 
@@ -776,7 +776,7 @@ through the MCP server.
   one.
 - **Panels you can size**: drag the bar between the editor and its results, the edge of the
   side panels of a result or of the editor (history, variables, outline), the details of the
-  server activity, of a query plan and of the agents' access, the options of a chart, or the
+  server activity, of a query plan and of the AI assistants' access, the options of a chart, or the
   line between the halves of a split editor; the sizes stay for the next start, and a
   double-click brings back the default.
 - **Short menus**: the main actions come first, related ones sit in a submenu (*Analyze* on
@@ -820,35 +820,35 @@ through the MCP server.
   SQL a teammate sets to run at every connect (a connection's init statements) is shown
   first and runs only after you approve that exact text on your machine; if the file changes it,
   you are asked again, and you can always connect without it. Your own init statements never ask.
-  Agents and the `platypus` CLI leave out init statements you have not approved. A connection
-  new from a shared project gives agents no access until you choose otherwise; the file never
+  AI assistants and the `platypus` CLI leave out init statements you have not approved. A connection
+  new from a shared project gives AI assistants no access until you choose otherwise; the file never
   raises what you chose, nor learns it. A `${env:NAME}` the file adds or changes (and every
   one of a connection the file sends to another server) is held, written `$${env:NAME}` and
   taken as text, until you edit it in the connection's settings: the file cannot send your
   environment variables to a server of its choosing. An ODBC driver given as a library path,
   and `FILEDSN`, `SAVEFILE` or network paths in a connection string, are left out. A shared
   query's link or `.platypus` file prefills a new connection with its references held too.
-- **Limits for agents**, per connection in Settings › Agents › Security: the most rows, bytes and
+- **Limits for AI assistants**, per connection in Settings › AI assistants › Security: the most rows, bytes and
   seconds a result or statement may take, calls per minute, and a threshold on the rows or cost a
   read's plan expects, above which the read is refused (with the plan) before it runs. They only
-  tighten the fixed caps (10,000 rows, 1 MB, 300 s); an agent that asks for more gets the
+  tighten the fixed caps (10,000 rows, 1 MB, 300 s); an AI assistant that asks for more gets the
   connection's maximum and the result says so. Raising or removing one by editing the file waits
   for your yes, like the access itself. See [AGENTS.md](AGENTS.md).
-- **Agent report**: Settings › Agents › Activity has a folded **Summary per agent and session**
-  above the call list: one row per agent and per session (each start of the MCP server) with the
+- **AI assistant report**: Settings › AI assistants › Activity has a folded **Summary per AI assistant and session**
+  above the call list: one row per AI assistant and per session (each start of the MCP server) with the
   period, calls, tables read, rows returned, changes allowed, changes refused and errors. It
   follows the list's filters, and **Export Markdown** / **Export HTML** save it beside **Export
   CSV** (the HTML is one file, no script, nothing from outside). Calls made before this version
   show –. Tables read for a statement are an estimate. See [AGENTS.md](AGENTS.md).
-- **Agent settings changed outside the app**: when `connections.toml` or `settings.toml` is
-  edited to give agents more (agent access, changes run without asking, `UPDATE` or `DELETE`
-  without `WHERE`), agents keep what you allowed and the app asks you, when it starts or gets
+- **AI assistant settings changed outside the app**: when `connections.toml` or `settings.toml` is
+  edited to give AI assistants more (AI assistant access, changes run without asking, `UPDATE` or `DELETE`
+  without `WHERE`), AI assistants keep what you allowed and the app asks you, when it starts or gets
   focus, to accept or undo the edit; see [AGENTS.md](AGENTS.md).
-- **Edits proposed by agents**: an agent can propose rows to insert, update or delete in a table
+- **Edits proposed by AI assistants**: an AI assistant can propose rows to insert, update or delete in a table
   (`propose_edits`); the table opens in its data viewer with them as pending edits, coloured like
   your own, and you save or discard them. Nothing is written until you save; rows that no longer
   exist or values a column refuses are listed in the viewer and the rest is applied. On MongoDB
-  the agent proposes documents of a collection, named by `_id`. See [AGENTS.md](AGENTS.md).
+  the AI assistant proposes documents of a collection, named by `_id`. See [AGENTS.md](AGENTS.md).
 - **Plugins** (Settings › Plugins): WebAssembly plugins add actions to the editor, the grid
   and the navigator, a driver for a database reached over HTTP, hooks that see statements with
   their values masked and may stop a statement or a save, a settings page of their own,
@@ -875,7 +875,7 @@ through the MCP server.
   screenshots; the keyboard shortcuts; *What's new*, the changelog of the running version; and
   *Report a bug*, which opens the issue page in the browser; *Check for updates* looks for a newer
   version at once (it is also checked at each start). A small *?* in the connection form,
-  Settings › Agents and Settings › Safety opens the guide at the page about it. The guide is in
+  Settings › AI assistants and Settings › Safety opens the guide at the page about it. The guide is in
   English.
 - **Settings** (`Ctrl+,`) show one section at a time, in tabs, and open again on the last one.
   Their search shows the matching settings of every section, grouped by section, and finds the

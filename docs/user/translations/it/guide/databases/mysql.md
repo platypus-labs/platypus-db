@@ -1,4 +1,4 @@
-<!-- source: 6f25d7181e09 -->
+<!-- source: 7be60080c208 -->
 [← Database](README.md)
 
 # MySQL e MariaDB
@@ -67,13 +67,13 @@ Per esplorare basta ciò che il login può vedere. Le schede di amministrazione 
 - Gli errori nominano il server da cui vengono, per esempio `Unknown column 'x' in 'field list'
   (MySQL 5.7.44)`.
 
-## Agenti
+## Assistenti AI
 
-Gli agenti di sola lettura e le connessioni di sola lettura eseguono
+Gli assistenti AI di sola lettura e le connessioni di sola lettura eseguono
 `SET SESSION TRANSACTION READ ONLY`, e le loro query girano in una transazione di sola lettura.
 `server_activity` e `top_queries` funzionano. Una `@variabile`, una tabella temporanea o un `SET`
-fatti da una chiamata di un agente ci sono ancora nella successiva, in MySQL e MariaDB. Vedi
-[Agenti e la CLI](../../../../AGENTS.md).
+fatti da una chiamata di un assistente AI ci sono ancora nella successiva, in MySQL e MariaDB. Vedi
+[Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

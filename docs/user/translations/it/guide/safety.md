@@ -1,4 +1,4 @@
-<!-- source: db93b8bc91b0 -->
+<!-- source: 1523a45b6b0f -->
 [← Guida utente](README.md)
 
 # Lavorare in sicurezza: produzione, sola lettura, conferme, mascheramento
@@ -17,7 +17,7 @@ Tutto quello che c'è qui è anche in [FEATURES.md](../../../FEATURES.md#transac
 Da quel momento ogni modifica su quella connessione viene elencata in una finestra intitolata
 "Modifiche su `<name>` (produzione)", con le istruzioni, e viene eseguita solo dopo la tua
 conferma. Impostazioni (`Ctrl+,`) › **Sicurezza** › **Chiedi prima delle modifiche sulle
-connessioni di produzione** lo disattiva per l'app. Gli agenti non vanno mai oltre la sola lettura
+connessioni di produzione** lo disattiva per l'app. Gli assistenti AI non vanno mai oltre la sola lettura
 su una connessione di produzione.
 
 ## Rendere una connessione di sola lettura
@@ -32,14 +32,14 @@ su una connessione di produzione.
 3. Non sono offerti affatto: **Importa i dati…**, **Importa i dati in una nuova tabella…**,
    **Incolla un CSV come nuova tabella…**, **Genera dati…**, **Esegui file SQL…**, la creazione di
    oggetti, il salvataggio nel designer delle tabelle e la modifica delle righe nella griglia. Gli
-   agenti restano in sola lettura.
+   assistenti AI restano in sola lettura.
 
 Il pulsante lucchetto di una scheda dell'editor rende di sola lettura solo quella scheda, senza
 cambiare la connessione salvata. È l'unico caso che chiede conferma: l'editor mostra lo stesso
 messaggio con un pulsante **Esegui comunque**, e il client a riga di comando chiede "Run anyway?".
 
 La stessa pagina ha altre due caselle: **Niente export** (i suoi dati non vanno in file, altri
-database o agenti) e **Niente modifica dei dati** (le righe cambiano solo con SQL, non nella
+database o assistenti AI) e **Niente modifica dei dati** (le righe cambiano solo con SQL, non nella
 griglia, negli import o nei dati generati).
 
 ## Conferme
@@ -53,7 +53,7 @@ Impostazioni › **Sicurezza** › **Prima delle modifiche**:
   non avvisa mai.
 - **Aggiungi un LIMIT alle query che non lo hanno (righe)**: 0 (il predefinito) non lo aggiunge
   mai.
-- **Chiedi prima che gli agenti modifichino dati**: vedi [Agenti](agents.md).
+- **Chiedi prima che gli assistenti AI modifichino dati**: vedi [Assistenti AI](agents.md).
 
 ## Annullare una modifica
 
@@ -74,19 +74,19 @@ rimette a posto.
    qualsiasi insieme di caratteri) e per tipo. Puoi anche segnare una colonna nella scheda della
    sua tabella.
 
-Anche gli agenti leggono le colonne sensibili mascherate, a meno che tu non spunti **Mostra agli
-agenti i valori delle colonne sensibili** per quella connessione in Impostazioni › Agenti ›
+Anche gli assistenti AI leggono le colonne sensibili mascherate, a meno che tu non spunti **Mostra agli
+assistenti AI i valori delle colonne sensibili** per quella connessione in Impostazioni › Assistenti AI ›
 **Sicurezza**. Viene mascherato anche un campo sensibile dentro un documento MongoDB
-(`user.password`). Quando un agente chiede su cosa stai lavorando, viene mascherata anche una
+(`user.password`). Quando un assistente AI chiede su cosa stai lavorando, viene mascherata anche una
 colonna letta con un altro nome (`SELECT email AS contact`); se l'istruzione la nasconde dietro una
 subquery, viene mascherato tutto il risultato condiviso.
 
-Una regola o un segno rimosso fuori dall'app (un agente con strumenti sui file che modifica
-`settings.toml` o `catalog.db`) non arriva agli agenti finché non lo accetti: l'app te lo chiede, e
-Impostazioni › Agenti › **Sicurezza** lo elenca, con un modo per accettarlo o annullarlo. Quello
+Una regola o un segno rimosso fuori dall'app (un assistente AI con strumenti sui file che modifica
+`settings.toml` o `catalog.db`) non arriva agli assistenti AI finché non lo accetti: l'app te lo chiede, e
+Impostazioni › Assistenti AI › **Sicurezza** lo elenca, con un modo per accettarlo o annullarlo. Quello
 aggiunto fuori dall'app vale subito. Questo copre le modifiche a quei file e nient'altro. Un
-agente che può eseguire comandi come te può leggere il database per altre vie, o il portachiavi
-del sistema in cui vive il sigillo: per tenere i valori lontani da un agente così, eseguilo come
+assistente AI che può eseguire comandi come te può leggere il database per altre vie, o il portachiavi
+del sistema in cui vive il sigillo: per tenere i valori lontani da un assistente AI così, eseguilo come
 un altro utente e dai alla connessione un utente del database senza accesso a quelle colonne.
 
 Una risposta vale per ciò che la domanda elencava: se i file cambiano ancora mentre è aperta,

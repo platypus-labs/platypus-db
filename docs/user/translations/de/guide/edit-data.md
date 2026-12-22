@@ -1,4 +1,4 @@
-<!-- source: 19e81b2b8673 -->
+<!-- source: 61d85de2a48e -->
 [← Benutzerhandbuch](README.md)
 
 # Daten bearbeiten
@@ -54,11 +54,11 @@ Zeilen.
 UTF-8-Text in Textspalten. Bei Dateien über 50 MB wird zuerst nachgefragt; Dateien über 200 MB werden
 abgelehnt.
 
-## Von einem Agenten vorgeschlagene Zeilen
+## Von einem KI-Assistenten vorgeschlagene Zeilen
 
-Wenn ein Agent `propose_edits` aufruft, öffnet sich die Tabelle in ihrem Datenviewer mit den
+Wenn ein KI-Assistent `propose_edits` aufruft, öffnet sich die Tabelle in ihrem Datenviewer mit den
 vorgeschlagenen Zeilen als ausstehenden Änderungen, gefärbt wie deine. Nichts wird geschrieben, bis du
-sie speicherst; verwirf sie, um abzulehnen. Siehe [Agenten](agents.md).
+sie speicherst; verwirf sie, um abzulehnen. Siehe [KI-Assistenten](agents.md).
 
 ## Mehr
 

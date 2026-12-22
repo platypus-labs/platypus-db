@@ -48,11 +48,11 @@ Paste from a spreadsheet with `Ctrl+V` over the cells, or `Ctrl+Shift+V` as new 
 From the grid menu, or the `…` button of the cell editor: bytes go into binary columns and UTF-8
 text into text columns. Files over 50 MB ask first; files over 200 MB are refused.
 
-## Rows proposed by an agent
+## Rows proposed by an AI assistant
 
-When an agent calls `propose_edits`, the table opens in its data viewer with the proposed rows as
+When an AI assistant calls `propose_edits`, the table opens in its data viewer with the proposed rows as
 pending changes, colored like yours. Nothing is written until you save them; discard them to
-refuse. See [Agents](agents.md).
+refuse. See [AI assistants](agents.md).
 
 ## More
 

@@ -36,7 +36,7 @@ window ready in under a second, and a results grid that scrolls through millions
   first, production opens in manual commit, and every save of edited rows leaves an undo script.
 - **Many databases, one app.** PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, ClickHouse,
   SQLite, DuckDB, MongoDB, Redis, Elasticsearch, Cassandra, Snowflake, BigQuery and more, with the same editor and grid.
-- **Ready for agents.** Claude Code, Codex, Cursor and other MCP clients use your saved
+- **Ready for AI assistants.** Claude Code, Codex, Cursor and other MCP clients use your saved
   connections with the access you give each one, and their changes wait for your OK.
 - **Open source.** AGPL-3.0, no account, no telemetry.
 
@@ -84,10 +84,10 @@ server activity; import, export and transfer; projects and seven languages. Ever
 by area: **[docs/user/FEATURES.md](docs/user/FEATURES.md)**. Task by task: the
 [user guide](docs/user/guide/README.md). Keyboard shortcuts: [docs/user/SHORTCUTS.md](docs/user/SHORTCUTS.md).
 
-## Agents (MCP) and the CLI
+## AI assistants (MCP) and the CLI
 
 Claude Code, Codex, Cursor and other MCP clients can use your saved connections, with the access
-you give each one: none, read only (the default) or read and write. A change an agent wants to
+you give each one: none, read only (the default) or read and write. A change an AI assistant wants to
 run opens a dialog in the app first. Setup, tools, limits and the `platypus` CLI:
 [docs/user/AGENTS.md](docs/user/AGENTS.md).
 

@@ -1,4 +1,4 @@
-<!-- source: c5a23b4f7aee -->
+<!-- source: 1105f4045bd6 -->
 # Guía del usuario
 
 Páginas cortas, cada una una tarea para seguir paso a paso. [FEATURES.md](../../../FEATURES.md) sigue
@@ -14,7 +14,7 @@ siendo la referencia, área por área; estas páginas remiten a él para los det
 | Cargar un archivo en una tabla, o enviar una tabla a un archivo o a otra base de datos | [Importar y exportar](import-export.md) |
 | Trabajar en producción sin accidentes | [Seguridad](safety.md) |
 | Organizar las conexiones en proyectos, compartir una consulta o un proyecto con un colega | [Proyectos y uso compartido](projects-sharing.md) |
-| Dejar que Claude Code, Codex u otro agente use mis conexiones | [Agentes](agents.md) |
-| Arreglar una conexión, una descarga de driver, un agente o una actualización | [Solución de problemas y preguntas frecuentes](troubleshooting.md) |
+| Dejar que Claude Code, Codex u otro asistente de IA use mis conexiones | [Asistentes de IA](agents.md) |
+| Arreglar una conexión, una descarga de driver, un asistente de IA o una actualización | [Solución de problemas y preguntas frecuentes](troubleshooting.md) |
 
 Las teclas están en [SHORTCUTS.md](../../../SHORTCUTS.md); en macOS usa `Cmd` en lugar de `Ctrl`.

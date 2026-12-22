@@ -1,4 +1,4 @@
-<!-- source: 7b39ba524d58 -->
+<!-- source: 7536560ab39c -->
 [← Datenbanken](README.md)
 
 # libSQL und Turso
@@ -50,10 +50,10 @@ SQLite für den Navigator.
 - Der Terminalmodus ist nicht verfügbar: libSQL-Server haben keinen Kommandozeilen-Client, mit dem sich Skripte
   ausführen ließen.
 
-## Agenten
+## KI-Assistenten
 
-Schreibgeschützte Agenten und schreibgeschützte Verbindungen verlassen sich allein auf die Prüfung der
-Anweisung; dem Server wird nicht gesagt, Schreibzugriffe abzulehnen. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+Schreibgeschützte KI-Assistenten und schreibgeschützte Verbindungen verlassen sich allein auf die Prüfung der
+Anweisung; dem Server wird nicht gesagt, Schreibzugriffe abzulehnen. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

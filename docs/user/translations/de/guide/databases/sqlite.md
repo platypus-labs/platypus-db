@@ -1,4 +1,4 @@
-<!-- source: eeb36912ad18 -->
+<!-- source: 9179478da068 -->
 [← Datenbanken](README.md)
 
 # SQLite
@@ -22,7 +22,7 @@ fehlender Ordner ist ein Fehler (eher ein Tippfehler oder ein nicht eingebundene
 ein relativer Pfad, der nicht existiert: Gib den vollständigen Pfad an. Eine Datei, die keine
 SQLite-Datenbank ist, wird beim Verbinden abgelehnt.
 
-Eine schreibgeschützte Verbindung (und ein schreibgeschützter Agent) öffnet die Datei nur lesend, sodass
+Eine schreibgeschützte Verbindung (und ein schreibgeschützter KI-Assistent) öffnet die Datei nur lesend, sodass
 SQLite selbst einen Schreibzugriff ablehnt. SSL-, SSH- und Proxy-Einstellungen gelten nicht für eine
 eingebettete Datenbank.
 
@@ -46,17 +46,17 @@ das Journal) beschreiben dürfen. Auf eine belegte Datei wird gewartet, bevor ei
 - Metadatensuche, Objekt-DDL sowie Exporte, Importe und Kopien wie bei jeder SQL-Datenbank.
 - Der Terminalmodus führt `sqlite3` aus, falls es im PATH liegt.
 
-## Agenten
+## KI-Assistenten
 
-Schreibgeschützte Agenten und schreibgeschützte Verbindungen öffnen die Datei nur lesend und führen ihre
+Schreibgeschützte KI-Assistenten und schreibgeschützte Verbindungen öffnen die Datei nur lesend und führen ihre
 Abfragen mit `query_only` aus. `estimate_change` hat bei SQLite keine Zeilenschätzung zu bieten. Siehe
-[Agenten und die CLI](../../../../AGENTS.md).
+[KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 
 - Ein anderer Prozess hält die Datei vielleicht: Die App wartet bis zu 5 Sekunden auf eine belegte Datei,
   dann meldet SQLite es.
-- Bei der Anweisung eines Agenten, die `load_extension(…)` aufruft, wird zuerst nachgefragt, wie bei einer
+- Bei der Anweisung eines KI-Assistenten, die `load_extension(…)` aufruft, wird zuerst nachgefragt, wie bei einer
   Änderung.
 
 ## Getestet auf

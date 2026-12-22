@@ -1,4 +1,4 @@
-<!-- source: 1206da228de0 -->
+<!-- source: 638c4fce1c54 -->
 [← Database](README.md)
 
 # IBM Db2 e ODBC (Windows)
@@ -82,10 +82,10 @@ Quelli che ha il login del database. Il navigator usa le chiamate di catalogo di
   della sessione e lo dice.
 - La modalità terminale non è disponibile.
 
-## Agenti
+## Assistenti AI
 
-Gli agenti in sola lettura si affidano solo al controllo delle istruzioni. Vedi
-[Agenti e la CLI](../../../../AGENTS.md).
+Gli assistenti AI in sola lettura si affidano solo al controllo delle istruzioni. Vedi
+[Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

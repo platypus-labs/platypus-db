@@ -1,4 +1,4 @@
-<!-- source: 1206da228de0 -->
+<!-- source: 638c4fce1c54 -->
 [← Datenbanken](README.md)
 
 # IBM Db2 und ODBC (Windows)
@@ -79,10 +79,10 @@ Was immer die Datenbankanmeldung hat. Der Navigator nutzt die Katalogaufrufe von
   der Sitzung zurück und sagt das.
 - Der Terminalmodus ist nicht verfügbar.
 
-## Agenten
+## KI-Assistenten
 
-Schreibgeschützte Agenten verlassen sich allein auf die Prüfung der Anweisung. Siehe
-[Agenten und die CLI](../../../../AGENTS.md).
+Schreibgeschützte KI-Assistenten verlassen sich allein auf die Prüfung der Anweisung. Siehe
+[KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

@@ -1255,7 +1255,7 @@ export function ConnectionDialog({ initial, existing, projects, memberOf, driver
                 checked={!!conn.restrictions?.no_export}
                 onChange={(e) => set("restrictions", { ...conn.restrictions, no_export: e.target.checked })}
               />
-              {t("No exports: its data goes to no file, other database or agent")}
+              {t("No exports: its data goes to no file, other database or AI assistant")}
             </label>
 
             <label className="check">
@@ -1271,7 +1271,7 @@ export function ConnectionDialog({ initial, existing, projects, memberOf, driver
             </section>
 
             <section className="form-section">
-            <h3>{t("Agents")}</h3>
+            <h3>{t("AI assistants")}</h3>
             <AgentAccessField conn={conn} onChange={(access) => set("agent_access", access)} />
             </section>
 

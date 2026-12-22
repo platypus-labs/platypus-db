@@ -118,7 +118,7 @@ async function agentCalls(dir) {
 
 async function openAgents(page) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`${panel("setup")} !== null`);
 }
 
@@ -145,7 +145,7 @@ async function activity(page, dir, shots) {
   await page.waitFor(`${callTools}.length === 5`);
   await page.eval(setValue(`document.querySelector('[data-filter="text"]')`, "odd name"));
   await page.waitFor(`${callTools}.length === 0`);
-  assert.match(await page.eval(`document.querySelector('.agent-calls').textContent`), /No agent calls yet/);
+  assert.match(await page.eval(`document.querySelector('.agent-calls').textContent`), /No AI assistant calls yet/);
   await page.eval(setValue(`document.querySelector('[data-filter="status"]')`, ""));
   await page.waitFor(`JSON.stringify(${callTools}) === '["sample_rows"]'`);
   // A row opens to its whole arguments.

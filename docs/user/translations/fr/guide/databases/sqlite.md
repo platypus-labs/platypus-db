@@ -1,4 +1,4 @@
-<!-- source: eeb36912ad18 -->
+<!-- source: 9179478da068 -->
 [← Bases de données](README.md)
 
 # SQLite
@@ -22,7 +22,7 @@ absent est une erreur (plutôt une faute de frappe ou un lecteur non monté), de
 n'existe pas : donnez le chemin complet. Un fichier qui n'est pas une base de données SQLite est refusé à la
 connexion.
 
-Une connexion en lecture seule (et un agent en lecture seule) ouvre le fichier en lecture seule, si bien que
+Une connexion en lecture seule (et un assistant IA en lecture seule) ouvre le fichier en lecture seule, si bien que
 SQLite lui-même refuse une écriture. Les réglages SSL, SSH et proxy ne s'appliquent pas à une base de
 données embarquée.
 
@@ -46,17 +46,17 @@ Ceux du système d'exploitation : l'application doit pouvoir lire le fichier, et
   données SQL.
 - Le mode terminal exécute `sqlite3`, s'il est dans le PATH.
 
-## Agents
+## Assistants IA
 
-Les agents en lecture seule et les connexions en lecture seule ouvrent le fichier en lecture seule, et
+Les assistants IA en lecture seule et les connexions en lecture seule ouvrent le fichier en lecture seule, et
 exécutent leurs requêtes avec `query_only`. `estimate_change` n'a pas d'estimation de lignes à donner sur
-SQLite. Voir [Agents et la CLI](../../../../AGENTS.md).
+SQLite. Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 
 - Un autre processus peut tenir le fichier : l'application attend jusqu'à 5 secondes pour un fichier occupé,
   puis SQLite signale l'erreur.
-- L'instruction d'un agent qui appelle `load_extension(…)` fait d'abord l'objet d'une question, comme une
+- L'instruction d'un assistant IA qui appelle `load_extension(…)` fait d'abord l'objet d'une question, comme une
   modification.
 
 ## Testé sur

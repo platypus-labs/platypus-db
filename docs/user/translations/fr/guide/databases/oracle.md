@@ -1,4 +1,4 @@
-<!-- source: fd0bf4386fb3 -->
+<!-- source: 1301dd2321c0 -->
 [← Bases de données](README.md)
 
 # Oracle
@@ -63,11 +63,11 @@ seconde session avec `ALTER SYSTEM CANCEL SQL`, ce qui demande ce privilège, et
 - Pas d'onglets sessions, verrous, tableau de bord, instructions, utilisateurs ou paramètres.
 - Le mode terminal n'est pas disponible.
 
-## Agents
+## Assistants IA
 
-Les agents en lecture seule reposent sur la seule vérification de l'instruction : Oracle n'a pas ici de session
+Les assistants IA en lecture seule reposent sur la seule vérification de l'instruction : Oracle n'a pas ici de session
 en lecture seule côté serveur. Une instruction qui appelle un package Oracle, comme `UTL_HTTP`, fait l'objet
-d'une question avant de s'exécuter, comme une modification. Voir [Agents et la CLI](../../../../AGENTS.md).
+d'une question avant de s'exécuter, comme une modification. Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

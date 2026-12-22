@@ -1,4 +1,4 @@
-<!-- source: b5b424fa73d7 -->
+<!-- source: 7272ec170ae2 -->
 [← Bases de datos](README.md)
 
 # ClickHouse
@@ -60,13 +60,13 @@ inicio de sesión ve lo que ClickHouse le deja ver allí. Las pestañas leen:
   por sí sola.
 - Sin claves foráneas ni restricciones de unicidad (la clave primaria solo ordena los datos).
 
-## Agentes
+## Asistentes de IA
 
-Un agente de solo lectura, y una conexión de solo lectura, envían cada sentencia salvo `SET` con
+Un asistente de IA de solo lectura, y una conexión de solo lectura, envían cada sentencia salvo `SET` con
 `readonly = 1`, así que el servidor rechaza las escrituras y las funciones de tabla que llegan a otros
-servidores o a sus archivos (`url`, `s3`, `remote`, `file` y similares). La sentencia de un agente
+servidores o a sus archivos (`url`, `s3`, `remote`, `file` y similares). La sentencia de un asistente de IA
 también se comprueba contra una lista de funciones de tabla que solo leen datos locales. Consulta
-[Agentes y la CLI](../../../../AGENTS.md). El modo terminal no está disponible: `clickhouse-client` usa el
+[Asistentes de IA y la CLI](../../../../AGENTS.md). El modo terminal no está disponible: `clickhouse-client` usa el
 puerto nativo.
 
 ## Límites conocidos

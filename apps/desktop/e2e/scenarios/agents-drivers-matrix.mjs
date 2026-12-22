@@ -4,7 +4,7 @@
 // - a connection whose agent access is "read_only" lists as such, refuses writes however they
 //   are written (DML, DDL, TRUNCATE, commands of Redis that change keys) with "read-only for
 //   agents", runs reads, and the database is unchanged afterwards;
-// - a connection of "read_write" with "Ask before agents change data" on waits for the user in
+// - a connection of "read_write" with "Ask before AI assistants change data" on waits for the user in
 //   the app: the question shows the statement; refused (the agent reads the reason, nothing
 //   changed), allowed once (the change is made; the next one asks again) and allowed for the
 //   session (the next runs unasked); a read never asks.

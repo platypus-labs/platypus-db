@@ -1,4 +1,4 @@
-<!-- source: 2a42aace96dc -->
+<!-- source: 6ba458ada913 -->
 [← Database](README.md)
 
 # Elasticsearch e OpenSearch
@@ -66,11 +66,11 @@ che l'utente può vedere; non ci sono schede di amministrazione.
   builder, importazione SQL, snapshot prima delle modifiche, né modalità terminale.
 - Il visualizzatore dei dati non ha la barra di filtro e ordinamento.
 
-## Agenti
+## Assistenti AI
 
 `run_query` e `sample_rows` funzionano con le richieste della console e con SQL, e di una richiesta
 che cambia dati si chiede prima. Rifiutati su Elasticsearch e OpenSearch: `explain`,
-`get_er_diagram`, `propose_edits` e `query_across_databases`. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+`get_er_diagram`, `propose_edits` e `query_across_databases`. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

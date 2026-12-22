@@ -1,4 +1,4 @@
-<!-- source: 1206da228de0 -->
+<!-- source: 638c4fce1c54 -->
 [← Bases de datos](README.md)
 
 # IBM Db2 y ODBC (Windows)
@@ -81,10 +81,10 @@ administración.
   transacción de la sesión y lo dice.
 - El modo terminal no está disponible.
 
-## Agentes
+## Asistentes de IA
 
-Los agentes de solo lectura dependen solo de la comprobación de la sentencia. Consulta
-[Agentes y la CLI](../../../../AGENTS.md).
+Los asistentes de IA de solo lectura dependen solo de la comprobación de la sentencia. Consulta
+[Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

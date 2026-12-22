@@ -44,7 +44,7 @@ export default async function (page, ctx) {
 
     // The user allows writes.
     await editConnection(page, NAME);
-    await page.eval(fill(formField("Agent access"), "read_write"));
+    await page.eval(fill(formField("AI assistant access"), "read_write"));
     await saveForm(page);
     const write = await run(update("x", 1));
     assert.equal(write.error, false, write.text);

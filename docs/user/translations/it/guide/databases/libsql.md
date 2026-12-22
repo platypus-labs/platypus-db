@@ -1,4 +1,4 @@
-<!-- source: 7b39ba524d58 -->
+<!-- source: 7536560ab39c -->
 [← Database](README.md)
 
 # libSQL e Turso
@@ -50,11 +50,11 @@ per il navigator.
 - La modalità terminale non è disponibile: i server libSQL non hanno un client a riga di comando con
   cui eseguire script.
 
-## Agenti
+## Assistenti AI
 
-Gli agenti in sola lettura e le connessioni in sola lettura si affidano solo al controllo delle
+Gli assistenti AI in sola lettura e le connessioni in sola lettura si affidano solo al controllo delle
 istruzioni; al server non viene detto di rifiutare le scritture. Vedi
-[Agenti e la CLI](../../../../AGENTS.md).
+[Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

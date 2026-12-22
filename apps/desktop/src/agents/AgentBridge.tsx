@@ -69,7 +69,7 @@ export function AgentBridge() {
       <h3>{t("Bridge with the open app")}</h3>
       <p className="muted small">
         {t(
-          "While PlatypusDB is open, agents reach it on a port of this computer only, with a token: they see the sessions open here, show in the top bar while connected, and ask here before a change. MCP clients that speak HTTP can also connect to it directly.",
+          "While PlatypusDB is open, AI assistants reach it on a port of this computer only, with a token: they see the sessions open here, show in the top bar while connected, and ask here before a change. MCP clients that speak HTTP can also connect to it directly.",
         )}
       </p>
       <div className="row tight">

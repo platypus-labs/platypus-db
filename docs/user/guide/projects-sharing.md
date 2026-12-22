@@ -30,7 +30,7 @@ details are in [FEATURES.md](../FEATURES.md#workspace) and
    enters their own passwords.
 3. After a change in the folder, run **Read the shared folder again** from the project's menu.
 
-Safe by design: a connection that is new from a shared project gives agents **no access** on your
+Safe by design: a connection that is new from a shared project gives AI assistants **no access** on your
 computer until you choose otherwise, and statements the file runs at every connect are shown first
 and run only after you approve that exact text.
 

@@ -21,7 +21,7 @@ folder is an error (more likely a typo or a drive not mounted), and so is a rela
 does not exist: give the full path. A file that is not a SQLite database is refused when you
 connect.
 
-A read-only connection (and a read-only agent) opens the file read-only, so SQLite itself refuses
+A read-only connection (and a read-only AI assistant) opens the file read-only, so SQLite itself refuses
 a write. SSL, SSH and proxy settings do not apply to an embedded database.
 
 ## Privileges
@@ -43,17 +43,17 @@ journal) to change anything. A busy file is waited for before an error.
 - Metadata search, object DDL, and exports, imports and copies like any SQL database.
 - Terminal mode runs `sqlite3`, if it is on the PATH.
 
-## Agents
+## AI assistants
 
-Read-only agents and read-only connections open the file read-only, and run their queries with
+Read-only AI assistants and read-only connections open the file read-only, and run their queries with
 `query_only`. `estimate_change` has no row estimate to give on SQLite. See
-[Agents and the CLI](../../AGENTS.md).
+[AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 
 - Another process may be holding the file: the app waits up to 5 seconds for a busy file, then SQLite
   reports it.
-- An agent's statement that calls `load_extension(…)` is asked about first, like a change.
+- An AI assistant's statement that calls `load_extension(…)` is asked about first, like a change.
 
 ## Tested on
 

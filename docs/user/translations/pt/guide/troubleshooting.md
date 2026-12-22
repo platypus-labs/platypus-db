@@ -1,4 +1,4 @@
-<!-- source: 25c359215e93 -->
+<!-- source: 9caef15437ce -->
 [← Guia do usuário](README.md)
 
 # Solução de problemas e FAQ
@@ -95,25 +95,25 @@ biblioteca na primeira vez em que são usados. O popup diz "Baixando o driver `<
 Configurações › **Drivers** lista o que foi baixado, remove um driver e mostra os drivers ODBC do
 sistema. Uma remoção que o Windows recusou é concluída na próxima inicialização.
 
-## Um agente não vê uma conexão
+## Um assistente de IA não vê uma conexão
 
 Siga esta lista de cima para baixo.
 
-1. **O acesso está desativado.** O agente responde "`<name>` is not available to agents". Em
-   Configurações › **Agentes** › **Segurança**, defina a conexão como **Somente leitura** ou
+1. **O acesso está desativado.** O assistente de IA responde "`<name>` is not available to agents". Em
+   Configurações › **Assistentes de IA** › **Segurança**, defina a conexão como **Somente leitura** ou
    **Leitura e gravação**. Uma conexão vinda de um projeto compartilhado começa em **Desativado** no
    seu computador.
-2. **Uma senha mestra.** O agente responde "the saved password of `<name>` is locked by
+2. **Uma senha mestra.** O assistente de IA responde "the saved password of `<name>` is locked by
    PlatypusDB's master password, which agents cannot enter". Dê a essa conexão um comando de senha
    ou um `.pgpass`, ou desative a senha mestra.
-3. **A senha é pedida a cada vez.** O agente responde "`<name>` asks for its password at each
+3. **A senha é pedida a cada vez.** O assistente de IA responde "`<name>` asks for its password at each
    connection, and agents cannot type it". Salve-a no chaveiro, ou use um `.pgpass` ou um comando
    de senha.
 4. **Gravações recusadas.** As conexões de produção e as somente leitura nunca passam de somente
-   leitura; nas outras, a alteração espera a sua resposta no app ([Agentes](agents.md)).
+   leitura; nas outras, a alteração espera a sua resposta no app ([Assistentes de IA](agents.md)).
 5. **O cliente não foi reiniciado** depois de **Instalar**, ou a entrada está faltando:
-   Configurações › **Agentes** › **Configuração** diz se o PlatypusDB está no arquivo do cliente.
-6. **Uma cópia portátil ou outro perfil.** O agente lê as conexões do perfil a partir do qual foi
+   Configurações › **Assistentes de IA** › **Configuração** diz se o PlatypusDB está no arquivo do cliente.
+6. **Uma cópia portátil ou outro perfil.** O assistente de IA lê as conexões do perfil a partir do qual foi
    iniciado; um cliente configurado com o app instalado não vê a pasta `data` de uma cópia portátil.
 
 ## A cópia portátil

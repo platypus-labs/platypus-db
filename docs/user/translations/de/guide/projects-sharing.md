@@ -1,4 +1,4 @@
-<!-- source: aa482a6e3843 -->
+<!-- source: 356233aec794 -->
 [← Benutzerhandbuch](README.md)
 
 # Projekte und Teilen
@@ -33,7 +33,7 @@ angezeigt wird. Die Details stehen in [FEATURES.md](../../../FEATURES.md#workspa
    öffnen…**, wählt den Ordner und gibt die eigenen Passwörter ein.
 3. Nach einer Änderung im Ordner führst du im Menü des Projekts **Geteilten Ordner erneut lesen** aus.
 
-Sicher von Haus aus: Eine Verbindung, die neu aus einem geteilten Projekt kommt, gibt Agenten auf
+Sicher von Haus aus: Eine Verbindung, die neu aus einem geteilten Projekt kommt, gibt KI-Assistenten auf
 deinem Computer **keinen Zugriff**, bis du etwas anderes wählst, und Anweisungen, die die Datei bei
 jedem Verbindungsaufbau ausführt, werden zuerst angezeigt und erst ausgeführt, nachdem du genau diesen
 Text freigegeben hast.

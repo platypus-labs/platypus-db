@@ -1,4 +1,4 @@
-<!-- source: a2b0bfe9784d -->
+<!-- source: 1994444e959d -->
 [← Bancos de dados](README.md)
 
 # PostgreSQL, CockroachDB, YugabyteDB, TimescaleDB e os demais
@@ -71,7 +71,7 @@ Kerberos, a conexão é recusada e diz isso.
 *Transaction mode* no formulário (ou adicione `pgbouncer=true` à URL). As instruções então rodam sem
 nome, porque a próxima transação pode estar em outra sessão do servidor. O formulário sugere isso
 para hosts terminados em `.pooler.supabase.com` e para hosts do Neon com `-pooler` no nome. Nesse
-modo o depurador PL/pgSQL fica desativado, e as sessões somente leitura dos agentes dependem só da
+modo o depurador PL/pgSQL fica desativado, e as sessões somente leitura dos assistentes de IA dependem só da
 verificação da instrução.
 
 Os outros servidores têm tiles próprios, que só definem padrões:
@@ -124,13 +124,13 @@ sem chave é editada pelo seu `rowid` oculto. TimescaleDB (testado), Supabase, N
 testados contra os serviços) são PostgreSQL para o app, com tudo o que está acima; o que um serviço
 hospedado restringe para o seu papel é regra dele.
 
-## Agentes
+## Assistentes de IA
 
-Agentes somente leitura e conexões somente leitura abrem a sessão com
+Assistentes de IA somente leitura e conexões somente leitura abrem a sessão com
 `default_transaction_read_only` (PostgreSQL, CockroachDB e YugabyteDB), então o próprio servidor
 recusa gravações; atrás de um pooler em modo de transação, só a verificação da instrução o faz.
 `server_activity` e `top_queries` funcionam no PostgreSQL propriamente dito, não no CockroachDB nem
-no YugabyteDB. Veja [Agentes e a CLI](../../../../AGENTS.md).
+no YugabyteDB. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

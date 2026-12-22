@@ -1,4 +1,4 @@
-<!-- source: eeb36912ad18 -->
+<!-- source: 9179478da068 -->
 [← Bancos de dados](README.md)
 
 # SQLite
@@ -22,7 +22,7 @@ pasta inexistente é um erro (mais provavelmente um erro de digitação ou uma u
 um caminho relativo que não existe também: informe o caminho completo. Um arquivo que não é um banco
 de dados SQLite é recusado na conexão.
 
-Uma conexão somente leitura (e um agente somente leitura) abre o arquivo somente para leitura, então
+Uma conexão somente leitura (e um assistente de IA somente leitura) abre o arquivo somente para leitura, então
 o próprio SQLite recusa uma gravação. As configurações de SSL, SSH e proxy não se aplicam a um banco
 de dados embutido.
 
@@ -47,17 +47,17 @@ journal) para alterar qualquer coisa. Um arquivo ocupado é aguardado antes de u
   dados SQL.
 - O modo terminal executa o `sqlite3`, se ele estiver no PATH.
 
-## Agentes
+## Assistentes de IA
 
-Agentes somente leitura e conexões somente leitura abrem o arquivo somente para leitura, e executam
+Assistentes de IA somente leitura e conexões somente leitura abrem o arquivo somente para leitura, e executam
 as consultas com `query_only`. `estimate_change` não tem estimativa de linhas para dar no SQLite.
-Veja [Agentes e a CLI](../../../../AGENTS.md).
+Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 
 - Outro processo pode estar segurando o arquivo: o app espera até 5 segundos por um arquivo ocupado,
   depois o SQLite relata o erro.
-- Uma instrução de agente que chama `load_extension(…)` é perguntada antes, como uma alteração.
+- Uma instrução de assistente de IA que chama `load_extension(…)` é perguntada antes, como uma alteração.
 
 ## Testado em
 

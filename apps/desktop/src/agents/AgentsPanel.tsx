@@ -27,8 +27,8 @@ type Page = "setup" | "activity" | "security";
 /** What the row of a connection agents cannot open says after its access. */
 function blockerNote(blocker: AgentBlocker): string {
   return blocker === "asks_password"
-    ? t("asks for its password at each connection: agents cannot open it")
-    : t("password locked by the master password: agents cannot open it");
+    ? t("asks for its password at each connection: AI assistants cannot open it")
+    : t("password locked by the master password: AI assistants cannot open it");
 }
 
 /** A registration that still starts the old server, and how to replace it. */
@@ -57,7 +57,7 @@ function StaleNotice({ stale }: { stale: StaleRegistration }) {
 
 /** What each access level lets agents do, as the detail panel explains it. */
 const LEVEL_NOTES: Record<AgentAccess, string> = {
-  off: msg("Agents do not see this connection."),
+  off: msg("AI assistants do not see this connection."),
   read_only: msg("They can read the data and the schema, and change nothing."),
   read_write: msg("They can also change data, within the connection's safety settings."),
 };
@@ -67,7 +67,7 @@ function AccessLevels({ connection, onChange }: { connection: SavedConnection; o
   const current = effectiveAgentAccess(connection);
   const kept = !!connection.restrictions?.no_export;
   return (
-    <div className="agent-levels" role="radiogroup" aria-label={t("Agent access")}>
+    <div className="agent-levels" role="radiogroup" aria-label={t("AI assistant access")}>
       {AGENT_ACCESS.map((a) => (
         <label key={a.value} className={`agent-level${a.value === current ? " on" : ""}`} data-level={a.value}>
           <input
@@ -144,7 +144,7 @@ function AgentSecurity({
           <thead>
             <tr>
               <th>{t("Connection")}</th>
-              <th>{t("Agent access")}</th>
+              <th>{t("AI assistant access")}</th>
             </tr>
           </thead>
           <tbody>
@@ -203,7 +203,7 @@ function AgentSecurity({
           />
         )}
         {chosen && (
-          <aside className="agent-detail" aria-label={t("Agent access")} style={{ width: detailWidth }}>
+          <aside className="agent-detail" aria-label={t("AI assistant access")} style={{ width: detailWidth }}>
             <header>
               <DriverIcon driver={chosen.driver} />
               <strong>{chosen.name}</strong>
@@ -214,7 +214,7 @@ function AgentSecurity({
               onChange={(agent_access) => save(chosen, () => ({ agent_access }))}
             />
             {chosenBlocker && <p className="small agent-blocked">{blockerNote(chosenBlocker)}</p>}
-            <label className="check" title={t("Sensitive columns read as •••••• for agents unless this is on. It lowers accidents; only the database's own permissions stop a determined agent.")}>
+            <label className="check" title={t("Sensitive columns read as •••••• for AI assistants unless this is on. It lowers accidents; only the database's own permissions stop a determined AI assistant.")}>
               <input
                 type="checkbox"
                 data-field="agent_values"
@@ -224,7 +224,7 @@ function AgentSecurity({
                   save(chosen, () => ({ agent_values }));
                 }}
               />
-              <span>{t("Show agents the values of sensitive columns")}</span>
+              <span>{t("Show AI assistants the values of sensitive columns")}</span>
             </label>
             <AgentLimitFields
               key={chosen.id}
@@ -243,7 +243,7 @@ function AgentSecurity({
       </div>
       <p className="muted small">
         {t(
-          "Change a connection's access in its settings, under Agent access. Read only is the default; production and read-only connections are never more than read only.",
+          "Change a connection's access in its settings, under AI assistant access. Read only is the default; production and read-only connections are never more than read only.",
         )}
       </p>
     </>
@@ -323,10 +323,10 @@ export function AgentsPanel() {
   return (
     <div className="agents-panel">
       <details className="agents-intro muted small">
-        <summary>{t("Agents use your saved connections through PlatypusDB's MCP server. How it works")}</summary>
+        <summary>{t("AI assistants use your saved connections through PlatypusDB's MCP server. How it works")}</summary>
         <p>
         {tNodes(
-          "Agents use your saved connections through PlatypusDB's MCP server: the app itself, started with {mcp}. They start it by themselves, without a window: PlatypusDB need not be open, unless agents must ask before their changes (Settings › Safety). Passwords never reach them, and their queries go into the history with the agent's name.",
+          "AI assistants use your saved connections through PlatypusDB's MCP server: the app itself, started with {mcp}. They start it by themselves, without a window: PlatypusDB need not be open, unless AI assistants must ask before their changes (Settings › Safety). Passwords never reach them, and their queries go into the history with the AI assistant's name.",
           { mcp: <code>--mcp</code> },
         )}
         </p>
@@ -335,7 +335,7 @@ export function AgentsPanel() {
       {vault && (
         <div className="notice small" data-notice="vault">
           {t(
-            "The master password is on: agents cannot read the passwords saved in PlatypusDB. Give the connections agents use a password command or .pgpass.",
+            "The master password is on: AI assistants cannot read the passwords saved in PlatypusDB. Give the connections AI assistants use a password command or .pgpass.",
           )}
         </div>
       )}

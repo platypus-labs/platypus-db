@@ -1,4 +1,4 @@
-<!-- source: fd0bf4386fb3 -->
+<!-- source: 1301dd2321c0 -->
 [← Bases de datos](README.md)
 
 # Oracle
@@ -62,12 +62,12 @@ eso falla abandona la sesión (su transacción se revierte y se abre una conexi�
 - Sin pestañas de sesiones, bloqueos, panel, sentencias, usuarios ni parámetros.
 - El modo terminal no está disponible.
 
-## Agentes
+## Asistentes de IA
 
-Los agentes de solo lectura dependen solo de la comprobación de la sentencia: aquí Oracle no tiene
+Los asistentes de IA de solo lectura dependen solo de la comprobación de la sentencia: aquí Oracle no tiene
 sesión de solo lectura en el servidor. Una sentencia que llama a un paquete de Oracle, como
 `UTL_HTTP`, se pregunta antes de ejecutarse, como un cambio. Consulta
-[Agentes y la CLI](../../../../AGENTS.md).
+[Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

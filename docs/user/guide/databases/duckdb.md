@@ -60,14 +60,14 @@ file share one instance. Terminal mode is therefore not offered.
   creates it again and copies its rows.
 - Imports go through DuckDB's appender, in the session's transaction.
 
-## Agents
+## AI assistants
 
-A read-only agent, and a read-only connection, open the database file read-only, when no other
+A read-only AI assistant, and a read-only connection, open the database file read-only, when no other
 session of the app already holds it open; an in-memory database or a data file is never
-read-only, and the statement check stops writes there. Agents' DuckDB sessions cannot read or write
+read-only, and the statement check stops writes there. AI assistants' DuckDB sessions cannot read or write
 other files nor load extensions, and close the file after each call so that the app can open it.
 `query_across_databases` runs in a DuckDB of its own that the app downloads like this one. See
-[Agents and the CLI](../../AGENTS.md).
+[AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

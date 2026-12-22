@@ -25,7 +25,7 @@ dot after a page's name means it holds settings.
 - **General**: host, port, user, database and where the password comes from (below).
 - **Appearance and safety**: the environment (Development, Test or Production), a color, the
   **Read-only (refuses changes to data)** box, the boxes that stop exports and data editing,
-  and the agents' access. See [Safety](safety.md) and [Agents](agents.md).
+  and the AI assistants' access. See [Safety](safety.md) and [AI assistants](agents.md).
 - **Network**: SSH tunnel, SSL mode and certificates, proxy, port forward and commands around the
   connection.
 - **Init**: a variables file, a default schema or time zone, and statements that run at every
@@ -39,7 +39,7 @@ In **General**, the password comes from one of:
   was saved for: if you change the host, the port or the SSH servers on the way, it asks you to type
   the password for that test. Another database of the same PostgreSQL or MySQL server is not another
   server.
-- **Ask every time**: typed at each connection. Agents cannot open such a connection.
+- **Ask every time**: typed at each connection. AI assistants cannot open such a connection.
 - **.pgpass file** (PostgreSQL only; the connection's host, port, database and user pick the
   line, as libpq does).
 - **Shell command**: a command that prints the password.
@@ -69,8 +69,8 @@ A master password keeps the saved passwords in an encrypted file instead of the 
 2. Click **Set a master password…**, type it twice (8 characters at least) and confirm.
 3. To go back to the keychain, click **Turn off…** on the same page. **Lock now** locks at once.
 
-It cannot be recovered: without it the saved passwords are lost. Agents cannot enter it (see
-[Troubleshooting](troubleshooting.md#an-agent-does-not-see-a-connection)).
+It cannot be recovered: without it the saved passwords are lost. AI assistants cannot enter it (see
+[Troubleshooting](troubleshooting.md#an-ai-assistant-does-not-see-a-connection)).
 
 ## TLS
 

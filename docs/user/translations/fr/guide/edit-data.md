@@ -1,4 +1,4 @@
-<!-- source: 19e81b2b8673 -->
+<!-- source: 61d85de2a48e -->
 [← Guide utilisateur](README.md)
 
 # Modifier les données
@@ -54,11 +54,11 @@ Depuis le menu de la grille, ou le bouton `…` de l'éditeur de cellule : les o
 binaires et le texte UTF-8 dans les colonnes de texte. Les fichiers de plus de 50 Mo demandent d'abord une
 confirmation ; ceux de plus de 200 Mo sont refusés.
 
-## Lignes proposées par un agent
+## Lignes proposées par un assistant IA
 
-Quand un agent appelle `propose_edits`, la table s'ouvre dans sa visionneuse de données avec les lignes
+Quand un assistant IA appelle `propose_edits`, la table s'ouvre dans sa visionneuse de données avec les lignes
 proposées comme modifications en attente, colorées comme les vôtres. Rien n'est écrit tant que vous ne les
-enregistrez pas ; abandonnez-les pour refuser. Voir [Agents](agents.md).
+enregistrez pas ; abandonnez-les pour refuser. Voir [Assistants IA](agents.md).
 
 ## Pour aller plus loin
 

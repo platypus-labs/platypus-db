@@ -68,7 +68,7 @@ asking for Kerberos, the connection is refused and says so.
 mode* in the form (or add `pgbouncer=true` to the URL). Statements then run unnamed, because the
 next transaction may be on another server session. The form suggests it for hosts ending in
 `.pooler.supabase.com` and for Neon hosts with `-pooler` in the name. In that mode the
-PL/pgSQL debugger is off, and agents' read-only sessions rely on the statement check alone.
+PL/pgSQL debugger is off, and AI assistants' read-only sessions rely on the statement check alone.
 
 The other servers have tiles of their own, which only set defaults:
 
@@ -120,12 +120,12 @@ hidden `rowid`. TimescaleDB (tested), Supabase, Neon and AlloyDB (not tested aga
 services) are PostgreSQL to the app, with everything above; what a hosted service restricts for
 your role is its own rule.
 
-## Agents
+## AI assistants
 
-Read-only agents and read-only connections open the session with `default_transaction_read_only`
+Read-only AI assistants and read-only connections open the session with `default_transaction_read_only`
 (PostgreSQL, CockroachDB and YugabyteDB), so the server itself refuses writes; behind a
 transaction-mode pooler only the statement check does. `server_activity` and `top_queries` work on
-PostgreSQL proper, not on CockroachDB or YugabyteDB. See [Agents and the CLI](../../AGENTS.md).
+PostgreSQL proper, not on CockroachDB or YugabyteDB. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

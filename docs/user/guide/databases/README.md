@@ -108,9 +108,9 @@ which refuse it.
 Not tested at all: Azure SQL, Supabase, Neon, AlloyDB, Turso's cloud, Snowflake, BigQuery,
 Databricks and IBM Db2.
 
-## Agents
+## AI assistants
 
-[Agents and the CLI](../../AGENTS.md) works on every database above. The differences are on each
+[AI assistants and the CLI](../../AGENTS.md) works on every database above. The differences are on each
 page: how a read-only session is made (the server refuses writes on PostgreSQL, CockroachDB,
 YugabyteDB, MySQL, MariaDB, SQLite, DuckDB and ClickHouse; everywhere else the statement check
 alone), and what is refused (`explain` on MongoDB, Redis, Elasticsearch and Cassandra;

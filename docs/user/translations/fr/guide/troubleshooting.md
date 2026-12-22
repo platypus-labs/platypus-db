@@ -1,4 +1,4 @@
-<!-- source: 25c359215e93 -->
+<!-- source: 9caef15437ce -->
 [← Guide utilisateur](README.md)
 
 # Dépannage et FAQ
@@ -97,24 +97,24 @@ bibliothèque à la première utilisation. La fenêtre dit « Téléchargement d
 Paramètres › **Pilotes** liste ce qui est téléchargé, supprime un pilote, et montre les pilotes ODBC du
 système. Une suppression que Windows a refusée se termine au prochain démarrage.
 
-## Un agent ne voit pas une connexion
+## Un assistant IA ne voit pas une connexion
 
 Parcourez cette liste dans l'ordre.
 
-1. **L'accès est désactivé.** L'agent répond « `<name>` is not available to agents ». Dans Paramètres ›
-   **Agents** › **Sécurité**, mettez la connexion sur **Lecture seule** ou **Lecture et écriture**. Une
+1. **L'accès est désactivé.** L'assistant IA répond « `<name>` is not available to assistants IA ». Dans Paramètres ›
+   **Assistants IA** › **Sécurité**, mettez la connexion sur **Lecture seule** ou **Lecture et écriture**. Une
    connexion venue d'un projet partagé démarre sur **Désactivé** sur votre ordinateur.
-2. **Un mot de passe principal.** L'agent répond « the saved password of `<name>` is locked by
-   PlatypusDB's master password, which agents cannot enter ». Donnez à cette connexion une commande de mot
+2. **Un mot de passe principal.** L'assistant IA répond « the saved password of `<name>` is locked by
+   PlatypusDB's master password, which assistants IA cannot enter ». Donnez à cette connexion une commande de mot
    de passe ou `.pgpass`, ou désactivez le mot de passe principal.
-3. **Le mot de passe est demandé à chaque fois.** L'agent répond « `<name>` asks for its password at each
-   connection, and agents cannot type it ». Enregistrez-le dans le trousseau, ou utilisez `.pgpass` ou une
+3. **Le mot de passe est demandé à chaque fois.** L'assistant IA répond « `<name>` asks for its password at each
+   connection, and assistants IA cannot type it ». Enregistrez-le dans le trousseau, ou utilisez `.pgpass` ou une
    commande de mot de passe.
 4. **Écritures refusées.** Les connexions de production et en lecture seule ne dépassent jamais la lecture
-   seule ; sur les autres, la modification attend votre réponse dans l'application ([Agents](agents.md)).
-5. **Le client n'a pas été redémarré** après **Installer**, ou l'entrée manque : Paramètres › **Agents**
+   seule ; sur les autres, la modification attend votre réponse dans l'application ([Assistants IA](agents.md)).
+5. **Le client n'a pas été redémarré** après **Installer**, ou l'entrée manque : Paramètres › **Assistants IA**
    › **Configuration** indique si PlatypusDB figure dans le fichier du client.
-6. **Une copie portable ou un autre profil.** L'agent lit les connexions du profil depuis lequel il a été
+6. **Une copie portable ou un autre profil.** L'assistant IA lit les connexions du profil depuis lequel il a été
    démarré ; un client configuré avec l'application installée ne voit pas le dossier `data` d'une copie
    portable.
 

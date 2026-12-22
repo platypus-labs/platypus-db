@@ -32,7 +32,7 @@ export function setup({ dir }) {
 
 export default async function (page) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`${client("cursor")} !== null`);
   const state = await page.eval(`${client("cursor")}.dataset.state`);
   const disabled = await page.eval(`document.querySelector('[data-install="cursor"]').disabled`);

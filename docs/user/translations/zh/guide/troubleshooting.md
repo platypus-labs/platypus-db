@@ -1,4 +1,4 @@
-<!-- source: 25c359215e93 -->
+<!-- source: 9caef15437ce -->
 [← 用户指南](README.md)
 
 # 故障排除与常见问题
@@ -64,16 +64,16 @@ DuckDB、Snowflake、BigQuery、Databricks、Trino、其他 ADBC 驱动、Oracle
 
 设置 › **驱动**列出已下载的内容、移除驱动，并显示系统的 ODBC 驱动。Windows 拒绝的移除操作会在下次启动时完成。
 
-## 代理看不到连接
+## AI 助手看不到连接
 
 按下面的清单逐项排查。
 
-1. **访问已关闭。** 代理回答 "`<name>` is not available to agents"。在设置 › **代理** › **安全**中，把该连接设为**只读**或**读写**。来自共享项目的连接在你的电脑上起初是**关闭**。
-2. **主密码。** 代理回答 "the saved password of `<name>` is locked by PlatypusDB's master password, which agents cannot enter"。请为该连接配置密码命令或 `.pgpass`，或关闭主密码。
-3. **每次询问密码。** 代理回答 "`<name>` asks for its password at each connection, and agents cannot type it"。请把密码保存在钥匙串中，或使用 `.pgpass` 或密码命令。
-4. **写入被拒绝。** 生产连接和只读连接最多只能是只读；其他连接的更改会等待你在应用中回答（[代理](agents.md)）。
-5. **客户端没有重启**（在点击**安装**之后），或条目缺失：设置 › **代理** › **配置**会说明 PlatypusDB 是否在客户端的文件中。
-6. **便携版或另一个配置文件。** 代理读取的是它启动时所用配置文件的连接；用已安装的应用配置的客户端看不到便携版的 `data` 文件夹。
+1. **访问已关闭。** AI 助手回答 "`<name>` is not available to agents"。在设置 › **AI 助手** › **安全**中，把该连接设为**只读**或**读写**。来自共享项目的连接在你的电脑上起初是**关闭**。
+2. **主密码。** AI 助手回答 "the saved password of `<name>` is locked by PlatypusDB's master password, which agents cannot enter"。请为该连接配置密码命令或 `.pgpass`，或关闭主密码。
+3. **每次询问密码。** AI 助手回答 "`<name>` asks for its password at each connection, and agents cannot type it"。请把密码保存在钥匙串中，或使用 `.pgpass` 或密码命令。
+4. **写入被拒绝。** 生产连接和只读连接最多只能是只读；其他连接的更改会等待你在应用中回答（[AI 助手](agents.md)）。
+5. **客户端没有重启**（在点击**安装**之后），或条目缺失：设置 › **AI 助手** › **配置**会说明 PlatypusDB 是否在客户端的文件中。
+6. **便携版或另一个配置文件。** AI 助手读取的是它启动时所用配置文件的连接；用已安装的应用配置的客户端看不到便携版的 `data` 文件夹。
 
 ## 便携版
 

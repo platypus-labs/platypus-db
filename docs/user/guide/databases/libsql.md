@@ -47,10 +47,10 @@ for the navigator.
 - Results arrive whole from the server, not row by row.
 - Terminal mode is not available: libSQL servers have no command-line client to run scripts with.
 
-## Agents
+## AI assistants
 
-Read-only agents and read-only connections rely on the statement check alone; the server is not
-told to refuse writes. See [Agents and the CLI](../../AGENTS.md).
+Read-only AI assistants and read-only connections rely on the statement check alone; the server is not
+told to refuse writes. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

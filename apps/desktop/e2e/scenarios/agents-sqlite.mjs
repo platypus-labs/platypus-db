@@ -81,7 +81,7 @@ async function history(page) {
 
 async function agentsPage(page, shots) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`document.querySelector('.agents-panel [data-client="claude_code"]') !== null`);
   // Seven cards, each with its logo: an svg, or text where there is no free logo.
   assert.equal(await page.eval(`document.querySelectorAll('.client-card').length`), 7);
@@ -131,7 +131,7 @@ async function connectionDialog(page, dir, shots) {
   assert.equal(await page.eval(`${access}.querySelector('option[value="read_write"]').disabled`), true);
   assert.match(
     await page.eval(`document.querySelector('.modal [data-field="agent_access_note"]').textContent`),
-    /Production connections are read-only for agents/,
+    /Production connections are read-only for AI assistants/,
   );
   if (shots) await page.screenshot(join(shots, "connection-agent-access.png"));
   await page.eval(`[...document.querySelectorAll('.modal button')].find(b => b.textContent.trim() === 'Save').click()`);

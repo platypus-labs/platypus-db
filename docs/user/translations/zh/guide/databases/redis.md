@@ -1,4 +1,4 @@
-<!-- source: 8b43e38d9f7d -->
+<!-- source: 310a5101c8e9 -->
 [← 数据库](README.md)
 
 # Redis
@@ -38,9 +38,9 @@
 - 没有手动提交：`MULTI`/`EXEC` 是唯一的事务。
 - 没有执行计划、没有对象 DDL、没有 SQL 工具（表编辑器、ER 图、模式比较、查询构建器、SQL 导入），没有变更前快照。
 
-## 代理
+## AI 助手
 
-`run_query` 和 `sample_rows`（`BROWSE … LIMIT n`）可用；任何不是读取的命令都会先询问。显示服务器凭据的命令（`ACL GETUSER`、`ACL LIST`，以及模式匹配密码设置的 `CONFIG GET`）对只读代理会被拒绝。在 Redis 上被拒绝的有：`explain`、`get_er_diagram`、`propose_edits` 和 `query_across_databases`。见[代理和 CLI](../../../../AGENTS.md)。
+`run_query` 和 `sample_rows`（`BROWSE … LIMIT n`）可用；任何不是读取的命令都会先询问。显示服务器凭据的命令（`ACL GETUSER`、`ACL LIST`，以及模式匹配密码设置的 `CONFIG GET`）对只读 AI 助手会被拒绝。在 Redis 上被拒绝的有：`explain`、`get_er_diagram`、`propose_edits` 和 `query_across_databases`。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

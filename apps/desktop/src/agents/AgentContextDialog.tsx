@@ -27,8 +27,8 @@ function line(item: ContextItem): string {
 /** The note under a part the agent gets only the start of. */
 function cutNote(item: ContextItem): string {
   return item.part === "result"
-    ? t("The result has more rows: the agent gets at most {n} (fewer when the values are long).", { n: RESULT_ROWS })
-    : t("Only the first 64 KiB goes to the agent.");
+    ? t("The result has more rows: the AI assistant gets at most {n} (fewer when the values are long).", { n: RESULT_ROWS })
+    : t("Only the first 64 KiB goes to the AI assistant.");
 }
 
 /** Asks the user about the oldest request of an agent to see what they work on: which tab
@@ -97,7 +97,7 @@ export function AgentContextDialog() {
             : !summary.tab
               ? t("The active tab is not an SQL editor, so there is nothing of it to share.")
               : summary.closed
-                ? t("The active tab is on a connection closed to agents, so nothing of it can be shared.")
+                ? t("The active tab is on a connection closed to AI assistants, so nothing of it can be shared.")
                 : summary.title
                 ? t("Active tab: {tab}, on {name}", { tab: summary.title, name: summary.connection ?? "" })
                 : t("Active tab, on {name}", { name: summary.connection ?? "" })}
@@ -113,7 +113,7 @@ export function AgentContextDialog() {
           </ul>
         )}
         <label className="field">
-          <span>{t("Reason, if you refuse (the agent reads it)")}</span>
+          <span>{t("Reason, if you refuse (the AI assistant reads it)")}</span>
           <input type="text" value={reason} onChange={(e) => setReason(e.target.value)} data-field="reason" />
         </label>
         {error && <div className="notice error small">{error}</div>}
@@ -132,7 +132,7 @@ export function AgentContextDialog() {
               type="button"
               onClick={() => share("session")}
               disabled={busy || summary === null}
-              title={t("This request, and the next ones of this agent until it stops: the tab is read again each time")}
+              title={t("This request, and the next ones of this AI assistant until it stops: the tab is read again each time")}
               data-answer="session"
             >
               {t("Share for this session")}

@@ -1,4 +1,4 @@
-<!-- source: db93b8bc91b0 -->
+<!-- source: 1523a45b6b0f -->
 [← Guía del usuario](README.md)
 
 # Trabajar con seguridad: producción, solo lectura, confirmaciones, enmascarado
@@ -17,7 +17,7 @@ Todo esto también está en [FEATURES.md](../../../FEATURES.md#transactions-and-
 A partir de entonces, cada cambio en esa conexión aparece en un diálogo titulado
 "Cambios en `<name>` (producción)", con las sentencias, y solo se ejecuta después de que confirmes.
 Ajustes (`Ctrl+,`) › **Seguridad** › **Preguntar antes de cambios en conexiones de producción**
-lo desactiva para toda la app. Los agentes nunca pasan de solo lectura en una conexión de producción.
+lo desactiva para toda la app. Los asistentes de IA nunca pasan de solo lectura en una conexión de producción.
 
 ## Hacer que una conexión sea de solo lectura
 
@@ -29,14 +29,14 @@ lo desactiva para toda la app. Los agentes nunca pasan de solo lectura en una co
    en varias conexiones, que muestra la conexión como omitida ("Conexión de solo lectura").
 3. No se ofrecen en absoluto: **Importar datos…**, **Importar datos a una tabla nueva…**, **Pegar un
    CSV como tabla nueva…**, **Generar datos…**, **Ejecutar archivo SQL…**, crear objetos, guardar en
-   el diseñador de tablas y editar filas en la cuadrícula. Los agentes siguen en solo lectura.
+   el diseñador de tablas y editar filas en la cuadrícula. Los asistentes de IA siguen en solo lectura.
 
 El botón de candado de una pestaña del editor hace de solo lectura solo esa pestaña, sin cambiar la
 conexión guardada. Es el único caso que pregunta: el editor muestra el mismo mensaje con un botón
 **Ejecutar de todos modos**, y el cliente de línea de comandos pregunta "¿Ejecutar de todos modos?".
 
 La misma página tiene dos casillas más: **Sin exportaciones** (sus datos no van a ningún archivo,
-otra base de datos o agente) y **Sin edición de datos** (las filas cambian solo con SQL, no en la
+otra base de datos o asistente de IA) y **Sin edición de datos** (las filas cambian solo con SQL, no en la
 cuadrícula, ni con importaciones o datos generados).
 
 ## Confirmaciones
@@ -50,7 +50,7 @@ Ajustes › **Seguridad** › **Antes de los cambios**:
   nunca.
 - **Añadir un LIMIT a las consultas que no lo tienen (filas)**: con 0 (el valor por defecto) no lo
   añade nunca.
-- **Preguntar antes de que los agentes cambien datos**: consulta [Agentes](agents.md).
+- **Preguntar antes de que los asistentes de IA cambien datos**: consulta [Asistentes de IA](agents.md).
 
 ## Deshacer un cambio
 
@@ -70,19 +70,19 @@ las devuelve.
    (`*password*`, `*token*`, `*email*` y otros por defecto; `*` es cualquier cantidad de caracteres)
    y por tipo. También puedes marcar una columna en la pestaña de su tabla.
 
-Los agentes también leen enmascaradas las columnas sensibles, salvo que marques **Mostrar a los
-agentes los valores de las columnas sensibles** para esa conexión en Ajustes › Agentes ›
+Los asistentes de IA también leen enmascaradas las columnas sensibles, salvo que marques **Mostrar a los
+asistentes de IA los valores de las columnas sensibles** para esa conexión en Ajustes › Asistentes de IA ›
 **Seguridad**. Un campo sensible dentro de un documento de MongoDB (`user.password`) también se
-enmascara. Cuando un agente pregunta en qué estás trabajando, una columna leída con otro nombre
+enmascara. Cuando un asistente de IA pregunta en qué estás trabajando, una columna leída con otro nombre
 (`SELECT email AS contact`) también se enmascara; si la sentencia la oculta tras una subconsulta, se
 enmascara todo el resultado compartido.
 
-Una regla o una marca eliminada fuera de la app (un agente con herramientas de archivos que edita
-`settings.toml` o `catalog.db`) no llega a los agentes hasta que la aceptes: la app pregunta, y
-Ajustes › Agentes › **Seguridad** la lista, con una forma de aceptarla o deshacerla. Una añadida
+Una regla o una marca eliminada fuera de la app (un asistente de IA con herramientas de archivos que edita
+`settings.toml` o `catalog.db`) no llega a los asistentes de IA hasta que la aceptes: la app pregunta, y
+Ajustes › Asistentes de IA › **Seguridad** la lista, con una forma de aceptarla o deshacerla. Una añadida
 fuera de la app se aplica al instante. Esto cubre las ediciones de esos archivos y nada más. Un
-agente que puede ejecutar comandos como tu usuario puede leer la base de datos por otras vías, o el
-llavero del sistema donde vive el sello: para que esos valores no lleguen a un agente así, ejecútalo
+asistente de IA que puede ejecutar comandos como tu usuario puede leer la base de datos por otras vías, o el
+llavero del sistema donde vive el sello: para que esos valores no lleguen a un asistente de IA así, ejecútalo
 como otro usuario y dale a la conexión un usuario de base de datos sin acceso a esas columnas.
 
 Una respuesta vale para lo que enumeraba la pregunta: si los archivos vuelven a cambiar mientras

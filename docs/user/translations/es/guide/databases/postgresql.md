@@ -1,4 +1,4 @@
-<!-- source: a2b0bfe9784d -->
+<!-- source: 1994444e959d -->
 [← Bases de datos](README.md)
 
 # PostgreSQL, CockroachDB, YugabyteDB, TimescaleDB y el resto
@@ -74,7 +74,7 @@ mode* en el formulario (o añade `pgbouncer=true` a la URL). Las sentencias se e
 nombre, porque la siguiente transacción puede estar en otra sesión del servidor. El formulario lo
 sugiere para los hosts que terminan en `.pooler.supabase.com` y para los hosts de Neon con `-pooler`
 en el nombre. En ese modo el depurador de PL/pgSQL está desactivado, y las sesiones de solo lectura de
-los agentes dependen solo de la comprobación de la sentencia.
+los asistentes de IA dependen solo de la comprobación de la sentencia.
 
 Los otros servidores tienen iconos propios, que solo fijan valores por defecto:
 
@@ -130,13 +130,13 @@ CockroachDB sin clave se edita por su `rowid` oculto. TimescaleDB (probado), Sup
 (no probados contra los servicios) son PostgreSQL para la app, con todo lo anterior; lo que un servicio
 alojado restringe para tu rol es regla suya.
 
-## Agentes
+## Asistentes de IA
 
-Los agentes de solo lectura y las conexiones de solo lectura abren la sesión con
+Los asistentes de IA de solo lectura y las conexiones de solo lectura abren la sesión con
 `default_transaction_read_only` (PostgreSQL, CockroachDB y YugabyteDB), así que el propio servidor
 rechaza las escrituras; detrás de un pooler en transaction mode solo cuenta la comprobación de la
 sentencia. `server_activity` y `top_queries` funcionan en PostgreSQL propiamente dicho, no en
-CockroachDB ni en YugabyteDB. Consulta [Agentes y la CLI](../../../../AGENTS.md).
+CockroachDB ni en YugabyteDB. Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

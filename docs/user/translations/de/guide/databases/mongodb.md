@@ -1,4 +1,4 @@
-<!-- source: 81c6c1d2c8d1 -->
+<!-- source: 1a0a6b4cd144 -->
 [← Datenbanken](README.md)
 
 # MongoDB
@@ -192,7 +192,7 @@ dem Zeitlimit, wenn das der Grund war), die Transaktion wird als geschlossen ang
 öffnet eine neue. Das Abbrechen einer Anweisung in einer Transaktion rollt die Transaktion zurück: Der Server beendet
 eine Transaktion, deren Operation abgebrochen wird, und was die Anweisung getan hat, ist unbekannt.
 
-## Agenten
+## KI-Assistenten
 
 `run_query`, `sample_rows` (`find({}).limit(n)`) und der Rest funktionieren mit mongosh-Anweisungen; bei einer
 Anweisung, die keine einfache Abfrage ist, wird zuerst nachgefragt. Bei MongoDB abgelehnt: `explain`,
@@ -204,7 +204,7 @@ ausstehenden Änderungen, die du wie deine eigenen Bearbeitungen speicherst oder
 über `_id` benannt; eine `_id` vom Typ `ObjectId` wird als ihre 24 Hexadezimalziffern gesendet und als `ObjectId`
 gelesen, weil die `_id` der Collection eine ist. Werte werden nach den Regeln des Speicherns im Raster geprüft
 (siehe oben), bevor sich etwas öffnet. Sensible Spalten werden nur nach Feld der obersten Ebene maskiert: Ein
-sensibles Feld innerhalb eines Dokuments wird nicht unterschieden. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+sensibles Feld innerhalb eines Dokuments wird nicht unterschieden. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

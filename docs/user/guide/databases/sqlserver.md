@@ -70,11 +70,11 @@ Browsing needs what the login can see. The administration tabs read:
   rich indexes and temporal tables. XML and spatial indexes are left out of a comparison.
 - Terminal mode runs `sqlcmd`, if it is on the PATH.
 
-## Agents
+## AI assistants
 
-On SQL Server the statement check alone stops writes for read-only agents (no server-side
-read-only session); an agent's transaction is rolled back. `server_activity` and `top_queries`
-work. See [Agents and the CLI](../../AGENTS.md).
+On SQL Server the statement check alone stops writes for read-only AI assistants (no server-side
+read-only session); an AI assistant's transaction is rolled back. `server_activity` and `top_queries`
+work. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

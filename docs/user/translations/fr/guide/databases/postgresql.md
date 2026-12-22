@@ -1,4 +1,4 @@
-<!-- source: a2b0bfe9784d -->
+<!-- source: 1994444e959d -->
 [← Bases de données](README.md)
 
 # PostgreSQL, CockroachDB, YugabyteDB, TimescaleDB et les autres
@@ -70,7 +70,7 @@ entrer sans demander Kerberos, la connexion est refusée et le dit.
 mode* dans le formulaire (ou ajoutez `pgbouncer=true` à l'URL). Les instructions s'exécutent alors sans nom,
 car la transaction suivante peut tomber sur une autre session du serveur. Le formulaire le suggère pour les
 hôtes qui se terminent par `.pooler.supabase.com` et pour les hôtes Neon qui ont `-pooler` dans leur nom. Dans
-ce mode, le débogueur PL/pgSQL est désactivé, et les sessions en lecture seule des agents reposent sur la
+ce mode, le débogueur PL/pgSQL est désactivé, et les sessions en lecture seule des assistants IA reposent sur la
 seule vérification de l'instruction.
 
 Les autres serveurs ont leurs propres tuiles, qui ne font que définir des valeurs par défaut :
@@ -126,13 +126,13 @@ sans clé se modifie par son `rowid` caché. TimescaleDB (testé), Supabase, Neo
 services) sont du PostgreSQL pour l'application, avec tout ce qui précède ; ce qu'un service hébergé restreint
 pour votre rôle relève de sa propre règle.
 
-## Agents
+## Assistants IA
 
-Les agents en lecture seule et les connexions en lecture seule ouvrent la session avec
+Les assistants IA en lecture seule et les connexions en lecture seule ouvrent la session avec
 `default_transaction_read_only` (PostgreSQL, CockroachDB et YugabyteDB), si bien que le serveur lui-même
 refuse les écritures ; derrière un pooler en transaction mode, seule la vérification de l'instruction s'applique.
 `server_activity` et `top_queries` fonctionnent sur PostgreSQL proprement dit, pas sur CockroachDB ni
-YugabyteDB. Voir [Agents et la CLI](../../../../AGENTS.md).
+YugabyteDB. Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

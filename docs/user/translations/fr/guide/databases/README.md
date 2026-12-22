@@ -1,4 +1,4 @@
-<!-- source: 4ddccaa8076a -->
+<!-- source: 73483f11284b -->
 [← Guide](../README.md)
 
 # Bases de données
@@ -112,9 +112,9 @@ Elasticsearch et OpenSearch, qui le refusent.
 Pas testés du tout : Azure SQL, Supabase, Neon, AlloyDB, le cloud de Turso, Snowflake, BigQuery,
 Databricks et IBM Db2.
 
-## Agents
+## Assistants IA
 
-[Agents et la CLI](../../../../AGENTS.md) fonctionne sur toutes les bases de données ci-dessus. Les différences
+[Assistants IA et la CLI](../../../../AGENTS.md) fonctionne sur toutes les bases de données ci-dessus. Les différences
 sont sur chaque page : comment une session en lecture seule est créée (le serveur refuse les écritures sur
 PostgreSQL, CockroachDB, YugabyteDB, MySQL, MariaDB, SQLite, DuckDB et ClickHouse ; partout ailleurs, seule
 la vérification de l'instruction s'applique), et ce qui est refusé (`explain` sur MongoDB, Redis,

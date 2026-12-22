@@ -21,9 +21,9 @@ function period(first: number, last: number): string {
 function reportText(report: AgentReportAgent[]): ReportText {
   const calls = report.reduce((n, a) => n + a.calls, 0);
   return {
-    title: t("Agent report"),
+    title: t("AI assistant report"),
     subtitle: t("Made {when} · {n} calls", { when: new Date().toISOString().slice(0, 16).replace("T", " ") + "Z", n: calls }),
-    agent: t("Agent"),
+    agent: t("AI assistant"),
     period: t("Period"),
     calls: t("Calls"),
     tables: t("Tables read"),
@@ -119,7 +119,7 @@ export default function AgentSummary({
           <table className="agents-connections">
             <thead>
               <tr>
-                <th>{t("Agent")}</th>
+                <th>{t("AI assistant")}</th>
                 <th>{t("Period")}</th>
                 <th>{t("Calls")}</th>
                 <th>{t("Tables read")}</th>

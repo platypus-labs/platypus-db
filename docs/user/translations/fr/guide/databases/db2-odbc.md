@@ -1,4 +1,4 @@
-<!-- source: 1206da228de0 -->
+<!-- source: 638c4fce1c54 -->
 [← Bases de données](README.md)
 
 # IBM Db2 et ODBC (Windows)
@@ -80,10 +80,10 @@ Tout ce que le login de la base de données a. Le navigateur utilise les appels 
   transaction de la session et le dit.
 - Le mode terminal n'est pas disponible.
 
-## Agents
+## Assistants IA
 
-Les agents en lecture seule reposent sur la seule vérification de l'instruction. Voir
-[Agents et la CLI](../../../../AGENTS.md).
+Les assistants IA en lecture seule reposent sur la seule vérification de l'instruction. Voir
+[Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

@@ -1,4 +1,4 @@
-<!-- source: 6fd0f54f48e3 -->
+<!-- source: 7212f6a3978a -->
 [← Datenbanken](README.md)
 
 # Snowflake, BigQuery, Databricks, Trino und andere ADBC-Treiber
@@ -70,12 +70,12 @@ mit dem Metadatenaufruf von ADBC.
   Verbindungen haben keine. Ergebnisse bleiben schreibgeschützt; nimm SQL für Änderungen.
 - Der Terminalmodus ist nicht verfügbar.
 
-## Agenten
+## KI-Assistenten
 
 `run_query`, `sample_rows` und die anderen Tools funktionieren, im Rahmen der Prüfungen. Ohne
-schreibgeschützte Sitzung auf dem Server verlassen sich schreibgeschützte Agenten allein auf die Prüfung der
+schreibgeschützte Sitzung auf dem Server verlassen sich schreibgeschützte KI-Assistenten allein auf die Prüfung der
 Anweisung. Anweisungen, die außerhalb davon wirken, werden vor der Ausführung nachgefragt: `query()` bei Trino
-und die `SYSTEM$`-Funktionen von Snowflake. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+und die `SYSTEM$`-Funktionen von Snowflake. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

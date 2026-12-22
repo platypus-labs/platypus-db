@@ -1,4 +1,4 @@
-<!-- source: 81c6c1d2c8d1 -->
+<!-- source: 1a0a6b4cd144 -->
 [← Database](README.md)
 
 # MongoDB
@@ -206,7 +206,7 @@ successiva ne apre una nuova. Annullare un'istruzione in una transazione fa il r
 transazione: il server chiude una transazione la cui operazione viene terminata, e ciò che
 l'istruzione ha fatto non è noto.
 
-## Agenti
+## Assistenti AI
 
 `run_query`, `sample_rows` (`find({}).limit(n)`) e gli altri funzionano con istruzioni mongosh; di
 un'istruzione che non è una semplice query si chiede prima. Rifiutati su MongoDB: `explain`,
@@ -219,7 +219,7 @@ modifiche in sospeso, che salvi o scarti come se fossero tue. Un documento si in
 `ObjectId` perché l'`_id` della collection lo è. I valori vengono controllati con le regole del
 salvataggio della griglia (vedi sopra), prima che si apra qualsiasi cosa. Le colonne sensibili sono
 mascherate solo per campo di primo livello: un campo sensibile dentro un documento non viene
-distinto. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+distinto. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

@@ -108,7 +108,7 @@ export async function run(page, ctx, mode) {
     // Settings > Agents: the command that registers the server, copied.
     await page.key(",", "Comma", 188, CTRL);
     await page.waitFor(`document.querySelector('.modal.settings') !== null`, 10_000);
-    await u.selectTab(`document.querySelector('.modal.settings [role="tab"][data-section="Agents"]')`);
+    await u.selectTab(`document.querySelector('.modal.settings [role="tab"][data-section="AI assistants"]')`);
     await page.waitFor(`document.querySelector('.agents-panel [data-client="claude_code"]') !== null`, 10_000);
     await u.tap(`document.querySelector('[data-client="claude_code"]')`);
     await page.waitFor(`document.querySelector('[data-field="claude_command"]') !== null`);

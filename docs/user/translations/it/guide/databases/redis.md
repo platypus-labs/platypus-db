@@ -1,4 +1,4 @@
-<!-- source: 8b43e38d9f7d -->
+<!-- source: 310a5101c8e9 -->
 [← Database](README.md)
 
 # Redis
@@ -61,13 +61,13 @@ Le regole ACL dell'utente decidono cosa possono fare il navigator e i comandi. I
 - Niente explain, niente DDL degli oggetti, niente strumenti SQL (editor delle tabelle, diagramma ER,
   confronto degli schemi, query builder, importazione SQL), niente snapshot prima delle modifiche.
 
-## Agenti
+## Assistenti AI
 
 `run_query` e `sample_rows` (`BROWSE … LIMIT n`) funzionano; di ogni comando che non sia una lettura
 si chiede prima. I comandi che mostrano le credenziali del server (`ACL GETUSER`, `ACL LIST`, e un
-`CONFIG GET` il cui pattern corrisponde a un'impostazione di password) sono rifiutati agli agenti in
+`CONFIG GET` il cui pattern corrisponde a un'impostazione di password) sono rifiutati agli assistenti AI in
 sola lettura. Rifiutati su Redis: `explain`, `get_er_diagram`, `propose_edits` e
-`query_across_databases`. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+`query_across_databases`. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

@@ -1,4 +1,4 @@
-<!-- source: 25c359215e93 -->
+<!-- source: 9caef15437ce -->
 [← Guida utente](README.md)
 
 # Risoluzione dei problemi e FAQ
@@ -99,25 +99,25 @@ loro libreria la prima volta che si usano. Il popup dice "Download del driver `<
 Impostazioni › **Driver** elenca ciò che è stato scaricato, rimuove un driver e mostra i driver ODBC
 del sistema. Una rimozione che Windows ha rifiutato si completa al prossimo avvio.
 
-## Un agente non vede una connessione
+## Un assistente AI non vede una connessione
 
 Scorri questo elenco.
 
-1. **L'accesso è disattivato.** L'agente risponde "`<name>` is not available to agents". In
-   Impostazioni › **Agenti** › **Sicurezza**, imposta la connessione su **Sola lettura** o
+1. **L'accesso è disattivato.** L'assistente AI risponde "`<name>` is not available to agents". In
+   Impostazioni › **Assistenti AI** › **Sicurezza**, imposta la connessione su **Sola lettura** o
    **Lettura e scrittura**. Una connessione arrivata da un progetto condiviso parte con
    **Disattivato** sul tuo computer.
-2. **Una password principale.** L'agente risponde "the saved password of `<name>` is locked by
+2. **Una password principale.** L'assistente AI risponde "the saved password of `<name>` is locked by
    PlatypusDB's master password, which agents cannot enter". Dai a quella connessione un comando
    per la password o `.pgpass`, oppure disattiva la password principale.
-3. **La password viene chiesta ogni volta.** L'agente risponde "`<name>` asks for its password at
+3. **La password viene chiesta ogni volta.** L'assistente AI risponde "`<name>` asks for its password at
    each connection, and agents cannot type it". Salvala nel portachiavi, oppure usa `.pgpass` o un
    comando per la password.
 4. **Scritture rifiutate.** Le connessioni di produzione e di sola lettura non vanno mai oltre la
-   sola lettura; sulle altre la modifica aspetta la tua risposta nell'app ([Agenti](agents.md)).
+   sola lettura; sulle altre la modifica aspetta la tua risposta nell'app ([Assistenti AI](agents.md)).
 5. **Il client non è stato riavviato** dopo **Installa**, oppure la voce manca: Impostazioni ›
-   **Agenti** › **Configurazione** dice se PlatypusDB è nel file del client.
-6. **Una copia portabile o un altro profilo.** L'agente legge le connessioni del profilo da cui è
+   **Assistenti AI** › **Configurazione** dice se PlatypusDB è nel file del client.
+6. **Una copia portabile o un altro profilo.** L'assistente AI legge le connessioni del profilo da cui è
    stato avviato; un client configurato con l'app installata non vede la cartella `data` di una
    copia portabile.
 

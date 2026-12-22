@@ -1,4 +1,4 @@
-<!-- source: b5b424fa73d7 -->
+<!-- source: 7272ec170ae2 -->
 [← Bases de données](README.md)
 
 # ClickHouse
@@ -60,13 +60,13 @@ login voit ce que ClickHouse lui laisse voir à cet endroit. Les onglets lisent 
   seule.
 - Pas de clés étrangères ni de contraintes d'unicité (la clé primaire ne fait qu'ordonner les données).
 
-## Agents
+## Assistants IA
 
-Un agent en lecture seule, et une connexion en lecture seule, envoient chaque instruction, sauf `SET`, avec
+Un assistant IA en lecture seule, et une connexion en lecture seule, envoient chaque instruction, sauf `SET`, avec
 `readonly = 1`, si bien que le serveur refuse les écritures et les fonctions de table qui atteignent d'autres
-serveurs ou ses fichiers (`url`, `s3`, `remote`, `file` et les semblables). L'instruction d'un agent est aussi
+serveurs ou ses fichiers (`url`, `s3`, `remote`, `file` et les semblables). L'instruction d'un assistant IA est aussi
 comparée à une liste de fonctions de table qui ne lisent que des données locales. Voir
-[Agents et la CLI](../../../../AGENTS.md). Le mode terminal n'est pas disponible : `clickhouse-client` utilise le
+[Assistants IA et la CLI](../../../../AGENTS.md). Le mode terminal n'est pas disponible : `clickhouse-client` utilise le
 port natif.
 
 ## Limites connues

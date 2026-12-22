@@ -1,4 +1,4 @@
-<!-- source: b5b424fa73d7 -->
+<!-- source: 7272ec170ae2 -->
 [← Database](README.md)
 
 # ClickHouse
@@ -61,13 +61,13 @@ leggono:
 - **Nessuna transazione**: la barra del commit manuale è nascosta; ogni istruzione ha effetto da sola.
 - Niente chiavi esterne né vincoli di unicità (la chiave primaria si limita a ordinare i dati).
 
-## Agenti
+## Assistenti AI
 
-Un agente in sola lettura, e una connessione in sola lettura, inviano ogni istruzione tranne `SET`
+Un assistente AI in sola lettura, e una connessione in sola lettura, inviano ogni istruzione tranne `SET`
 con `readonly = 1`, così il server rifiuta le scritture e le table function che raggiungono altri
-server o i suoi file (`url`, `s3`, `remote`, `file` e simili). L'istruzione di un agente viene anche
+server o i suoi file (`url`, `s3`, `remote`, `file` e simili). L'istruzione di un assistente AI viene anche
 controllata rispetto a un elenco di table function che leggono solo dati locali. Vedi
-[Agenti e la CLI](../../../../AGENTS.md). La modalità terminale non è disponibile: `clickhouse-client` usa
+[Assistenti AI e la CLI](../../../../AGENTS.md). La modalità terminale non è disponibile: `clickhouse-client` usa
 la porta nativa.
 
 ## Limiti noti

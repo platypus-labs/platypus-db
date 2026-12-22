@@ -657,7 +657,7 @@ async function snapshotScreens(page, shoot) {
 
 async function agentsScreens(page, shoot) {
   await key(page, ",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`document.querySelector('.agents-panel [data-client]') !== null`);
   const clients = await page.eval(`[...document.querySelectorAll('.agents-panel [data-client]')].map(b => b.dataset.client)`);
   await page.sleep(400);

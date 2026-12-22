@@ -1,4 +1,4 @@
-<!-- source: 284fda1cc34a -->
+<!-- source: 4a7f4bdec235 -->
 [← Guida utente](README.md)
 
 # Connettersi a un database
@@ -26,7 +26,7 @@ puntino dopo il nome di una pagina indica che contiene delle impostazioni.
 - **Generale**: host, porta, utente, database e da dove arriva la password (sotto).
 - **Aspetto e sicurezza**: l'ambiente (Sviluppo, Test o Produzione), un colore, la casella
   **Sola lettura (rifiuta le modifiche ai dati)**, le caselle che bloccano gli export e la modifica
-  dei dati, e l'accesso degli agenti. Vedi [Sicurezza](safety.md) e [Agenti](agents.md).
+  dei dati, e l'accesso degli assistenti AI. Vedi [Sicurezza](safety.md) e [Assistenti AI](agents.md).
 - **Rete**: tunnel SSH, modalità SSL e certificati, proxy, port forward e comandi prima e dopo la
   connessione.
 - **Avvio**: un file di variabili, uno schema o un fuso orario predefinito, e istruzioni che
@@ -40,7 +40,7 @@ In **Generale**, la password può arrivare da:
   al server per cui è stata salvata: se cambi l'host, la porta o i server SSH intermedi, ti chiede
   di digitare la password per quella prova. Un altro database dello stesso server PostgreSQL o
   MySQL non è un altro server.
-- **Chiedi ogni volta**: la digiti a ogni connessione. Gli agenti non possono aprire una
+- **Chiedi ogni volta**: la digiti a ogni connessione. Gli assistenti AI non possono aprire una
   connessione così.
 - **File .pgpass** (solo PostgreSQL; host, porta, database e utente della connessione scelgono la
   riga, come fa libpq).
@@ -75,8 +75,8 @@ portachiavi.
 3. Per tornare al portachiavi, fai clic su **Disattiva…** nella stessa pagina. **Blocca ora**
    blocca subito.
 
-Non si può recuperare: senza di essa le password salvate sono perse. Gli agenti non possono
-inserirla (vedi [Risoluzione dei problemi](troubleshooting.md#un-agente-non-vede-una-connessione)).
+Non si può recuperare: senza di essa le password salvate sono perse. Gli assistenti AI non possono
+inserirla (vedi [Risoluzione dei problemi](troubleshooting.md#un-assistente-ai-non-vede-una-connessione)).
 
 ## TLS
 
@@ -92,7 +92,7 @@ server che autenticano i client con un certificato, indica il **Certificato clie
 
 1. Nella pagina **Rete**, spunta **Connetti attraverso un tunnel SSH**.
 2. Compila **Host SSH**, la porta e **Utente SSH**.
-3. Autenticati con una password, un **File della chiave privata** (e la sua passphrase) o l'**Agente
+3. Autenticati con una password, un **File della chiave privata** (e la sua passphrase) o l'**Assistente AI
    SSH**. Per un bastion, aggiungi un **Jump host** (**Prima attraverso un jump host**).
 4. Fai clic su **Prova la connessione**.
 

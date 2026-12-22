@@ -1,4 +1,4 @@
-<!-- source: 6f25d7181e09 -->
+<!-- source: 7be60080c208 -->
 [← 数据库](README.md)
 
 # MySQL 和 MariaDB
@@ -44,9 +44,9 @@
 - 服务器允许时（`local_infile` 开启），导入使用 `LOAD DATA LOCAL`，否则使用 `INSERT` 语句。
 - 错误会指出它们来自哪个服务器，例如 `Unknown column 'x' in 'field list' (MySQL 5.7.44)`。
 
-## 代理
+## AI 助手
 
-只读代理和只读连接运行 `SET SESSION TRANSACTION READ ONLY`，它们的查询在只读事务中运行。`server_activity` 和 `top_queries` 可用。一次代理调用设置的 MySQL 或 MariaDB `@variable`、临时表或 `SET`，在下一次调用中仍然存在。见[代理和 CLI](../../../../AGENTS.md)。
+只读 AI 助手和只读连接运行 `SET SESSION TRANSACTION READ ONLY`，它们的查询在只读事务中运行。`server_activity` 和 `top_queries` 可用。一次 AI 助手调用设置的 MySQL 或 MariaDB `@variable`、临时表或 `SET`，在下一次调用中仍然存在。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

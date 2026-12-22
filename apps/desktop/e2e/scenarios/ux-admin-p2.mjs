@@ -5,7 +5,7 @@
 //   restore script opens in a tab named after the table, with the table and verb in its comment;
 // - Agents: the introduction folds behind "How it works", the Security rows are reachable and
 //   chosen with the keyboard, the details panel has a resizer, an empty Activity offers
-//   "Connect an agent", which shows Setup;
+//   "Connect an AI assistant", which shows Setup;
 // - Scheduled tasks: the empty list has "New task…" as its action, which opens the form.
 import assert from "node:assert/strict";
 import { writeFileSync } from "node:fs";
@@ -96,7 +96,7 @@ async function snapshots(page) {
 
 async function agents(page) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   // The introduction is one line that opens on demand.
   await page.waitFor(`document.querySelector('.agents-intro') !== null`);
   assert.equal(await page.eval(`document.querySelector('.agents-intro').open`), false);

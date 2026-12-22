@@ -58,13 +58,13 @@ reads `INFO` and, for each key type, runs `SCAN … TYPE`; browsing a type runs 
 - No explain, no object DDL, no SQL tools (table editor, ER diagram, schema comparison, query
   builder, SQL import), no snapshots before changes.
 
-## Agents
+## AI assistants
 
 `run_query` and `sample_rows` (`BROWSE … LIMIT n`) work; any command that is not a read is asked
 about first. The commands that show the server's credentials (`ACL GETUSER`, `ACL LIST`, and a
-`CONFIG GET` whose pattern matches a password setting) are refused to read-only agents. Refused on
+`CONFIG GET` whose pattern matches a password setting) are refused to read-only AI assistants. Refused on
 Redis: `explain`, `get_er_diagram`, `propose_edits` and `query_across_databases`. See
-[Agents and the CLI](../../AGENTS.md).
+[AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

@@ -1,4 +1,4 @@
-<!-- source: 284fda1cc34a -->
+<!-- source: 4a7f4bdec235 -->
 [← Guía del usuario](README.md)
 
 # Conectar a una base de datos
@@ -26,7 +26,7 @@ Un punto junto al nombre de una página indica que contiene ajustes.
 - **General**: host, puerto, usuario, base de datos y de dónde viene la contraseña (más abajo).
 - **Apariencia y seguridad**: el entorno (Desarrollo, Pruebas o Producción), un color, la casilla
   **Solo lectura (rechaza cambios en los datos)**, las casillas que impiden exportar y editar datos,
-  y el acceso de los agentes. Consulta [Seguridad](safety.md) y [Agentes](agents.md).
+  y el acceso de los asistentes de IA. Consulta [Seguridad](safety.md) y [Asistentes de IA](agents.md).
 - **Red**: túnel SSH, modo SSL y certificados, proxy, reenvío de puerto y comandos antes y después de
   la conexión.
 - **Inicio**: un archivo de variables, un esquema o una zona horaria por defecto, y sentencias que se
@@ -40,7 +40,7 @@ En **General**, la contraseña viene de una de estas fuentes:
   servidor para el que se guardó: si cambias el host, el puerto o los servidores SSH intermedios, te
   pide que escribas la contraseña para esa prueba. Otra base de datos del mismo servidor PostgreSQL
   o MySQL no es otro servidor.
-- **Preguntar cada vez**: se escribe en cada conexión. Los agentes no pueden abrir una conexión así.
+- **Preguntar cada vez**: se escribe en cada conexión. Los asistentes de IA no pueden abrir una conexión así.
 - **Archivo .pgpass** (solo PostgreSQL; el host, el puerto, la base de datos y el usuario de la
   conexión eligen la línea, como hace libpq).
 - **Comando de shell**: un comando que imprime la contraseña.
@@ -73,9 +73,9 @@ Una contraseña maestra guarda las contraseñas en un archivo cifrado en lugar d
 3. Para volver al llavero, haz clic en **Desactivar…** en la misma página. **Bloquear ahora** bloquea
    al instante.
 
-No se puede recuperar: sin ella, las contraseñas guardadas se pierden. Los agentes no pueden
+No se puede recuperar: sin ella, las contraseñas guardadas se pierden. Los asistentes de IA no pueden
 introducirla (consulta
-[Solución de problemas](troubleshooting.md#un-agente-no-ve-una-conexión)).
+[Solución de problemas](troubleshooting.md#un-asistente-de-ia-no-ve-una-conexión)).
 
 ## TLS
 

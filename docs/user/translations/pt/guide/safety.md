@@ -1,4 +1,4 @@
-<!-- source: db93b8bc91b0 -->
+<!-- source: 1523a45b6b0f -->
 [← Guia do usuário](README.md)
 
 # Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento
@@ -17,7 +17,7 @@ Tudo o que está aqui também está em [FEATURES.md](../../../FEATURES.md#transa
 A partir daí, toda alteração nessa conexão é listada em uma caixa de diálogo intitulada
 "Alterações em `<name>` (produção)", com as instruções, e só é executada depois que você confirma.
 Configurações (`Ctrl+,`) › **Segurança** › **Perguntar antes de alterações em conexões de
-produção** desativa isso para o app. Os agentes nunca passam de somente leitura em uma conexão de
+produção** desativa isso para o app. Os assistentes de IA nunca passam de somente leitura em uma conexão de
 produção.
 
 ## Tornar uma conexão somente leitura
@@ -31,7 +31,7 @@ produção.
    como ignorada ("Conexão somente leitura").
 3. Não são oferecidos de forma alguma: **Importar dados…**, **Importar dados para uma nova
    tabela…**, **Colar CSV como nova tabela…**, **Gerar dados…**, **Executar arquivo SQL…**, a criação
-   de objetos, o salvamento no designer de tabelas e a edição de linhas na grade. Os agentes
+   de objetos, o salvamento no designer de tabelas e a edição de linhas na grade. Os assistentes de IA
    continuam somente leitura.
 
 O botão de cadeado de uma aba do editor torna somente leitura apenas essa aba, sem alterar a conexão
@@ -39,7 +39,7 @@ salva. Este é o único caso que pergunta: o editor mostra a mesma mensagem com 
 mesmo assim**, e o cliente de linha de comando pergunta "Run anyway?".
 
 A mesma página tem mais duas caixas: **Sem exportações** (seus dados não vão para nenhum arquivo,
-outro banco de dados ou agente) e **Sem edição de dados** (as linhas mudam só por SQL, não na grade,
+outro banco de dados ou assistente de IA) e **Sem edição de dados** (as linhas mudam só por SQL, não na grade,
 em importações nem em dados gerados).
 
 ## Confirmações
@@ -51,7 +51,7 @@ Configurações › **Segurança** › **Antes das alterações**:
   linhas?" e diz aproximadamente quantas linhas.
 - **Avisar quando uma transação ficar aberta por (minutos)**: 10 por padrão, 0 nunca avisa.
 - **Adicionar um LIMIT às consultas que não têm (linhas)**: 0 (o padrão) nunca adiciona.
-- **Perguntar antes que os agentes alterem dados**: veja [Agentes](agents.md).
+- **Perguntar antes que os assistentes de IA alterem dados**: veja [Assistentes de IA](agents.md).
 
 ## Desfazer uma alteração
 
@@ -70,19 +70,19 @@ paleta de comandos, para obter o script que as devolve.
    (`*password*`, `*token*`, `*email*` e outros por padrão; `*` vale por quaisquer caracteres) e pelo
    tipo. Você também pode marcar uma coluna na aba da tabela dela.
 
-Os agentes também leem as colunas sensíveis mascaradas, a menos que você marque **Mostrar aos
-agentes os valores das colunas sensíveis** para essa conexão em Configurações › Agentes ›
+Os assistentes de IA também leem as colunas sensíveis mascaradas, a menos que você marque **Mostrar aos
+assistentes de IA os valores das colunas sensíveis** para essa conexão em Configurações › Assistentes de IA ›
 **Segurança**. Um campo sensível dentro de um documento do MongoDB (`user.password`) também é
-mascarado. Quando um agente pergunta no que você está trabalhando, uma coluna lida com outro nome
+mascarado. Quando um assistente de IA pergunta no que você está trabalhando, uma coluna lida com outro nome
 (`SELECT email AS contact`) também é mascarada; se a instrução a esconde atrás de uma subconsulta,
 o resultado compartilhado inteiro é mascarado.
 
-Uma regra ou uma marca removida fora do app (um agente com ferramentas de arquivo editando
-`settings.toml` ou `catalog.db`) não chega aos agentes até você aceitar: o app pergunta, e
-Configurações › Agentes › **Segurança** a lista, com uma forma de aceitar ou desfazer. Uma regra
-adicionada fora do app vale na hora. Isso cobre edições desses arquivos e nada mais. Um agente que
+Uma regra ou uma marca removida fora do app (um assistente de IA com ferramentas de arquivo editando
+`settings.toml` ou `catalog.db`) não chega aos assistentes de IA até você aceitar: o app pergunta, e
+Configurações › Assistentes de IA › **Segurança** a lista, com uma forma de aceitar ou desfazer. Uma regra
+adicionada fora do app vale na hora. Isso cobre edições desses arquivos e nada mais. Um assistente de IA que
 pode executar comandos como o seu usuário pode ler o banco de dados por outros caminhos, ou o
-chaveiro do sistema onde fica o selo: para manter os valores longe de um agente assim, execute-o
+chaveiro do sistema onde fica o selo: para manter os valores longe de um assistente de IA assim, execute-o
 como outro usuário e dê à conexão um usuário de banco de dados sem acesso a essas colunas.
 
 Uma resposta vale para o que a pergunta listava: se os arquivos mudarem de novo enquanto ela está

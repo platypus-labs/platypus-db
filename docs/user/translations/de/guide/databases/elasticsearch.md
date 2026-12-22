@@ -1,4 +1,4 @@
-<!-- source: 2a42aace96dc -->
+<!-- source: 6ba458ada913 -->
 [← Datenbanken](README.md)
 
 # Elasticsearch und OpenSearch
@@ -62,11 +62,11 @@ Anmeldung sehen kann; es gibt keine Verwaltungs-Tabs.
   SQL-Import, keine Snapshots vor Änderungen und kein Terminalmodus.
 - Der Datenviewer hat keine Filter- und Sortierleiste.
 
-## Agenten
+## KI-Assistenten
 
 `run_query` und `sample_rows` funktionieren mit Konsolenanfragen und SQL, und bei einer Anfrage, die Daten ändert,
 wird zuerst nachgefragt. Bei Elasticsearch und OpenSearch abgelehnt: `explain`, `get_er_diagram`,
-`propose_edits` und `query_across_databases`. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+`propose_edits` und `query_across_databases`. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

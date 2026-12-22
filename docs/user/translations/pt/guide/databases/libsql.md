@@ -1,4 +1,4 @@
-<!-- source: 7b39ba524d58 -->
+<!-- source: 7536560ab39c -->
 [← Bancos de dados](README.md)
 
 # libSQL e Turso
@@ -50,10 +50,10 @@ SQLite para o navegador.
 - O modo terminal não está disponível: os servidores libSQL não têm um cliente de linha de comando
   para executar scripts.
 
-## Agentes
+## Assistentes de IA
 
-Agentes somente leitura e conexões somente leitura dependem só da verificação da instrução; o
-servidor não é instruído a recusar gravações. Veja [Agentes e a CLI](../../../../AGENTS.md).
+Assistentes de IA somente leitura e conexões somente leitura dependem só da verificação da instrução; o
+servidor não é instruído a recusar gravações. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

@@ -1,4 +1,4 @@
-<!-- source: 728e6511c5f7 -->
+<!-- source: 2e6cd990f960 -->
 [← Bases de données](README.md)
 
 # DuckDB
@@ -67,15 +67,15 @@ n'est donc pas proposé.
   place, donc changer une table la recrée et copie ses lignes.
 - Les imports passent par l'appender de DuckDB, dans la transaction de la session.
 
-## Agents
+## Assistants IA
 
-Un agent en lecture seule, et une connexion en lecture seule, ouvrent le fichier de base de données en
+Un assistant IA en lecture seule, et une connexion en lecture seule, ouvrent le fichier de base de données en
 lecture seule, quand aucune autre session de l'application ne le tient déjà ouvert ; une base de données en
 mémoire ou un fichier de données n'est jamais en lecture seule, et la vérification de l'instruction y arrête
-les écritures. Les sessions DuckDB des agents ne peuvent ni lire ni écrire d'autres fichiers ni charger
+les écritures. Les sessions DuckDB des assistants IA ne peuvent ni lire ni écrire d'autres fichiers ni charger
 d'extensions, et ferment le fichier après chaque appel pour que l'application puisse l'ouvrir.
 `query_across_databases` s'exécute dans un DuckDB à part que l'application télécharge comme celui-ci. Voir
-[Agents et la CLI](../../../../AGENTS.md).
+[Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

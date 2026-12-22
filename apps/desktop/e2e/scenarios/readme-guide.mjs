@@ -168,7 +168,7 @@ async function settingsPages(page, shot) {
   await settle(page);
   await shot("safety");
 
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`document.querySelector('[data-agents-page="security"]') !== null`);
   await page.eval(`document.querySelector('[data-agents-page="security"]').click()`);
   const row = `document.querySelector('.agents-connections tr[data-connection=${JSON.stringify(NAME)}]')`;

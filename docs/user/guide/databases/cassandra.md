@@ -62,11 +62,11 @@ permissions CQL asks for.
   SQL import, snapshots before changes, or terminal mode (`cqlsh` takes the password only on its
   command line).
 
-## Agents
+## AI assistants
 
 `run_query` and `sample_rows` (a CQL `SELECT … LIMIT n`) work; a statement that changes data is
 asked about first. Refused on Cassandra: `explain` and `propose_edits`; `estimate_change` answers
-with a note. See [Agents and the CLI](../../AGENTS.md).
+with a note. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

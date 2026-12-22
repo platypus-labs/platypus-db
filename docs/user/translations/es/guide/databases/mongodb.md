@@ -1,4 +1,4 @@
-<!-- source: 81c6c1d2c8d1 -->
+<!-- source: 1a0a6b4cd144 -->
 [← Bases de datos](README.md)
 
 # MongoDB
@@ -209,7 +209,7 @@ ese el motivo), la transacción se muestra como cerrada, y la siguiente sentenci
 Cancelar una sentencia en una transacción revierte la transacción: el servidor termina una
 transacción cuya operación se mata, y lo que hizo la sentencia es desconocido.
 
-## Agentes
+## Asistentes de IA
 
 `run_query`, `sample_rows` (`find({}).limit(n)`) y el resto funcionan con sentencias de mongosh; si
 una sentencia no es una consulta simple, se pregunta antes. Rechazados en MongoDB: `explain`,
@@ -222,7 +222,7 @@ pendientes, que guardas o descartas como tus propias ediciones. Un documento se 
 `ObjectId` porque el `_id` de la colección lo es. Los valores se comprueban con las reglas del
 guardado de la cuadrícula (consulta más arriba), antes de que se abra nada. Las columnas sensibles se
 enmascaran solo por campo de primer nivel: un campo sensible dentro de un documento no se distingue.
-Consulta [Agentes y la CLI](../../../../AGENTS.md).
+Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

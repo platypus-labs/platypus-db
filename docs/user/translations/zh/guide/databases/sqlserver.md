@@ -1,4 +1,4 @@
-<!-- source: 3830a0c639a7 -->
+<!-- source: d9992bf698b5 -->
 [← 数据库](README.md)
 
 # SQL Server 和 Azure SQL
@@ -51,9 +51,9 @@
 - 模式工具（表编辑器、ER 图、比较），也适用于计算列和带排序规则的列、丰富的索引以及时态表。XML 索引和空间索引不包含在比较中。
 - 终端模式运行 `sqlcmd`（如果它在 PATH 中）。
 
-## 代理
+## AI 助手
 
-在 SQL Server 上，只读代理只靠语句检查来阻止写入（没有服务器端的只读会话）；代理的事务会被回滚。`server_activity` 和 `top_queries` 可用。见[代理和 CLI](../../../../AGENTS.md)。
+在 SQL Server 上，只读 AI 助手只靠语句检查来阻止写入（没有服务器端的只读会话）；AI 助手的事务会被回滚。`server_activity` 和 `top_queries` 可用。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

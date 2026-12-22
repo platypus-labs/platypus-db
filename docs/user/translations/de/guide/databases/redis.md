@@ -1,4 +1,4 @@
-<!-- source: 8b43e38d9f7d -->
+<!-- source: 310a5101c8e9 -->
 [← Datenbanken](README.md)
 
 # Redis
@@ -60,13 +60,13 @@ Es gibt keine Verwaltungs-Tabs.
 - Kein Explain, keine Objekt-DDL, keine SQL-Tools (Tabelleneditor, ER-Diagramm, Schemavergleich, Query Builder,
   SQL-Import), keine Snapshots vor Änderungen.
 
-## Agenten
+## KI-Assistenten
 
 `run_query` und `sample_rows` (`BROWSE … LIMIT n`) funktionieren; bei jedem Befehl, der kein Lesen ist, wird
 zuerst nachgefragt. Die Befehle, die die Zugangsdaten des Servers zeigen (`ACL GETUSER`, `ACL LIST` und ein
-`CONFIG GET`, dessen Muster auf eine Passwort-Einstellung passt), werden schreibgeschützten Agenten verweigert.
+`CONFIG GET`, dessen Muster auf eine Passwort-Einstellung passt), werden schreibgeschützten KI-Assistenten verweigert.
 Bei Redis abgelehnt: `explain`, `get_er_diagram`, `propose_edits` und `query_across_databases`. Siehe
-[Agenten und die CLI](../../../../AGENTS.md).
+[KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

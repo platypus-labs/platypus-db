@@ -1,4 +1,4 @@
-<!-- source: b5b424fa73d7 -->
+<!-- source: 7272ec170ae2 -->
 [← Bancos de dados](README.md)
 
 # ClickHouse
@@ -58,13 +58,13 @@ login vê o que o ClickHouse permite que ele veja ali. As abas leem:
 - **Sem transações**: a barra de commit manual fica oculta; cada instrução tem efeito sozinha.
 - Sem chaves estrangeiras nem constraints únicas (a chave primária só ordena os dados).
 
-## Agentes
+## Assistentes de IA
 
-Um agente somente leitura, e uma conexão somente leitura, enviam toda instrução, exceto `SET`, com
+Um assistente de IA somente leitura, e uma conexão somente leitura, enviam toda instrução, exceto `SET`, com
 `readonly = 1`, então o servidor recusa gravações e as funções de tabela que alcançam outros
 servidores ou os arquivos dele (`url`, `s3`, `remote`, `file` e semelhantes). A instrução de um
-agente também é verificada contra uma lista de funções de tabela que só leem dados locais. Veja
-[Agentes e a CLI](../../../../AGENTS.md). O modo terminal não está disponível: o `clickhouse-client` usa
+assistente de IA também é verificada contra uma lista de funções de tabela que só leem dados locais. Veja
+[Assistentes de IA e a CLI](../../../../AGENTS.md). O modo terminal não está disponível: o `clickhouse-client` usa
 a porta nativa.
 
 ## Limites conhecidos

@@ -1,4 +1,4 @@
-<!-- source: 8b43e38d9f7d -->
+<!-- source: 310a5101c8e9 -->
 [← Bancos de dados](README.md)
 
 # Redis
@@ -59,13 +59,13 @@ nunca `KEYS`. Não há abas de administração.
 - Sem explain, sem DDL de objetos, sem ferramentas SQL (editor de tabelas, diagrama ER, comparação
   de schemas, query builder, importação de SQL), sem snapshots antes de alterações.
 
-## Agentes
+## Assistentes de IA
 
 `run_query` e `sample_rows` (`BROWSE … LIMIT n`) funcionam; qualquer comando que não seja leitura é
 perguntado antes. Os comandos que mostram as credenciais do servidor (`ACL GETUSER`, `ACL LIST` e um
-`CONFIG GET` cujo padrão corresponde a uma configuração de senha) são recusados para agentes
+`CONFIG GET` cujo padrão corresponde a uma configuração de senha) são recusados para assistentes de IA
 somente leitura. Recusados no Redis: `explain`, `get_er_diagram`, `propose_edits` e
-`query_across_databases`. Veja [Agentes e a CLI](../../../../AGENTS.md).
+`query_across_databases`. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

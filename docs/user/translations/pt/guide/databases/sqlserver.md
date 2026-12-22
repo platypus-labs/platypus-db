@@ -1,4 +1,4 @@
-<!-- source: 3830a0c639a7 -->
+<!-- source: d9992bf698b5 -->
 [← Bancos de dados](README.md)
 
 # SQL Server e Azure SQL
@@ -73,11 +73,11 @@ Navegar exige o que o login consegue ver. As abas de administração leem:
   de uma comparação.
 - O modo terminal executa o `sqlcmd`, se ele estiver no PATH.
 
-## Agentes
+## Assistentes de IA
 
-No SQL Server, só a verificação da instrução impede gravações de agentes somente leitura (não há
-sessão somente leitura no servidor); a transação de um agente sofre rollback. `server_activity` e
-`top_queries` funcionam. Veja [Agentes e a CLI](../../../../AGENTS.md).
+No SQL Server, só a verificação da instrução impede gravações de assistentes de IA somente leitura (não há
+sessão somente leitura no servidor); a transação de um assistente de IA sofre rollback. `server_activity` e
+`top_queries` funcionam. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

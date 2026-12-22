@@ -1,15 +1,15 @@
-<!-- source: cce13c1c788d -->
+<!-- source: 272cac7588cb -->
 [← Guide utilisateur](README.md)
 
-# Utiliser PlatypusDB depuis un agent
+# Utiliser PlatypusDB depuis un assistant IA
 
 Claude Code, Codex, Cursor et d'autres clients MCP peuvent utiliser vos connexions enregistrées grâce au
 serveur MCP de PlatypusDB. Cette page est le chemin court ; chaque outil, limite et réglage est dans la
 référence, [AGENTS.md](../../../AGENTS.md).
 
-## Connecter un agent
+## Connecter un assistant IA
 
-1. Ouvrez Paramètres (`Ctrl+,`) › **Agents** › **Configuration**.
+1. Ouvrez Paramètres (`Ctrl+,`) › **Assistants IA** › **Configuration**.
 2. Trouvez votre client dans la liste (Claude Desktop, Claude Code, Codex, Cursor, Windsurf,
    Antigravity, Gemini CLI). Cliquez sur **Installer** : l'application demande, enregistre une copie du
    fichier du client à côté de lui, et y écrit le serveur. Pour un client absent de la liste, copiez
@@ -19,10 +19,10 @@ référence, [AGENTS.md](../../../AGENTS.md).
 
 ## Choisir ce que chaque connexion autorise
 
-![Paramètres, Agents, la page Sécurité](../../../../screenshots/guide/agents-security.png)
+![Paramètres, Assistants IA, la page Sécurité](../../../../screenshots/guide/agents-security.png)
 
-1. Paramètres › **Agents** › **Sécurité** liste vos connexions. Le formulaire d'une connexion offre le
-   même choix, sous **Agents** dans sa page **Apparence et sécurité**.
+1. Paramètres › **Assistants IA** › **Sécurité** liste vos connexions. Le formulaire d'une connexion offre le
+   même choix, sous **Assistants IA** dans sa page **Apparence et sécurité**.
 2. Choisissez **Désactivé**, **Lecture seule** (par défaut) ou **Lecture et écriture**.
 
 Les connexions de production et en lecture seule ne dépassent jamais la lecture seule : le panneau dit
@@ -31,25 +31,25 @@ connexion nouvelle venue d'un projet partagé démarre sur **Désactivé** sur v
 
 ## Limites et masquage
 
-- Dans **Sécurité**, **Limites pour les agents** plafonne, par connexion, les lignes, les octets et les
+- Dans **Sécurité**, **Limites pour les assistants IA** plafonne, par connexion, les lignes, les octets et les
   secondes d'un résultat ou d'une instruction, les appels par minute, et les lignes estimées ou le coût du
   plan d'une lecture, au-delà desquels la lecture est refusée avec son plan. Vide veut dire aucune limite
   au-delà des plafonds fixes.
-- Les colonnes sensibles apparaissent sous la forme `••••••` pour les agents, comme dans la grille pendant
-  le masquage. Cochez **Montrer aux agents les valeurs des colonnes sensibles** sur une connexion pour les
+- Les colonnes sensibles apparaissent sous la forme `••••••` pour les assistants IA, comme dans la grille pendant
+  le masquage. Cochez **Montrer aux assistants IA les valeurs des colonnes sensibles** sur une connexion pour les
   afficher. Voir [Sécurité](safety.md).
 
 ## Les modifications attendent votre accord
 
-Sur une connexion en **Lecture et écriture**, chaque modification qu'un agent veut exécuter ouvre une boîte
+Sur une connexion en **Lecture et écriture**, chaque modification qu'un assistant IA veut exécuter ouvre une boîte
 de dialogue dans l'application avec l'instruction, aux couleurs de l'éditeur et mise en forme sur les bases
-de données SQL (**Afficher tel que l'agent l'a envoyé** montre le texte qui s'exécute, à la lettre), les
-lignes que la base de données prévoit de modifier et son plan. Cliquez sur **Refuser** (l'agent lit votre
+de données SQL (**Afficher tel que l'assistant IA l'a envoyé** montre le texte qui s'exécute, à la lettre), les
+lignes que la base de données prévoit de modifier et son plan. Cliquez sur **Refuser** (l'assistant IA lit votre
 raison), **Autoriser une fois** ou **Autoriser pour cette session**. Sans réponse après cinq minutes,
 la modification est refusée, et si l'application est fermée, les modifications sont refusées.
-Paramètres › **Sécurité** › **Demander avant que les agents modifient des données** désactive ces questions.
+Paramètres › **Sécurité** › **Demander avant que les assistants IA modifient des données** désactive ces questions.
 
-Un agent peut aussi proposer, sans rien exécuter :
+Un assistant IA peut aussi proposer, sans rien exécuter :
 
 - du SQL avec `propose_sql` : il s'ouvre dans un nouvel onglet d'éditeur, pour que vous le lisiez et
   l'exécutiez.
@@ -57,13 +57,13 @@ Un agent peut aussi proposer, sans rien exécuter :
   données avec ces lignes comme modifications en attente, à enregistrer ou à abandonner (voir
   [Modifier les données](edit-data.md)).
 
-## Voir ce que les agents ont fait
+## Voir ce que les assistants IA ont fait
 
-Paramètres › **Agents** › **Activité** liste chaque appel d'outil par session, avec un filtre et **Exporter
-en CSV**. Leurs requêtes sont dans l'historique, sous le nom de l'agent.
+Paramètres › **Assistants IA** › **Activité** liste chaque appel d'outil par session, avec un filtre et **Exporter
+en CSV**. Leurs requêtes sont dans l'historique, sous le nom de l'assistant IA.
 
-Au-dessus de la liste, **Résumé par agent et par session** (replié jusqu'à ce que vous l'ouvriez) additionne
-les appels que les filtres sélectionnent : une ligne par agent et, en dessous, une par session, avec la
+Au-dessus de la liste, **Résumé par assistant IA et par session** (replié jusqu'à ce que vous l'ouvriez) additionne
+les appels que les filtres sélectionnent : une ligne par assistant IA et, en dessous, une par session, avec la
 période, les appels, les tables lues, les lignes renvoyées, les modifications autorisées, les modifications
 refusées et les erreurs. **Exporter en Markdown** et **Exporter en HTML** l'enregistrent comme un document à
 partager ; le HTML est un seul fichier sans script et sans rien de chargé de l'extérieur.
@@ -85,4 +85,4 @@ partager ; le HTML est un seul fichier sans script et sans rien de chargé de l'
 
 ## Quand cela ne marche pas
 
-Voir [Dépannage](troubleshooting.md#un-agent-ne-voit-pas-une-connexion).
+Voir [Dépannage](troubleshooting.md#un-assistant-ia-ne-voit-pas-une-connexion).

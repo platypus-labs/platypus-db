@@ -1,4 +1,4 @@
-<!-- source: 641268954234 -->
+<!-- source: 34e48e9b3d3c -->
 [← Bases de datos](README.md)
 
 # Apache Cassandra y ScyllaDB
@@ -68,11 +68,11 @@ necesitan los permisos que pide CQL.
   constructor de consultas, importación SQL, instantáneas antes de cambios ni modo terminal (`cqlsh`
   toma la contraseña solo en su línea de comandos).
 
-## Agentes
+## Asistentes de IA
 
 `run_query` y `sample_rows` (un `SELECT … LIMIT n` de CQL) funcionan; una sentencia que cambia datos
 se pregunta antes. Rechazados en Cassandra: `explain` y `propose_edits`; `estimate_change` responde
-con una nota. Consulta [Agentes y la CLI](../../../../AGENTS.md).
+con una nota. Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

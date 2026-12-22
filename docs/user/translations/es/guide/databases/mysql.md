@@ -1,4 +1,4 @@
-<!-- source: 6f25d7181e09 -->
+<!-- source: 7be60080c208 -->
 [← Bases de datos](README.md)
 
 # MySQL y MariaDB
@@ -67,13 +67,13 @@ Navegar necesita lo que el inicio de sesión puede ver. Las pestañas de adminis
   si no, sentencias `INSERT`.
 - Los errores nombran el servidor del que vienen, p. ej. `Unknown column 'x' in 'field list' (MySQL 5.7.44)`.
 
-## Agentes
+## Asistentes de IA
 
-Los agentes de solo lectura y las conexiones de solo lectura ejecutan
+Los asistentes de IA de solo lectura y las conexiones de solo lectura ejecutan
 `SET SESSION TRANSACTION READ ONLY`, y sus consultas se ejecutan en una transacción de solo lectura.
 `server_activity` y `top_queries` funcionan. Una `@variable`, una tabla temporal o un `SET` de MySQL o
-MariaDB hechos en una llamada de un agente siguen ahí en la siguiente. Consulta
-[Agentes y la CLI](../../../../AGENTS.md).
+MariaDB hechos en una llamada de un asistente de IA siguen ahí en la siguiente. Consulta
+[Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

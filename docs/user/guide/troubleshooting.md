@@ -92,24 +92,24 @@ library the first time they are used. The popup says "Downloading the `<name>` d
 Settings › **Drivers** lists what is downloaded, removes a driver, and shows the system's ODBC
 drivers. A removal Windows refused is finished at the next start.
 
-## An agent does not see a connection
+## An AI assistant does not see a connection
 
 Work down this list.
 
-1. **Access is off.** The agent answers "`<name>` is not available to agents". In Settings ›
-   **Agents** › **Security**, set the connection to **Read only** or **Read and write**. A connection
+1. **Access is off.** The AI assistant answers "`<name>` is not available to AI assistants". In Settings ›
+   **AI assistants** › **Security**, set the connection to **Read only** or **Read and write**. A connection
    that came from a shared project starts at **Off** on your computer.
-2. **A master password.** The agent answers "the saved password of `<name>` is locked by
-   PlatypusDB's master password, which agents cannot enter". Give that connection a password
+2. **A master password.** The AI assistant answers "the saved password of `<name>` is locked by
+   PlatypusDB's master password, which AI assistants cannot enter". Give that connection a password
    command or `.pgpass`, or turn the master password off.
-3. **The password is asked every time.** The agent answers "`<name>` asks for its password at each
-   connection, and agents cannot type it". Save it in the keychain, or use `.pgpass` or a password
+3. **The password is asked every time.** The AI assistant answers "`<name>` asks for its password at each
+   connection, and AI assistants cannot type it". Save it in the keychain, or use `.pgpass` or a password
    command.
 4. **Writes refused.** Production and read-only connections are never more than read only; on others
-   the change waits for your answer in the app ([Agents](agents.md)).
-5. **The client was not restarted** after **Install**, or the entry is missing: Settings › **Agents**
+   the change waits for your answer in the app ([AI assistants](agents.md)).
+5. **The client was not restarted** after **Install**, or the entry is missing: Settings › **AI assistants**
    › **Setup** says whether PlatypusDB is in the client's file.
-6. **A portable copy or another profile.** The agent reads the connections of the profile it was
+6. **A portable copy or another profile.** The AI assistant reads the connections of the profile it was
    started from; a client set up with the installed app does not see a portable copy's `data` folder.
 
 ## The portable copy

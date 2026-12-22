@@ -68,12 +68,12 @@ and columns with ADBC's metadata call.
   connections have none. Results stay read-only; use SQL for changes.
 - Terminal mode is not available.
 
-## Agents
+## AI assistants
 
 `run_query`, `sample_rows` and the other tools work, within the checks. With no server-side
-read-only session, read-only agents rely on the statement check alone. Statements that act
+read-only session, read-only AI assistants rely on the statement check alone. Statements that act
 outside it are asked about before they run: Trino's `query()` and Snowflake's `SYSTEM$` functions.
-See [Agents and the CLI](../../AGENTS.md).
+See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

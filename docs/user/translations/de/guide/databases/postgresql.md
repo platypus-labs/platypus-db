@@ -1,4 +1,4 @@
-<!-- source: a2b0bfe9784d -->
+<!-- source: 1994444e959d -->
 [← Datenbanken](README.md)
 
 # PostgreSQL, CockroachDB, YugabyteDB, TimescaleDB und der Rest
@@ -73,7 +73,7 @@ oder lässt er dich ein, ohne Kerberos zu verlangen, wird die Verbindung abgeleh
 Anweisungen laufen dann unbenannt, weil die nächste Transaktion auf einer anderen Server-Sitzung liegen
 kann. Das Formular schlägt es für Hosts vor, die auf `.pooler.supabase.com` enden, und für Neon-Hosts
 mit `-pooler` im Namen. In diesem Modus ist der PL/pgSQL-Debugger aus, und die schreibgeschützten
-Sitzungen der Agenten verlassen sich allein auf die Prüfung der Anweisung.
+Sitzungen der KI-Assistenten verlassen sich allein auf die Prüfung der Anweisung.
 
 Die anderen Server haben eigene Kacheln, die nur Voreinstellungen setzen:
 
@@ -129,13 +129,13 @@ ohne Schlüssel wird über ihr verstecktes `rowid` bearbeitet. TimescaleDB (gete
 AlloyDB (nicht gegen die Dienste getestet) sind für die App PostgreSQL, mit allem Obigen; was ein
 gehosteter Dienst für deine Rolle einschränkt, ist seine eigene Regel.
 
-## Agenten
+## KI-Assistenten
 
-Schreibgeschützte Agenten und schreibgeschützte Verbindungen öffnen die Sitzung mit
+Schreibgeschützte KI-Assistenten und schreibgeschützte Verbindungen öffnen die Sitzung mit
 `default_transaction_read_only` (PostgreSQL, CockroachDB und YugabyteDB), sodass der Server selbst
 Schreibzugriffe ablehnt; hinter einem Pooler im Transaktionsmodus tut es nur die Prüfung der Anweisung.
 `server_activity` und `top_queries` funktionieren bei PostgreSQL selbst, nicht bei CockroachDB oder
-YugabyteDB. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+YugabyteDB. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

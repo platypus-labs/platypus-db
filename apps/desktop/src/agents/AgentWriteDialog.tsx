@@ -116,7 +116,7 @@ export function AgentWriteDialog() {
         {laidOut !== null && (
           <div className="agent-write-layout">
             <button type="button" className="link small" onClick={() => setAsSent((was) => !was)} data-field="layout">
-              {asSent ? t("Show it formatted") : t("Show it as the agent sent it")}
+              {asSent ? t("Show it formatted") : t("Show it as the AI assistant sent it")}
             </button>
           </div>
         )}
@@ -139,7 +139,7 @@ export function AgentWriteDialog() {
           </details>
         )}
         <label className="field">
-          <span>{t("Reason, if you refuse (the agent reads it)")}</span>
+          <span>{t("Reason, if you refuse (the AI assistant reads it)")}</span>
           <input type="text" value={reason} onChange={(e) => setReason(e.target.value)} data-field="reason" />
         </label>
         {error && <div className="notice error small">{error}</div>}
@@ -156,7 +156,7 @@ export function AgentWriteDialog() {
             type="button"
             onClick={() => answer({ answer: "session" })}
             disabled={busy || !seenEnd}
-            title={t("This change, and the next ones of this agent on {name} until it stops", { name: request.connection })}
+            title={t("This change, and the next ones of this AI assistant on {name} until it stops", { name: request.connection })}
             data-answer="session"
           >
             {t("Allow for this session")}

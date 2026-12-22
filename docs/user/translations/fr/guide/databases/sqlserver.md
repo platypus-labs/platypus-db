@@ -1,4 +1,4 @@
-<!-- source: 3830a0c639a7 -->
+<!-- source: d9992bf698b5 -->
 [← Bases de données](README.md)
 
 # SQL Server et Azure SQL
@@ -72,11 +72,11 @@ Parcourir ne demande que ce que le login peut voir. Les onglets d'administration
   dans une comparaison.
 - Le mode terminal exécute `sqlcmd`, s'il est dans le PATH.
 
-## Agents
+## Assistants IA
 
-Sur SQL Server, la seule vérification de l'instruction empêche les écritures des agents en lecture seule
-(pas de session en lecture seule côté serveur) ; la transaction d'un agent est annulée. `server_activity` et
-`top_queries` fonctionnent. Voir [Agents et la CLI](../../../../AGENTS.md).
+Sur SQL Server, la seule vérification de l'instruction empêche les écritures des assistants IA en lecture seule
+(pas de session en lecture seule côté serveur) ; la transaction d'un assistant IA est annulée. `server_activity` et
+`top_queries` fonctionnent. Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

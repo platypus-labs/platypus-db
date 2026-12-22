@@ -60,11 +60,11 @@ up the session (its transaction is rolled back and a new connection is opened).
 - No sessions, locks, dashboard, statements, users or parameters tabs.
 - Terminal mode is not available.
 
-## Agents
+## AI assistants
 
-Read-only agents rely on the statement check alone: Oracle has no server-side read-only session
+Read-only AI assistants rely on the statement check alone: Oracle has no server-side read-only session
 here. A statement that calls an Oracle package, such as `UTL_HTTP`, is asked about before it
-runs, as a change. See [Agents and the CLI](../../AGENTS.md).
+runs, as a change. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

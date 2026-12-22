@@ -92,7 +92,7 @@ async function shareOnce(page, mcp) {
   assert.match(await page.eval(item("editor")), /The editor's text: 39 characters/);
   assert.match(await page.eval(item("selection")), /The selection: 6 characters/);
   assert.match(await page.eval(item("result")), /The result: 150 rows, 2 columns/);
-  assert.match(await page.eval(item("result")), /the agent gets at most 100 \(fewer when the values are long\)/);
+  assert.match(await page.eval(item("result")), /the AI assistant gets at most 100 \(fewer when the values are long\)/);
   await page.eval(answer("once"));
   const r = await result;
   assert.equal(r.error, false, r.text);
@@ -183,7 +183,7 @@ async function closedConnection(page, dir, mcp) {
   const other = await startMcp(dir, "e2e-closed");
   try {
     const [result] = await asked(page, other);
-    assert.match(await page.eval(field("tab")), /closed to agents/);
+    assert.match(await page.eval(field("tab")), /closed to AI assistants/);
     assert.equal(await page.eval(`${dialog}.querySelector('[data-answer=once]') === null`), true, "no Share once");
     assert.equal(await page.eval(`${dialog}.querySelector('[data-answer=session]') === null`), true, "no Share for this session");
     assert.equal(await page.eval(`${dialog}.querySelector('[data-field=items]') === null`), true, "nothing listed");

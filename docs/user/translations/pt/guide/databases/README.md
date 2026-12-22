@@ -1,4 +1,4 @@
-<!-- source: 4ddccaa8076a -->
+<!-- source: 73483f11284b -->
 [← Guia](../README.md)
 
 # Bancos de dados
@@ -113,9 +113,9 @@ OpenSearch, que o recusam.
 Não testados de forma alguma: Azure SQL, Supabase, Neon, AlloyDB, a nuvem do Turso, Snowflake,
 BigQuery, Databricks e IBM Db2.
 
-## Agentes
+## Assistentes de IA
 
-[Agentes e a CLI](../../../../AGENTS.md) funciona em todos os bancos de dados acima. As diferenças estão em
+[Assistentes de IA e a CLI](../../../../AGENTS.md) funciona em todos os bancos de dados acima. As diferenças estão em
 cada página: como uma sessão somente leitura é feita (o servidor recusa gravações no PostgreSQL,
 CockroachDB, YugabyteDB, MySQL, MariaDB, SQLite, DuckDB e ClickHouse; em todos os outros, só a
 verificação da instrução), e o que é recusado (`explain` no MongoDB, Redis, Elasticsearch e

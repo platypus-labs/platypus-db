@@ -1,4 +1,4 @@
-<!-- source: a2b0bfe9784d -->
+<!-- source: 1994444e959d -->
 [← 数据库](README.md)
 
 # PostgreSQL、CockroachDB、YugabyteDB、TimescaleDB 及其他
@@ -42,7 +42,7 @@
 - **哪些构建支持。** Windows（SSPI）和 Linux（GSSAPI，MIT Kerberos）的软件包。macOS 的不支持：还没有 Mac 构建过它，表单会这样说明。`platypus-driver-pg` 的 Cargo 特性 `kerberos` 会启用它；没有它，不会链接或运行任何与 Kerberos 有关的内容。
 - **GSS 加密**（`hostgssenc`、`gssencmode`）不使用：请用 TLS 加密，配合 `hostssl` 或 `host` 行。粘贴的 URL 中的 `krbsrvname` 会被忽略，与应用不认识的任何其他参数一样。
 
-**连接池。** 在事务模式的 PgBouncer、Supavisor 或 Neon 连接池之后，请在表单中选择*事务模式*（或在 URL 中加上 `pgbouncer=true`）。此时语句以匿名方式运行，因为下一个事务可能在另一个服务器会话上。对于以 `.pooler.supabase.com` 结尾的主机和名称中带有 `-pooler` 的 Neon 主机，表单会建议这样做。在该模式下，PL/pgSQL 调试器关闭，代理的只读会话只依靠语句检查。
+**连接池。** 在事务模式的 PgBouncer、Supavisor 或 Neon 连接池之后，请在表单中选择*事务模式*（或在 URL 中加上 `pgbouncer=true`）。此时语句以匿名方式运行，因为下一个事务可能在另一个服务器会话上。对于以 `.pooler.supabase.com` 结尾的主机和名称中带有 `-pooler` 的 Neon 主机，表单会建议这样做。在该模式下，PL/pgSQL 调试器关闭，AI 助手的只读会话只依靠语句检查。
 
 其他服务器有各自的图块，它们只设置默认值：
 
@@ -78,9 +78,9 @@
 
 **CockroachDB 和 YugabyteDB** 使用同一个驱动打开，但应用会识别出是哪种服务器，并关闭依赖 PostgreSQL 自身视图的服务器工具：没有会话、锁、仪表板、语句、表和索引、参数、用户或维护标签页，也没有调试器。CockroachDB 有自己的计划格式（执行计划和分析执行计划可用），导入以 `INSERT` 语句而不是 `COPY` 进行。没有键的 CockroachDB 表通过其隐藏的 `rowid` 编辑。TimescaleDB（已测试）、Supabase、Neon 和 AlloyDB（没有针对这些服务测试过）在应用看来就是 PostgreSQL，具备上面的一切；托管服务对你的角色有哪些限制，是它自己的规则。
 
-## 代理
+## AI 助手
 
-只读代理和只读连接用 `default_transaction_read_only` 打开会话（PostgreSQL、CockroachDB 和 YugabyteDB），所以由服务器本身拒绝写入；在事务模式连接池之后，则只有语句检查。`server_activity` 和 `top_queries` 适用于真正的 PostgreSQL，不适用于 CockroachDB 或 YugabyteDB。见[代理和 CLI](../../../../AGENTS.md)。
+只读 AI 助手和只读连接用 `default_transaction_read_only` 打开会话（PostgreSQL、CockroachDB 和 YugabyteDB），所以由服务器本身拒绝写入；在事务模式连接池之后，则只有语句检查。`server_activity` 和 `top_queries` 适用于真正的 PostgreSQL，不适用于 CockroachDB 或 YugabyteDB。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

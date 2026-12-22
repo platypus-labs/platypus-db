@@ -1,4 +1,4 @@
-<!-- source: 19e81b2b8673 -->
+<!-- source: 61d85de2a48e -->
 [← Guia do usuário](README.md)
 
 # Editar dados
@@ -51,11 +51,11 @@ Pelo menu da grade, ou pelo botão `…` do editor de células: bytes vão para 
 UTF-8 para colunas de texto. Arquivos acima de 50 MB pedem confirmação; acima de 200 MB são
 recusados.
 
-## Linhas propostas por um agente
+## Linhas propostas por um assistente de IA
 
-Quando um agente chama `propose_edits`, a tabela abre no seu visualizador de dados com as linhas
+Quando um assistente de IA chama `propose_edits`, a tabela abre no seu visualizador de dados com as linhas
 propostas como alterações pendentes, com as mesmas cores das suas. Nada é gravado até você salvá-las;
-descarte-as para recusar. Veja [Agentes](agents.md).
+descarte-as para recusar. Veja [Assistentes de IA](agents.md).
 
 ## Mais
 

@@ -1,4 +1,4 @@
-<!-- source: aa482a6e3843 -->
+<!-- source: 356233aec794 -->
 [← Guía del usuario](README.md)
 
 # Proyectos y uso compartido
@@ -35,7 +35,7 @@ izquierda. Los detalles están en [FEATURES.md](../../../FEATURES.md#workspace) 
 3. Tras un cambio en la carpeta, ejecuta **Volver a leer la carpeta compartida** desde el menú del
    proyecto.
 
-Seguro por diseño: una conexión nueva de un proyecto compartido da a los agentes **ningún acceso** en
+Seguro por diseño: una conexión nueva de un proyecto compartido da a los asistentes de IA **ningún acceso** en
 tu ordenador hasta que decidas otra cosa, y las sentencias que el archivo ejecuta en cada conexión
 se muestran antes y solo se ejecutan cuando apruebas ese texto exacto.
 

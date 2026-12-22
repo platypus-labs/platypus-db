@@ -1,4 +1,4 @@
-<!-- source: 6fd0f54f48e3 -->
+<!-- source: 7212f6a3978a -->
 [← Bancos de dados](README.md)
 
 # Snowflake, BigQuery, Databricks, Trino e outros drivers ADBC
@@ -71,12 +71,12 @@ com a chamada de metadados do ADBC.
   conexões não têm uma. Os resultados continuam somente leitura; use SQL para alterar.
 - O modo terminal não está disponível.
 
-## Agentes
+## Assistentes de IA
 
 `run_query`, `sample_rows` e as outras ferramentas funcionam, dentro das verificações. Sem uma sessão
-somente leitura no servidor, os agentes somente leitura dependem só da verificação da instrução. As
+somente leitura no servidor, os assistentes de IA somente leitura dependem só da verificação da instrução. As
 instruções que agem fora dela são perguntadas antes de executar: o `query()` do Trino e as funções
-`SYSTEM$` do Snowflake. Veja [Agentes e a CLI](../../../../AGENTS.md).
+`SYSTEM$` do Snowflake. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

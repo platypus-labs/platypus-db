@@ -1,4 +1,4 @@
-<!-- source: fd0bf4386fb3 -->
+<!-- source: 1301dd2321c0 -->
 [← Datenbanken](README.md)
 
 # Oracle
@@ -65,12 +65,12 @@ Sitzung auf (ihre Transaktion wird zurückgerollt und eine neue Verbindung geöf
 - Keine Tabs für Sitzungen, Sperren, Dashboard, Anweisungen, Benutzer oder Parameter.
 - Der Terminalmodus ist nicht verfügbar.
 
-## Agenten
+## KI-Assistenten
 
-Schreibgeschützte Agenten verlassen sich allein auf die Prüfung der Anweisung: Oracle hat hier keine
+Schreibgeschützte KI-Assistenten verlassen sich allein auf die Prüfung der Anweisung: Oracle hat hier keine
 schreibgeschützte Sitzung auf dem Server. Bei einer Anweisung, die ein Oracle-Package aufruft, etwa
 `UTL_HTTP`, wird vor der Ausführung nachgefragt, wie bei einer Änderung. Siehe
-[Agenten und die CLI](../../../../AGENTS.md).
+[KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

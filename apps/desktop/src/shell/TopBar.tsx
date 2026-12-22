@@ -161,13 +161,13 @@ function AgentsButton() {
       data-agents={agents.length}
       onClick={() => {
         // The Settings open on the page they were left on: this one.
-        void setStored("ui.settings_section", "Agents")
+        void setStored("ui.settings_section", "AI assistants")
           .catch(() => {})
           .then(() => workbench().openSettings());
       }}
     >
       <Icon name="agent" />
-      {names.length === 1 ? names[0] : plural(agents.length, "{n} agent", "{n} agents")}
+      {names.length === 1 ? names[0] : plural(agents.length, "{n} AI assistant", "{n} AI assistants")}
     </button>
   );
 }

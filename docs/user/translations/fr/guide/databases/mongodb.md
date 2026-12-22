@@ -1,4 +1,4 @@
-<!-- source: 81c6c1d2c8d1 -->
+<!-- source: 1a0a6b4cd144 -->
 [← Bases de données](README.md)
 
 # MongoDB
@@ -205,7 +205,7 @@ transaction s'affiche comme fermée, et l'instruction suivante en ouvre une nouv
 dans une transaction annule la transaction : le serveur termine une transaction dont l'opération est tuée, et
 ce que l'instruction a fait est inconnu.
 
-## Agents
+## Assistants IA
 
 `run_query`, `sample_rows` (`find({}).limit(n)`) et le reste fonctionnent avec des instructions mongosh ; une
 instruction qui n'est pas une simple requête fait d'abord l'objet d'une question. Refusés sur MongoDB :
@@ -218,7 +218,7 @@ seul `_id` ; un `_id` de type `ObjectId` est envoyé sous forme de ses 24 chiffr
 `ObjectId` parce que le `_id` de la collection en est un. Les valeurs sont vérifiées selon les règles de
 l'enregistrement de la grille (voir plus haut), avant que rien ne s'ouvre. Les colonnes sensibles ne sont
 masquées que par champ de premier niveau : un champ sensible à l'intérieur d'un document n'est pas distingué.
-Voir [Agents et la CLI](../../../../AGENTS.md).
+Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

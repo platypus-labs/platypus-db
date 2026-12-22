@@ -1,4 +1,4 @@
-<!-- source: 19e81b2b8673 -->
+<!-- source: 61d85de2a48e -->
 [← Guida utente](README.md)
 
 # Modificare i dati
@@ -55,11 +55,11 @@ Dal menu della griglia, o dal pulsante `…` dell'editor della cella: i byte van
 binarie e il testo UTF-8 nelle colonne di testo. I file oltre 50 MB chiedono prima conferma; quelli
 oltre 200 MB vengono rifiutati.
 
-## Righe proposte da un agente
+## Righe proposte da un assistente AI
 
-Quando un agente chiama `propose_edits`, la tabella si apre nel suo visualizzatore di dati con le
+Quando un assistente AI chiama `propose_edits`, la tabella si apre nel suo visualizzatore di dati con le
 righe proposte come modifiche in sospeso, colorate come le tue. Non viene scritto nulla finché non
-le salvi; scartale per rifiutarle. Vedi [Agenti](agents.md).
+le salvi; scartale per rifiutarle. Vedi [Assistenti AI](agents.md).
 
 ## Altro
 

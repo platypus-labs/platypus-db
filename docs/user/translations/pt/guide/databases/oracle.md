@@ -1,4 +1,4 @@
-<!-- source: fd0bf4386fb3 -->
+<!-- source: 1301dd2321c0 -->
 [← Bancos de dados](README.md)
 
 # Oracle
@@ -63,11 +63,11 @@ da sessão (a transação dela sofre rollback e uma nova conexão é aberta).
 - Sem abas de sessões, locks, painel, instruções, usuários ou parâmetros.
 - O modo terminal não está disponível.
 
-## Agentes
+## Assistentes de IA
 
-Agentes somente leitura dependem só da verificação da instrução: o Oracle não tem aqui uma sessão
+Assistentes de IA somente leitura dependem só da verificação da instrução: o Oracle não tem aqui uma sessão
 somente leitura no servidor. Uma instrução que chama um pacote Oracle, como `UTL_HTTP`, é perguntada
-antes de executar, como uma alteração. Veja [Agentes e a CLI](../../../../AGENTS.md).
+antes de executar, como uma alteração. Veja [Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

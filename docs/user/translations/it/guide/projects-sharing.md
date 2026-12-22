@@ -1,4 +1,4 @@
-<!-- source: aa482a6e3843 -->
+<!-- source: 356233aec794 -->
 [← Guida utente](README.md)
 
 # Progetti e condivisione
@@ -34,7 +34,7 @@ dettagli sono in [FEATURES.md](../../../FEATURES.md#workspace) e
 3. Dopo una modifica nella cartella, esegui **Rileggi la cartella condivisa** dal menu del
    progetto.
 
-Sicuro per costruzione: una connessione nuova che arriva da un progetto condiviso dà agli agenti
+Sicuro per costruzione: una connessione nuova che arriva da un progetto condiviso dà agli assistenti AI
 **nessun accesso** sul tuo computer finché non scegli diversamente, e le istruzioni che il file
 esegue a ogni connessione vengono mostrate prima e vengono eseguite solo dopo che hai approvato
 quel testo esatto.

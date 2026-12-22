@@ -17,15 +17,15 @@ import { agentAccessLabel } from "./access";
 function describe(c: AgentPolicyChange): string {
   switch (c.kind) {
     case "access":
-      return t("{name}: agent access {from} → {to}", { name: c.name, from: agentAccessLabel(c.from), to: agentAccessLabel(c.to) });
+      return t("{name}: AI assistant access {from} → {to}", { name: c.name, from: agentAccessLabel(c.from), to: agentAccessLabel(c.to) });
     case "confirm_writes":
-      return t("agents' changes run without asking");
+      return t("AI assistants' changes run without asking");
     case "unfiltered":
-      return t("agents may run UPDATE or DELETE without WHERE");
+      return t("AI assistants may run UPDATE or DELETE without WHERE");
     case "values_shown":
-      return t("{name}: agents read the values of sensitive columns", { name: c.name });
+      return t("{name}: AI assistants read the values of sensitive columns", { name: c.name });
     case "agent_limits":
-      return t("{name}: the limits on agents were raised or removed", { name: c.name });
+      return t("{name}: the limits on AI assistants were raised or removed", { name: c.name });
     case "masking_rules":
       return c.by === "name"
         ? t("the rules on sensitive names no longer have: {patterns}", { patterns: c.patterns.join(", ") })
@@ -37,13 +37,13 @@ function describe(c: AgentPolicyChange): string {
         columns: c.count > c.columns.length ? `${c.columns.join(", ")}, …` : c.columns.join(", "),
       });
     case "masking_lost":
-      return t("the record of what you allowed no longer matches its seal, so every value reads masked for agents until you answer");
+      return t("the record of what you allowed no longer matches its seal, so every value reads masked for AI assistants until you answer");
   }
 }
 
 /** The question about `changes`, here and in Settings › Agents › Security. */
 export function agentPolicyQuestion(changes: AgentPolicyChange[]): string {
-  return t("What agents may do was changed outside PlatypusDB: {changes}. Agents keep what you allowed until you accept the change.", {
+  return t("What AI assistants may do was changed outside PlatypusDB: {changes}. AI assistants keep what you allowed until you accept the change.", {
     changes: changes.map(describe).join("; "),
   });
 }

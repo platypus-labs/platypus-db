@@ -1,4 +1,4 @@
-<!-- source: 8b43e38d9f7d -->
+<!-- source: 310a5101c8e9 -->
 [← Bases de datos](README.md)
 
 # Redis
@@ -60,13 +60,13 @@ navegador lee `INFO` y, para cada tipo de clave, ejecuta `SCAN … TYPE`; navega
 - Sin explain, sin DDL de objetos, sin herramientas SQL (editor de tablas, diagrama ER, comparación
   de esquemas, constructor de consultas, importación SQL), sin instantáneas antes de cambios.
 
-## Agentes
+## Asistentes de IA
 
 `run_query` y `sample_rows` (`BROWSE … LIMIT n`) funcionan; cualquier comando que no sea de lectura se
 pregunta antes. Los comandos que muestran las credenciales del servidor (`ACL GETUSER`, `ACL LIST`, y
-un `CONFIG GET` cuyo patrón coincide con un ajuste de contraseña) se rechazan a los agentes de solo
+un `CONFIG GET` cuyo patrón coincide con un ajuste de contraseña) se rechazan a los asistentes de IA de solo
 lectura. Rechazados en Redis: `explain`, `get_er_diagram`, `propose_edits` y
-`query_across_databases`. Consulta [Agentes y la CLI](../../../../AGENTS.md).
+`query_across_databases`. Consulta [Asistentes de IA y la CLI](../../../../AGENTS.md).
 
 ## Límites conocidos
 

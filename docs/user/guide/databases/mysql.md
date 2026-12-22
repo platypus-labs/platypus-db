@@ -62,12 +62,12 @@ Browsing needs what the login can see. The administration tabs read:
   `INSERT` statements.
 - Errors name the server they come from, e.g. `Unknown column 'x' in 'field list' (MySQL 5.7.44)`.
 
-## Agents
+## AI assistants
 
-Read-only agents and read-only connections run `SET SESSION TRANSACTION READ ONLY`, and their
+Read-only AI assistants and read-only connections run `SET SESSION TRANSACTION READ ONLY`, and their
 queries run in a read-only transaction. `server_activity` and `top_queries` work. A MySQL or
-MariaDB `@variable`, temporary table or `SET` made by one agent call is there in the next. See
-[Agents and the CLI](../../AGENTS.md).
+MariaDB `@variable`, temporary table or `SET` made by one AI assistant call is there in the next. See
+[AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

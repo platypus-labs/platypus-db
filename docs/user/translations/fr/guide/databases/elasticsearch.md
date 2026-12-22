@@ -1,4 +1,4 @@
-<!-- source: 2a42aace96dc -->
+<!-- source: 6ba458ada913 -->
 [← Bases de données](README.md)
 
 # Elasticsearch et OpenSearch
@@ -64,11 +64,11 @@ peut voir ; il n'y a pas d'onglets d'administration.
   requêtes, d'import SQL, d'instantanés avant modifications, ni de mode terminal.
 - La visionneuse de données n'a pas de barre de filtre et de tri.
 
-## Agents
+## Assistants IA
 
 `run_query` et `sample_rows` fonctionnent avec les requêtes de la console et le SQL, et une requête qui modifie
 des données fait d'abord l'objet d'une question. Refusés sur Elasticsearch et OpenSearch : `explain`,
-`get_er_diagram`, `propose_edits` et `query_across_databases`. Voir [Agents et la CLI](../../../../AGENTS.md).
+`get_er_diagram`, `propose_edits` et `query_across_databases`. Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

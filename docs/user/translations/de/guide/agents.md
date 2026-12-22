@@ -1,15 +1,15 @@
-<!-- source: cce13c1c788d -->
+<!-- source: 272cac7588cb -->
 [← Benutzerhandbuch](README.md)
 
-# PlatypusDB von einem Agenten aus nutzen
+# PlatypusDB von einem KI-Assistenten aus nutzen
 
 Claude Code, Codex, Cursor und andere MCP-Clients können deine gespeicherten Verbindungen über den
 MCP-Server von PlatypusDB nutzen. Diese Seite ist der kurze Weg; jedes Tool, jedes Limit und jede
 Einstellung steht in der Referenz, [AGENTS.md](../../../AGENTS.md).
 
-## Einen Agenten verbinden
+## Einen KI-Assistenten verbinden
 
-1. Öffne die Einstellungen (`Ctrl+,`) › **Agenten** › **Einrichtung**.
+1. Öffne die Einstellungen (`Ctrl+,`) › **KI-Assistenten** › **Einrichtung**.
 2. Suche deinen Client in der Liste (Claude Desktop, Claude Code, Codex, Cursor, Windsurf,
    Antigravity, Gemini CLI). Klicke auf **Installieren**: Die App fragt nach, speichert eine Kopie
    der Datei des Clients daneben und trägt den Server darin ein. Für einen Client, der nicht in der
@@ -19,10 +19,10 @@ Einstellung steht in der Referenz, [AGENTS.md](../../../AGENTS.md).
 
 ## Festlegen, was jede Verbindung erlaubt
 
-![Einstellungen, Agenten, die Seite Sicherheit](../../../../screenshots/guide/agents-security.png)
+![Einstellungen, KI-Assistenten, die Seite Sicherheit](../../../../screenshots/guide/agents-security.png)
 
-1. Einstellungen › **Agenten** › **Sicherheit** listet deine Verbindungen auf. Auch das Formular
-   einer Verbindung hat dieselbe Auswahl, unter **Agenten** auf der Seite **Darstellung und
+1. Einstellungen › **KI-Assistenten** › **Sicherheit** listet deine Verbindungen auf. Auch das Formular
+   einer Verbindung hat dieselbe Auswahl, unter **KI-Assistenten** auf der Seite **Darstellung und
    Sicherheit**.
 2. Wähle **Aus**, **Nur lesen** (der Standard) oder **Lesen und schreiben**.
 
@@ -32,39 +32,39 @@ die neu aus einem geteilten Projekt kommt, startet auf deinem Computer mit **Aus
 
 ## Limits und Maskierung
 
-- Unter **Sicherheit** begrenzt **Grenzen für Agenten** pro Verbindung die Zeilen, Bytes und Sekunden
+- Unter **Sicherheit** begrenzt **Grenzen für KI-Assistenten** pro Verbindung die Zeilen, Bytes und Sekunden
   eines Ergebnisses oder einer Anweisung, die Aufrufe pro Minute und die geschätzten Zeilen oder
   Plankosten eines Lesezugriffs; darüber wird der Lesezugriff mit seinem Plan abgelehnt. Leer heißt
   kein Limit über die festen Obergrenzen hinaus.
-- Sensible Spalten erscheinen für Agenten als `••••••`, wie im Raster bei aktiver Maskierung. Hake bei
-  einer Verbindung **Agenten die Werte sensibler Spalten zeigen** an, um sie zu zeigen. Siehe
+- Sensible Spalten erscheinen für KI-Assistenten als `••••••`, wie im Raster bei aktiver Maskierung. Hake bei
+  einer Verbindung **KI-Assistenten die Werte sensibler Spalten zeigen** an, um sie zu zeigen. Siehe
   [Sicherheit](safety.md).
 
 ## Änderungen warten auf dich
 
-Bei einer Verbindung mit **Lesen und schreiben** öffnet jede Änderung, die ein Agent ausführen will,
+Bei einer Verbindung mit **Lesen und schreiben** öffnet jede Änderung, die ein KI-Assistent ausführen will,
 einen Dialog in der App mit der Anweisung, in den Farben des Editors und bei SQL-Datenbanken
-formatiert (**So anzeigen, wie der Agent es gesendet hat** zeigt den Text, der läuft, auf den
+formatiert (**So anzeigen, wie der KI-Assistent es gesendet hat** zeigt den Text, der läuft, auf den
 Buchstaben genau), den Zeilen, die die Datenbank voraussichtlich ändert, und ihrem Plan. Klicke auf
-**Ablehnen** (der Agent liest deinen Grund), **Einmal erlauben** oder **Für diese Sitzung erlauben**.
+**Ablehnen** (der KI-Assistent liest deinen Grund), **Einmal erlauben** oder **Für diese Sitzung erlauben**.
 Nach fünf Minuten ohne Antwort wird sie abgelehnt, und bei geschlossener App werden die Änderungen
-abgelehnt. Einstellungen › **Sicherheit** › **Fragen, bevor Agenten Daten ändern** schaltet die
+abgelehnt. Einstellungen › **Sicherheit** › **Fragen, bevor KI-Assistenten Daten ändern** schaltet die
 Fragen aus.
 
-Ein Agent kann auch etwas vorschlagen, ohne etwas auszuführen:
+Ein KI-Assistent kann auch etwas vorschlagen, ohne etwas auszuführen:
 
 - SQL mit `propose_sql`: Es öffnet sich in einem neuen Editor-Tab, damit du es liest und ausführst.
 - Zeilen zum Einfügen, Aktualisieren oder Löschen mit `propose_edits`: Die Tabelle öffnet sich in
   ihrem Datenviewer mit ihnen als ausstehenden Änderungen, die du speicherst oder verwirfst (siehe
   [Daten bearbeiten](edit-data.md)).
 
-## Sehen, was Agenten getan haben
+## Sehen, was KI-Assistenten getan haben
 
-Einstellungen › **Agenten** › **Aktivität** listet jeden Tool-Aufruf nach Sitzung auf, mit einem
-Filter und **CSV exportieren**. Ihre Abfragen stehen im Verlauf unter dem Namen des Agenten.
+Einstellungen › **KI-Assistenten** › **Aktivität** listet jeden Tool-Aufruf nach Sitzung auf, mit einem
+Filter und **CSV exportieren**. Ihre Abfragen stehen im Verlauf unter dem Namen des KI-Assistenten.
 
-Über der Liste addiert **Zusammenfassung pro Agent und Sitzung** (eingeklappt, bis du sie öffnest) die
-Aufrufe, die die Filter auswählen: eine Zeile pro Agent und darunter eine pro Sitzung, mit dem
+Über der Liste addiert **Zusammenfassung pro KI-Assistent und Sitzung** (eingeklappt, bis du sie öffnest) die
+Aufrufe, die die Filter auswählen: eine Zeile pro KI-Assistent und darunter eine pro Sitzung, mit dem
 Zeitraum, den Aufrufen, den gelesenen Tabellen, den gelieferten Zeilen, den erlaubten Änderungen, den
 abgelehnten Änderungen und den Fehlern. **Markdown exportieren** und **HTML exportieren** speichern
 sie als Dokument zum Teilen; das HTML ist eine einzige Datei ohne Skript und ohne etwas, das von außen
@@ -88,4 +88,4 @@ geladen wird.
 
 ## Wenn es nicht funktioniert
 
-Siehe [Fehlerbehebung](troubleshooting.md#ein-agent-sieht-eine-verbindung-nicht).
+Siehe [Fehlerbehebung](troubleshooting.md#ein-ki-assistent-sieht-eine-verbindung-nicht).

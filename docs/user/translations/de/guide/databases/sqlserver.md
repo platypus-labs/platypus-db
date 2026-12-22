@@ -1,4 +1,4 @@
-<!-- source: 3830a0c639a7 -->
+<!-- source: d9992bf698b5 -->
 [← Datenbanken](README.md)
 
 # SQL Server und Azure SQL
@@ -74,11 +74,11 @@ Zum Durchsuchen reicht, was die Anmeldung sehen kann. Die Verwaltungs-Tabs lesen
   außen vor.
 - Der Terminalmodus führt `sqlcmd` aus, falls es im PATH liegt.
 
-## Agenten
+## KI-Assistenten
 
-Bei SQL Server hält allein die Prüfung der Anweisung Schreibzugriffe schreibgeschützter Agenten auf (keine
-schreibgeschützte Sitzung auf dem Server); die Transaktion eines Agenten wird zurückgerollt.
-`server_activity` und `top_queries` funktionieren. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+Bei SQL Server hält allein die Prüfung der Anweisung Schreibzugriffe schreibgeschützter KI-Assistenten auf (keine
+schreibgeschützte Sitzung auf dem Server); die Transaktion eines KI-Assistenten wird zurückgerollt.
+`server_activity` und `top_queries` funktionieren. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

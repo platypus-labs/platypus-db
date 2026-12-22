@@ -1,4 +1,4 @@
-<!-- source: 641268954234 -->
+<!-- source: 34e48e9b3d3c -->
 [← 数据库](README.md)
 
 # Apache Cassandra 和 ScyllaDB
@@ -40,9 +40,9 @@
 - 数据查看器没有过滤和排序栏，也不显示行数。
 - 没有执行计划，也没有 SQL 工具：没有表编辑器、ER 图、模式比较、查询构建器、SQL 导入、变更前快照或终端模式（`cqlsh` 只在命令行上接受密码）。
 
-## 代理
+## AI 助手
 
-`run_query` 和 `sample_rows`（CQL 的 `SELECT … LIMIT n`）可用；修改数据的语句会先询问。在 Cassandra 上被拒绝的有：`explain` 和 `propose_edits`；`estimate_change` 会以一条说明作答。见[代理和 CLI](../../../../AGENTS.md)。
+`run_query` 和 `sample_rows`（CQL 的 `SELECT … LIMIT n`）可用；修改数据的语句会先询问。在 Cassandra 上被拒绝的有：`explain` 和 `propose_edits`；`estimate_change` 会以一条说明作答。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

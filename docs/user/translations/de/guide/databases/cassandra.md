@@ -1,4 +1,4 @@
-<!-- source: 641268954234 -->
+<!-- source: 34e48e9b3d3c -->
 [← Datenbanken](README.md)
 
 # Apache Cassandra und ScyllaDB
@@ -62,11 +62,11 @@ CQL verlangt.
   Builder, kein SQL-Import, keine Snapshots vor Änderungen und kein Terminalmodus (`cqlsh` nimmt das Passwort
   nur auf seiner Kommandozeile).
 
-## Agenten
+## KI-Assistenten
 
 `run_query` und `sample_rows` (ein CQL-`SELECT … LIMIT n`) funktionieren; bei einer Anweisung, die Daten
 ändert, wird zuerst nachgefragt. Bei Cassandra abgelehnt: `explain` und `propose_edits`; `estimate_change`
-antwortet mit einem Hinweis. Siehe [Agenten und die CLI](../../../../AGENTS.md).
+antwortet mit einem Hinweis. Siehe [KI-Assistenten und die CLI](../../../../AGENTS.md).
 
 ## Bekannte Grenzen
 

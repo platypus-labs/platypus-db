@@ -1,4 +1,4 @@
-<!-- source: 2a42aace96dc -->
+<!-- source: 6ba458ada913 -->
 [← 数据库](README.md)
 
 # Elasticsearch 和 OpenSearch
@@ -39,9 +39,9 @@
 - 没有 SQL 工具：没有表编辑器、ER 图、模式比较、查询构建器、SQL 导入、变更前快照或终端模式。
 - 数据查看器没有过滤和排序栏。
 
-## 代理
+## AI 助手
 
-`run_query` 和 `sample_rows` 可用于控制台请求和 SQL，修改数据的请求会先询问。在 Elasticsearch 和 OpenSearch 上被拒绝的有：`explain`、`get_er_diagram`、`propose_edits` 和 `query_across_databases`。见[代理和 CLI](../../../../AGENTS.md)。
+`run_query` 和 `sample_rows` 可用于控制台请求和 SQL，修改数据的请求会先询问。在 Elasticsearch 和 OpenSearch 上被拒绝的有：`explain`、`get_er_diagram`、`propose_edits` 和 `query_across_databases`。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

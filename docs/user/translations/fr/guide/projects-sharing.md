@@ -1,4 +1,4 @@
-<!-- source: aa482a6e3843 -->
+<!-- source: 356233aec794 -->
 [← Guide utilisateur](README.md)
 
 # Projets et partage
@@ -34,7 +34,7 @@ détails sont dans [FEATURES.md](../../../FEATURES.md#workspace) et
    saisit ses propres mots de passe.
 3. Après une modification dans le dossier, lancez **Relire le dossier partagé** depuis le menu du projet.
 
-Sûr par conception : une connexion nouvelle venue d'un projet partagé ne donne **aucun accès** aux agents sur
+Sûr par conception : une connexion nouvelle venue d'un projet partagé ne donne **aucun accès** aux assistants IA sur
 votre ordinateur tant que vous ne décidez pas autrement, et les instructions que le fichier exécute à
 chaque connexion sont d'abord affichées et ne s'exécutent qu'après votre accord sur ce texte précis.
 

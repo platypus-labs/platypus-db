@@ -1,4 +1,4 @@
-<!-- source: a2b0bfe9784d -->
+<!-- source: 1994444e959d -->
 [← Database](README.md)
 
 # PostgreSQL, CockroachDB, YugabyteDB, TimescaleDB e gli altri
@@ -74,7 +74,7 @@ mode* nel modulo (o aggiungi `pgbouncer=true` all'URL). Le istruzioni girano all
 perché la transazione successiva potrebbe essere su un'altra sessione del server. Il modulo lo
 suggerisce per gli host che finiscono con `.pooler.supabase.com` e per gli host Neon con `-pooler`
 nel nome. In questa modalità il debugger PL/pgSQL è spento, e le sessioni di sola lettura degli
-agenti si affidano solo al controllo dell'istruzione.
+assistenti AI si affidano solo al controllo dell'istruzione.
 
 Gli altri server hanno riquadri propri, che impostano soltanto dei valori predefiniti:
 
@@ -129,13 +129,13 @@ di CockroachDB senza chiave si modifica con il suo `rowid` nascosto. TimescaleDB
 Neon e AlloyDB (non testati sui servizi) per l'app sono PostgreSQL, con tutto ciò che sta sopra; ciò
 che un servizio ospitato limita per il tuo ruolo è una sua regola.
 
-## Agenti
+## Assistenti AI
 
-Gli agenti di sola lettura e le connessioni di sola lettura aprono la sessione con
+Gli assistenti AI di sola lettura e le connessioni di sola lettura aprono la sessione con
 `default_transaction_read_only` (PostgreSQL, CockroachDB e YugabyteDB), così è il server stesso a
 rifiutare le scritture; dietro un pooler in transaction mode c'è solo il controllo dell'istruzione.
 `server_activity` e `top_queries` funzionano su PostgreSQL vero e proprio, non su CockroachDB né su
-YugabyteDB. Vedi [Agenti e la CLI](../../../../AGENTS.md).
+YugabyteDB. Vedi [Assistenti AI e la CLI](../../../../AGENTS.md).
 
 ## Limiti noti
 

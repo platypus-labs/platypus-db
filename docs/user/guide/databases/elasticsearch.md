@@ -62,11 +62,11 @@ the login can see; there are no administration tabs.
   snapshots before changes, or terminal mode.
 - The data viewer has no filter and sort bar.
 
-## Agents
+## AI assistants
 
 `run_query` and `sample_rows` work with console requests and SQL, and a request that changes data
 is asked about first. Refused on Elasticsearch and OpenSearch: `explain`, `get_er_diagram`,
-`propose_edits` and `query_across_databases`. See [Agents and the CLI](../../AGENTS.md).
+`propose_edits` and `query_across_databases`. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

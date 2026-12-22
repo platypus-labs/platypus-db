@@ -29,7 +29,7 @@ export default async function (page) {
     ["Diagnostics", ".diagnostics-panel"],
     ["Sync", ".sync-panel"],
     ["Drivers", ".drivers-panel"],
-    ["Agents", ".agents-panel"],
+    ["AI assistants", ".agents-panel"],
   ]) {
     await page.settingsTab(name);
     await page.waitFor(`document.querySelector('${root}') !== null`);

@@ -252,7 +252,7 @@ export default async function (page) {
   // Settings: the "?" of Agents and Safety, none elsewhere.
   await page.key(",", "Comma", 188, CTRL);
   await page.waitFor(`document.querySelector('.modal.settings') !== null`);
-  for (const [section, wanted] of [["Agents", "agents"], ["Safety", "safety"]]) {
+  for (const [section, wanted] of [["AI assistants", "agents"], ["Safety", "safety"]]) {
     await page.settingsTab(section);
     await page.waitFor(`document.querySelector('.settings-head .help-link') !== null`);
     await page.eval(`document.querySelector('.settings-head .help-link').click()`);

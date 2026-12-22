@@ -8,9 +8,9 @@ const HOSTILE = "<img src=x onerror=alert(1)>";
 const PIPED = ['"q"|`c` x', "second line"].join(String.fromCharCode(10));
 
 const text = {
-  title: "Agent report",
+  title: "AI assistant report",
   subtitle: "Made 2026-11-05 10:00Z · 4 calls",
-  agent: "Agent",
+  agent: "AI assistant",
   period: "Period",
   calls: "Calls",
   tables: "Tables read",
@@ -58,7 +58,7 @@ test("a Markdown cell cannot break the table", () => {
 test("the Markdown report is one table with a row per agent and session", () => {
   const md = reportMarkdown(report(), text);
   const lines = md.split("\n");
-  assert.equal(lines[0], "# Agent report");
+  assert.equal(lines[0], "# AI assistant report");
   const table = lines.filter((l) => l.startsWith("|"));
   // Header, rule, two agents and one session.
   assert.equal(table.length, 5);

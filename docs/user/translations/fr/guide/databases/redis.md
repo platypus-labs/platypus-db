@@ -1,4 +1,4 @@
-<!-- source: 8b43e38d9f7d -->
+<!-- source: 310a5101c8e9 -->
 [← Bases de données](README.md)
 
 # Redis
@@ -61,13 +61,13 @@ Il n'y a pas d'onglets d'administration.
 - Pas d'explain, pas de DDL d'objet, pas d'outils SQL (éditeur de tables, diagramme ER, comparaison de
   schémas, constructeur de requêtes, import SQL), pas d'instantanés avant modifications.
 
-## Agents
+## Assistants IA
 
 `run_query` et `sample_rows` (`BROWSE … LIMIT n`) fonctionnent ; toute commande qui n'est pas une lecture fait
 d'abord l'objet d'une question. Les commandes qui montrent les identifiants du serveur (`ACL GETUSER`,
-`ACL LIST`, et un `CONFIG GET` dont le motif correspond à un réglage de mot de passe) sont refusées aux agents
+`ACL LIST`, et un `CONFIG GET` dont le motif correspond à un réglage de mot de passe) sont refusées aux assistants IA
 en lecture seule. Refusés sur Redis : `explain`, `get_er_diagram`, `propose_edits` et
-`query_across_databases`. Voir [Agents et la CLI](../../../../AGENTS.md).
+`query_across_databases`. Voir [Assistants IA et la CLI](../../../../AGENTS.md).
 
 ## Limites connues
 

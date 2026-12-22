@@ -1,4 +1,4 @@
-<!-- source: 25c359215e93 -->
+<!-- source: 9caef15437ce -->
 [← Benutzerhandbuch](README.md)
 
 # Fehlerbehebung und FAQ
@@ -102,25 +102,25 @@ Einstellungen › **Treiber** listet auf, was heruntergeladen ist, entfernt eine
 ODBC-Treiber des Systems. Ein Entfernen, das Windows abgelehnt hat, wird beim nächsten Start
 abgeschlossen.
 
-## Ein Agent sieht eine Verbindung nicht
+## Ein KI-Assistent sieht eine Verbindung nicht
 
 Gehe diese Liste von oben nach unten durch.
 
-1. **Der Zugriff ist aus.** Der Agent antwortet „`<name>` is not available to agents“. Stelle die
-   Verbindung in Einstellungen › **Agenten** › **Sicherheit** auf **Nur lesen** oder **Lesen und
+1. **Der Zugriff ist aus.** Der KI-Assistent antwortet „`<name>` is not available to agents“. Stelle die
+   Verbindung in Einstellungen › **KI-Assistenten** › **Sicherheit** auf **Nur lesen** oder **Lesen und
    schreiben**. Eine Verbindung aus einem geteilten Projekt startet auf deinem Computer mit **Aus**.
-2. **Ein Master-Passwort.** Der Agent antwortet „the saved password of `<name>` is locked by
+2. **Ein Master-Passwort.** Der KI-Assistent antwortet „the saved password of `<name>` is locked by
    PlatypusDB's master password, which agents cannot enter“. Gib dieser Verbindung einen
    Passwort-Befehl oder `.pgpass`, oder schalte das Master-Passwort aus.
-3. **Das Passwort wird jedes Mal abgefragt.** Der Agent antwortet „`<name>` asks for its password at
+3. **Das Passwort wird jedes Mal abgefragt.** Der KI-Assistent antwortet „`<name>` asks for its password at
    each connection, and agents cannot type it“. Speichere es im Schlüsselbund oder nimm `.pgpass`
    oder einen Passwort-Befehl.
 4. **Schreibzugriffe abgelehnt.** Produktions- und schreibgeschützte Verbindungen sind nie mehr als
    „Nur lesen“; bei den anderen wartet die Änderung auf deine Antwort in der App
-   ([Agenten](agents.md)).
+   ([KI-Assistenten](agents.md)).
 5. **Der Client wurde nicht neu gestartet** nach **Installieren**, oder der Eintrag fehlt:
-   Einstellungen › **Agenten** › **Einrichtung** zeigt, ob PlatypusDB in der Datei des Clients steht.
-6. **Eine portable Kopie oder ein anderes Profil.** Der Agent liest die Verbindungen des Profils, von
+   Einstellungen › **KI-Assistenten** › **Einrichtung** zeigt, ob PlatypusDB in der Datei des Clients steht.
+6. **Eine portable Kopie oder ein anderes Profil.** Der KI-Assistent liest die Verbindungen des Profils, von
    dem aus er gestartet wurde; ein Client, der mit der installierten App eingerichtet wurde, sieht
    den `data`-Ordner einer portablen Kopie nicht.
 

@@ -107,7 +107,7 @@ export function AgentActivity({ onSetup }: { onSetup: () => void }) {
   };
 
   const clear = async () => {
-    if (!(await ask(t("Delete every call in the agents' log?"), { confirm: t("Delete"), danger: true }))) return;
+    if (!(await ask(t("Delete every call in the AI assistants' log?"), { confirm: t("Delete"), danger: true }))) return;
     try {
       await api.clearAgentCalls();
       setSession("");
@@ -121,7 +121,7 @@ export function AgentActivity({ onSetup }: { onSetup: () => void }) {
     <div className="agent-activity">
       <p className="muted small">
         {t(
-          "Every call agents made to PlatypusDB's tools, newest first: each start of the MCP server is a session. The statements they ran are also in the history.",
+          "Every call AI assistants made to PlatypusDB's tools, newest first: each start of the MCP server is a session. The statements they ran are also in the history.",
         )}
       </p>
       <div className="row tight agent-activity-filters">
@@ -162,7 +162,7 @@ export function AgentActivity({ onSetup }: { onSetup: () => void }) {
       {error && <div className="notice error small">{error}</div>}
       {notice && <div className="notice small" data-notice="exported">{notice}</div>}
       <details className="agent-summary" data-summary open={summaryOpen} onToggle={(e) => openSummary(e.currentTarget.open)}>
-        <summary>{t("Summary per agent and session")}</summary>
+        <summary>{t("Summary per AI assistant and session")}</summary>
         {summaryOpen && Summary && summaryQuery && (
           <Summary query={summaryQuery} onNotice={setNotice} onError={setError} />
         )}
@@ -171,7 +171,7 @@ export function AgentActivity({ onSetup }: { onSetup: () => void }) {
         <thead>
           <tr>
             <th>{t("When")}</th>
-            <th>{t("Agent")}</th>
+            <th>{t("AI assistant")}</th>
             <th>{t("Tool")}</th>
             <th>{t("Connection")}</th>
             <th>{t("Arguments")}</th>
@@ -208,10 +208,10 @@ export function AgentActivity({ onSetup }: { onSetup: () => void }) {
               <td colSpan={7}>
                 <EmptyState
                   compact
-                  title={t("No agent calls yet.")}
+                  title={t("No AI assistant calls yet.")}
                   actions={
                     <button type="button" onClick={onSetup}>
-                      {t("Connect an agent")}
+                      {t("Connect an AI assistant")}
                     </button>
                   }
                 />

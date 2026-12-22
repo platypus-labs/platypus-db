@@ -1,4 +1,4 @@
-<!-- source: 1206da228de0 -->
+<!-- source: 638c4fce1c54 -->
 [← Bancos de dados](README.md)
 
 # IBM Db2 e ODBC (Windows)
@@ -80,10 +80,10 @@ O que o login do banco de dados tiver. O navegador usa as chamadas de catálogo 
   sessão e diz isso.
 - O modo terminal não está disponível.
 
-## Agentes
+## Assistentes de IA
 
-Agentes somente leitura dependem só da verificação da instrução. Veja
-[Agentes e a CLI](../../../../AGENTS.md).
+Assistentes de IA somente leitura dependem só da verificação da instrução. Veja
+[Assistentes de IA e a CLI](../../../../AGENTS.md).
 
 ## Limites conhecidos
 

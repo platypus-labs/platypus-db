@@ -40,7 +40,7 @@ milioni di righe.
 - **Tanti database, una sola app.** PostgreSQL, MySQL, MariaDB, SQL Server, Oracle,
   ClickHouse, SQLite, DuckDB, MongoDB, Redis, Elasticsearch, Cassandra, Snowflake, BigQuery e altri, con lo stesso editor e la
   stessa griglia.
-- **Pronto per gli agenti.** Claude Code, Codex, Cursor e gli altri client MCP usano le tue
+- **Pronto per gli assistenti AI.** Claude Code, Codex, Cursor e gli altri client MCP usano le tue
   connessioni salvate con l'accesso che dai a ognuno, e le loro modifiche aspettano il tuo OK.
 - **Open source.** AGPL-3.0, nessun account, nessuna telemetria.
 
@@ -93,11 +93,11 @@ trasferimento; progetti e sette lingue. Tutte le funzionalità, area per area:
 [guida utente](docs/user/guide/README.md) (in inglese). Scorciatoie da tastiera:
 [docs/user/SHORTCUTS.md](docs/user/SHORTCUTS.md).
 
-## Agenti (MCP) e CLI
+## Assistenti AI (MCP) e CLI
 
 Claude Code, Codex, Cursor e gli altri client MCP possono usare le tue connessioni salvate, con
 l'accesso che dai a ognuno: nessuno, sola lettura (il predefinito) oppure lettura e scrittura.
-Una modifica che un agente vuole eseguire apre prima una finestra di conferma nell'app.
+Una modifica che un assistente AI vuole eseguire apre prima una finestra di conferma nell'app.
 Configurazione, strumenti, limiti e la CLI `platypus`: [docs/user/AGENTS.md](docs/user/AGENTS.md)
 (in inglese).
 

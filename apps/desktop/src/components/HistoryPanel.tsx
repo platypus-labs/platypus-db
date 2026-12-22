@@ -73,7 +73,7 @@ export function HistoryPanel({ connectionId, refresh, onInsert, onClose }: Props
         >
           <option value="">{t("All")}</option>
           <option value="app">PlatypusDB</option>
-          <option value="agent">{t("Agents")}</option>
+          <option value="agent">{t("AI assistants")}</option>
         </select>
         <button className="icon" title={t("Close")} aria-label={t("Close")} onClick={onClose}>
           <Icon name="close" />
@@ -102,7 +102,7 @@ export function HistoryPanel({ connectionId, refresh, onInsert, onClose }: Props
               {e.rows !== null && <span>{plural(e.rows, "{n} row", "{n} rows")}</span>}
               {e.status !== "ok" && <span className="history-status">{t(e.status === "error" ? "error" : "cancelled")}</span>}
               {e.origin && (
-                <span className="history-agent" title={t("Run by an agent")}>
+                <span className="history-agent" title={t("Run by an AI assistant")}>
                   {e.origin}
                 </span>
               )}

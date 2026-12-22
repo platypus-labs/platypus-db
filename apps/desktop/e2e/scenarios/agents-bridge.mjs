@@ -90,7 +90,7 @@ async function asked(page, mcp, sql) {
 async function openBridgeSettings(page) {
   await page.eval(`document.querySelector('.topbar-agents')?.click()`);
   await page.waitFor(`document.querySelector('.modal.settings') !== null`);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`${bridgeField("bridge_enabled")} !== null`);
 }
 

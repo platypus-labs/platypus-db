@@ -77,9 +77,9 @@ Whatever the database login has. The navigator uses ODBC's catalog calls (`SQLTa
   back and says so.
 - Terminal mode is not available.
 
-## Agents
+## AI assistants
 
-Read-only agents rely on the statement check alone. See [Agents and the CLI](../../AGENTS.md).
+Read-only AI assistants rely on the statement check alone. See [AI assistants and the CLI](../../AGENTS.md).
 
 ## Known limits
 

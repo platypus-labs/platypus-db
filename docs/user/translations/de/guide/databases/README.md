@@ -1,4 +1,4 @@
-<!-- source: 4ddccaa8076a -->
+<!-- source: 73483f11284b -->
 [← Handbuch](../README.md)
 
 # Datenbanken
@@ -112,9 +112,9 @@ Elasticsearch und OpenSearch, die ihn ablehnen.
 Gar nicht getestet: Azure SQL, Supabase, Neon, AlloyDB, die Cloud von Turso, Snowflake, BigQuery,
 Databricks und IBM Db2.
 
-## Agenten
+## KI-Assistenten
 
-[Agenten und die CLI](../../../../AGENTS.md) funktioniert mit jeder der obigen Datenbanken. Die Unterschiede
+[KI-Assistenten und die CLI](../../../../AGENTS.md) funktioniert mit jeder der obigen Datenbanken. Die Unterschiede
 stehen auf jeder Seite: wie eine schreibgeschützte Sitzung entsteht (der Server lehnt Schreibzugriffe
 bei PostgreSQL, CockroachDB, YugabyteDB, MySQL, MariaDB, SQLite, DuckDB und ClickHouse ab; überall sonst
 nur die Prüfung der Anweisung) und was abgelehnt wird (`explain` bei MongoDB, Redis, Elasticsearch und

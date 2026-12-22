@@ -1,4 +1,4 @@
-<!-- source: 6fd0f54f48e3 -->
+<!-- source: 7212f6a3978a -->
 [← 数据库](README.md)
 
 # Snowflake、BigQuery、Databricks、Trino 和其他 ADBC 驱动
@@ -46,9 +46,9 @@
 - **不能在表格中编辑数据**：保存需要在事务中检查每处更改，而这些连接没有事务。结果保持只读；请用 SQL 修改。
 - 终端模式不可用。
 
-## 代理
+## AI 助手
 
-`run_query`、`sample_rows` 和其他工具可用，受各项检查约束。没有服务器端的只读会话，只读代理只依靠语句检查。在其之外起作用的语句会在运行前先询问：Trino 的 `query()` 和 Snowflake 的 `SYSTEM$` 函数。见[代理和 CLI](../../../../AGENTS.md)。
+`run_query`、`sample_rows` 和其他工具可用，受各项检查约束。没有服务器端的只读会话，只读 AI 助手只依靠语句检查。在其之外起作用的语句会在运行前先询问：Trino 的 `query()` 和 Snowflake 的 `SYSTEM$` 函数。见[AI 助手和 CLI](../../../../AGENTS.md)。
 
 ## 已知限制
 

@@ -15,7 +15,7 @@ import { CTRL } from "../cdp.mjs";
 import { noMcp } from "../mcp.mjs";
 
 export const skip = noMcp;
-export const ready = "document.body.textContent.length > 50";
+export const ready = `document.querySelector('.shell') !== null`;
 const home = (dir) => join(dir, "home");
 const file = (dir) => join(home(dir), ".cursor", "mcp.json");
 
@@ -30,7 +30,7 @@ export function setup({ dir }) {
 
 export default async function (page, { dir }) {
   await page.key(",", "Comma", 188, CTRL);
-  await page.settingsTab("Agents");
+  await page.settingsTab("AI assistants");
   await page.waitFor(`document.querySelector('[data-install="cursor"]') !== null`);
   await page.eval(`document.querySelector('[data-install="cursor"]').click()`);
   await page.waitFor(`document.querySelector('.modal.confirm') !== null`);

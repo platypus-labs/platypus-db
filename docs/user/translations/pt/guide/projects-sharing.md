@@ -1,4 +1,4 @@
-<!-- source: aa482a6e3843 -->
+<!-- source: 356233aec794 -->
 [← Guia do usuário](README.md)
 
 # Projetos e compartilhamento
@@ -33,7 +33,7 @@ detalhes estão em [FEATURES.md](../../../FEATURES.md#workspace) e
 3. Depois de uma mudança na pasta, execute **Ler a pasta compartilhada novamente** no menu do
    projeto.
 
-Seguro por padrão: uma conexão nova vinda de um projeto compartilhado dá aos agentes **nenhum
+Seguro por padrão: uma conexão nova vinda de um projeto compartilhado dá aos assistentes de IA **nenhum
 acesso** no seu computador até você escolher outra coisa, e as instruções que o arquivo executa a
 cada conexão são mostradas antes e só rodam depois que você aprova esse texto exato.
 
