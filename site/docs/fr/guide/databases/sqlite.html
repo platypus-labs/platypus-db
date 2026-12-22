@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import et export</a>
 <a href="../safety.html">Travailler en sécurité : production, lecture seule, confirmations, masquage</a>
 <a href="../projects-sharing.html">Projets et partage</a>
-<a href="../agents.html">Utiliser PlatypusDB depuis un agent</a>
+<a href="../agents.html">Utiliser PlatypusDB depuis un assistant IA</a>
 <a href="../troubleshooting.html">Dépannage et FAQ</a>
 <a href="index.html">Bases de données</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -102,7 +102,7 @@
 </tbody>
 </table></div>
 <p>Le fichier est créé, comme base de données vide, quand il n&#39;existe pas mais que son dossier existe. Un dossier absent est une erreur (plutôt une faute de frappe ou un lecteur non monté), de même qu&#39;un chemin relatif qui n&#39;existe pas : donnez le chemin complet. Un fichier qui n&#39;est pas une base de données SQLite est refusé à la connexion.</p>
-<p>Une connexion en lecture seule (et un agent en lecture seule) ouvre le fichier en lecture seule, si bien que SQLite lui-même refuse une écriture. Les réglages SSL, SSH et proxy ne s&#39;appliquent pas à une base de données embarquée.</p>
+<p>Une connexion en lecture seule (et un assistant IA en lecture seule) ouvre le fichier en lecture seule, si bien que SQLite lui-même refuse une écriture. Les réglages SSL, SSH et proxy ne s&#39;appliquent pas à une base de données embarquée.</p>
 <h2 id="privilèges">Privilèges</h2>
 <p>Ceux du système d&#39;exploitation : l&#39;application doit pouvoir lire le fichier, et l&#39;écrire ainsi que son dossier (pour le journal) pour modifier quoi que ce soit. Un fichier occupé est attendu avant d&#39;afficher une erreur.</p>
 <h2 id="ce-qui-fonctionne">Ce qui fonctionne</h2>
@@ -116,12 +116,12 @@
 <li>La recherche de métadonnées, le DDL des objets, et les exports, imports et copies comme pour toute base de données SQL.</li>
 <li>Le mode terminal exécute <code>sqlite3</code>, s&#39;il est dans le PATH.</li>
 </ul>
-<h2 id="agents">Agents</h2>
-<p>Les agents en lecture seule et les connexions en lecture seule ouvrent le fichier en lecture seule, et exécutent leurs requêtes avec <code>query_only</code>. <code>estimate_change</code> n&#39;a pas d&#39;estimation de lignes à donner sur SQLite. Voir <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agents et la CLI</a>.</p>
+<h2 id="assistants-ia">Assistants IA</h2>
+<p>Les assistants IA en lecture seule et les connexions en lecture seule ouvrent le fichier en lecture seule, et exécutent leurs requêtes avec <code>query_only</code>. <code>estimate_change</code> n&#39;a pas d&#39;estimation de lignes à donner sur SQLite. Voir <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistants IA et la CLI</a>.</p>
 <h2 id="limites-connues">Limites connues</h2>
 <ul>
 <li>Un autre processus peut tenir le fichier : l&#39;application attend jusqu&#39;à 5 secondes pour un fichier occupé, puis SQLite signale l&#39;erreur.</li>
-<li>L&#39;instruction d&#39;un agent qui appelle <code>load_extension(…)</code> fait d&#39;abord l&#39;objet d&#39;une question, comme une modification.</li>
+<li>L&#39;instruction d&#39;un assistant IA qui appelle <code>load_extension(…)</code> fait d&#39;abord l&#39;objet d&#39;une question, comme une modification.</li>
 </ul>
 <h2 id="testé-sur">Testé sur</h2>
 <p>La suite de conformité tourne sur le SQLite intégré à l&#39;application, y compris les transactions, les plans, la modification de tables, la reconstruction qui conserve <code>AUTOINCREMENT</code>, et les fichiers ouverts en lecture seule.</p>
@@ -133,7 +133,7 @@
     <a href="#connexion">Connexion</a>
     <a href="#privilèges">Privilèges</a>
     <a href="#ce-qui-fonctionne">Ce qui fonctionne</a>
-    <a href="#agents">Agents</a>
+    <a href="#assistants-ia">Assistants IA</a>
     <a href="#limites-connues">Limites connues</a>
     <a href="#testé-sur">Testé sur</a>
   </aside>
@@ -152,7 +152,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

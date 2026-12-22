@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import und Export</a>
 <a href="../safety.html">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="../projects-sharing.html">Projekte und Teilen</a>
-<a href="../agents.html">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="../agents.html">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="../troubleshooting.html">Fehlerbehebung und FAQ</a>
 <a href="index.html">Datenbanken</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -102,7 +102,7 @@
 </tbody>
 </table></div>
 <p>Die Datei wird als leere Datenbank angelegt, wenn sie nicht existiert, ihr Ordner aber schon. Ein fehlender Ordner ist ein Fehler (eher ein Tippfehler oder ein nicht eingebundenes Laufwerk), und ebenso ein relativer Pfad, der nicht existiert: Gib den vollständigen Pfad an. Eine Datei, die keine SQLite-Datenbank ist, wird beim Verbinden abgelehnt.</p>
-<p>Eine schreibgeschützte Verbindung (und ein schreibgeschützter Agent) öffnet die Datei nur lesend, sodass SQLite selbst einen Schreibzugriff ablehnt. SSL-, SSH- und Proxy-Einstellungen gelten nicht für eine eingebettete Datenbank.</p>
+<p>Eine schreibgeschützte Verbindung (und ein schreibgeschützter KI-Assistent) öffnet die Datei nur lesend, sodass SQLite selbst einen Schreibzugriff ablehnt. SSL-, SSH- und Proxy-Einstellungen gelten nicht für eine eingebettete Datenbank.</p>
 <h2 id="berechtigungen">Berechtigungen</h2>
 <p>Die des Betriebssystems: Die App muss die Datei lesen und, um etwas zu ändern, sie und ihren Ordner (für das Journal) beschreiben dürfen. Auf eine belegte Datei wird gewartet, bevor ein Fehler kommt.</p>
 <h2 id="was-funktioniert">Was funktioniert</h2>
@@ -116,12 +116,12 @@
 <li>Metadatensuche, Objekt-DDL sowie Exporte, Importe und Kopien wie bei jeder SQL-Datenbank.</li>
 <li>Der Terminalmodus führt <code>sqlite3</code> aus, falls es im PATH liegt.</li>
 </ul>
-<h2 id="agenten">Agenten</h2>
-<p>Schreibgeschützte Agenten und schreibgeschützte Verbindungen öffnen die Datei nur lesend und führen ihre Abfragen mit <code>query_only</code> aus. <code>estimate_change</code> hat bei SQLite keine Zeilenschätzung zu bieten. Siehe <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agenten und die CLI</a>.</p>
+<h2 id="ki-assistenten">KI-Assistenten</h2>
+<p>Schreibgeschützte KI-Assistenten und schreibgeschützte Verbindungen öffnen die Datei nur lesend und führen ihre Abfragen mit <code>query_only</code> aus. <code>estimate_change</code> hat bei SQLite keine Zeilenschätzung zu bieten. Siehe <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">KI-Assistenten und die CLI</a>.</p>
 <h2 id="bekannte-grenzen">Bekannte Grenzen</h2>
 <ul>
 <li>Ein anderer Prozess hält die Datei vielleicht: Die App wartet bis zu 5 Sekunden auf eine belegte Datei, dann meldet SQLite es.</li>
-<li>Bei der Anweisung eines Agenten, die <code>load_extension(…)</code> aufruft, wird zuerst nachgefragt, wie bei einer Änderung.</li>
+<li>Bei der Anweisung eines KI-Assistenten, die <code>load_extension(…)</code> aufruft, wird zuerst nachgefragt, wie bei einer Änderung.</li>
 </ul>
 <h2 id="getestet-auf">Getestet auf</h2>
 <p>Die Konformitätssuite läuft auf dem in die App eingebauten SQLite, mit Transaktionen, Plänen, Tabellenbearbeitung, dem Neuaufbau, der <code>AUTOINCREMENT</code> behält, und nur lesend geöffneten Dateien.</p>
@@ -133,7 +133,7 @@
     <a href="#verbinden">Verbinden</a>
     <a href="#berechtigungen">Berechtigungen</a>
     <a href="#was-funktioniert">Was funktioniert</a>
-    <a href="#agenten">Agenten</a>
+    <a href="#ki-assistenten">KI-Assistenten</a>
     <a href="#bekannte-grenzen">Bekannte Grenzen</a>
     <a href="#getestet-auf">Getestet auf</a>
   </aside>
@@ -152,7 +152,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

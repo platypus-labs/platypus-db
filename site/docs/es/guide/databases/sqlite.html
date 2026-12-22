@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar y exportar</a>
 <a href="../safety.html">Trabajar con seguridad: producción, solo lectura, confirmaciones, enmascarado</a>
 <a href="../projects-sharing.html">Proyectos y uso compartido</a>
-<a href="../agents.html">Usar PlatypusDB desde un agente</a>
+<a href="../agents.html">Usar PlatypusDB desde un asistente de IA</a>
 <a href="../troubleshooting.html">Solución de problemas y preguntas frecuentes</a>
 <a href="index.html">Bases de datos</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -102,7 +102,7 @@
 </tbody>
 </table></div>
 <p>El archivo se crea, como una base de datos vacía, cuando no existe pero su carpeta sí. Una carpeta que falta es un error (lo más probable es una errata o una unidad sin montar), y también lo es una ruta relativa que no existe: indica la ruta completa. Un archivo que no es una base de datos SQLite se rechaza al conectar.</p>
-<p>Una conexión de solo lectura (y un agente de solo lectura) abre el archivo en solo lectura, así que el propio SQLite rechaza una escritura. Los ajustes de SSL, SSH y proxy no se aplican a una base de datos embebida.</p>
+<p>Una conexión de solo lectura (y un asistente de IA de solo lectura) abre el archivo en solo lectura, así que el propio SQLite rechaza una escritura. Los ajustes de SSL, SSH y proxy no se aplican a una base de datos embebida.</p>
 <h2 id="privilegios">Privilegios</h2>
 <p>Los del sistema operativo: la app necesita leer el archivo, y escribir en él y en su carpeta (para el journal) para cambiar algo. Si el archivo está ocupado, se espera antes de dar un error.</p>
 <h2 id="qué-funciona">Qué funciona</h2>
@@ -116,12 +116,12 @@
 <li>Búsqueda de metadatos, DDL de objetos, y exportaciones, importaciones y copias como en cualquier base de datos SQL.</li>
 <li>El modo terminal ejecuta <code>sqlite3</code>, si está en el PATH.</li>
 </ul>
-<h2 id="agentes">Agentes</h2>
-<p>Los agentes de solo lectura y las conexiones de solo lectura abren el archivo en solo lectura, y ejecutan sus consultas con <code>query_only</code>. <code>estimate_change</code> no tiene estimación de filas que dar en SQLite. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes y la CLI</a>.</p>
+<h2 id="asistentes-de-ia">Asistentes de IA</h2>
+<p>Los asistentes de IA de solo lectura y las conexiones de solo lectura abren el archivo en solo lectura, y ejecutan sus consultas con <code>query_only</code>. <code>estimate_change</code> no tiene estimación de filas que dar en SQLite. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Asistentes de IA y la CLI</a>.</p>
 <h2 id="límites-conocidos">Límites conocidos</h2>
 <ul>
 <li>Otro proceso puede tener el archivo: la app espera hasta 5 segundos con un archivo ocupado, y luego SQLite lo notifica.</li>
-<li>La sentencia de un agente que llama a <code>load_extension(…)</code> se pregunta antes, como un cambio.</li>
+<li>La sentencia de un asistente de IA que llama a <code>load_extension(…)</code> se pregunta antes, como un cambio.</li>
 </ul>
 <h2 id="probado-en">Probado en</h2>
 <p>La batería de pruebas de conformidad se ejecuta en el SQLite integrado en la app, con transacciones, planes, edición de tablas, la reconstrucción que conserva <code>AUTOINCREMENT</code> y archivos abiertos en solo lectura.</p>
@@ -133,7 +133,7 @@
     <a href="#conectar">Conectar</a>
     <a href="#privilegios">Privilegios</a>
     <a href="#qué-funciona">Qué funciona</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#asistentes-de-ia">Asistentes de IA</a>
     <a href="#límites-conocidos">Límites conocidos</a>
     <a href="#probado-en">Probado en</a>
   </aside>
@@ -152,7 +152,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

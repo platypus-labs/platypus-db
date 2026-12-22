@@ -51,7 +51,7 @@
 <a href="../import-export.html">导入和导出</a>
 <a href="../safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="../projects-sharing.html">项目与共享</a>
-<a href="../agents.html">通过代理使用 PlatypusDB</a>
+<a href="../agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="../troubleshooting.html">故障排除与常见问题</a>
 <a href="index.html">数据库</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -124,8 +124,8 @@
 <li><strong>不能在表格中编辑数据</strong>：保存需要在事务中检查每处更改，而这些连接没有事务。结果保持只读；请用 SQL 修改。</li>
 <li>终端模式不可用。</li>
 </ul>
-<h2 id="代理">代理</h2>
-<p><code>run_query</code>、<code>sample_rows</code> 和其他工具可用，受各项检查约束。没有服务器端的只读会话，只读代理只依靠语句检查。在其之外起作用的语句会在运行前先询问：Trino 的 <code>query()</code> 和 Snowflake 的 <code>SYSTEM$</code> 函数。见<a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">代理和 CLI</a>。</p>
+<h2 id="ai-助手">AI 助手</h2>
+<p><code>run_query</code>、<code>sample_rows</code> 和其他工具可用，受各项检查约束。没有服务器端的只读会话，只读 AI 助手只依靠语句检查。在其之外起作用的语句会在运行前先询问：Trino 的 <code>query()</code> 和 Snowflake 的 <code>SYSTEM$</code> 函数。见<a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">AI 助手和 CLI</a>。</p>
 <h2 id="已知限制">已知限制</h2>
 <ul>
 <li>上述字段之外的云仓库登录方式（密钥对、单点登录）不在表单中；通用驱动接受驱动自己的选项。</li>
@@ -143,7 +143,7 @@
     <a href="#权限">权限</a>
     <a href="#可用功能">可用功能</a>
     <a href="#不可用功能">不可用功能</a>
-    <a href="#代理">代理</a>
+    <a href="#ai-助手">AI 助手</a>
     <a href="#已知限制">已知限制</a>
     <a href="#测试环境">测试环境</a>
   </aside>
@@ -162,7 +162,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

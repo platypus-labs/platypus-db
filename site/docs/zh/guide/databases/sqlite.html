@@ -51,7 +51,7 @@
 <a href="../import-export.html">导入和导出</a>
 <a href="../safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="../projects-sharing.html">项目与共享</a>
-<a href="../agents.html">通过代理使用 PlatypusDB</a>
+<a href="../agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="../troubleshooting.html">故障排除与常见问题</a>
 <a href="index.html">数据库</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -102,7 +102,7 @@
 </tbody>
 </table></div>
 <p>如果文件不存在但其文件夹存在，会作为空数据库创建该文件。文件夹不存在是错误（更可能是拼写错误或磁盘没有挂载），不存在的相对路径也是错误：请给出完整路径。不是 SQLite 数据库的文件在连接时会被拒绝。</p>
-<p>只读连接（以及只读代理）以只读方式打开文件，因此由 SQLite 本身拒绝写入。SSL、SSH 和代理设置不适用于嵌入式数据库。</p>
+<p>只读连接（以及只读 AI 助手）以只读方式打开文件，因此由 SQLite 本身拒绝写入。SSL、SSH 和代理设置不适用于嵌入式数据库。</p>
 <h2 id="权限">权限</h2>
 <p>由操作系统决定：应用需要读取该文件，并且需要写入该文件及其文件夹（用于日志）才能更改任何内容。遇到忙碌的文件会先等待，然后才报错。</p>
 <h2 id="可用功能">可用功能</h2>
@@ -116,12 +116,12 @@
 <li>元数据搜索、对象 DDL，以及与任何 SQL 数据库一样的导出、导入和复制。</li>
 <li>终端模式运行 <code>sqlite3</code>（如果它在 PATH 中）。</li>
 </ul>
-<h2 id="代理">代理</h2>
-<p>只读代理和只读连接以只读方式打开文件，并用 <code>query_only</code> 运行它们的查询。<code>estimate_change</code> 在 SQLite 上无法给出行数估计。见<a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">代理和 CLI</a>。</p>
+<h2 id="ai-助手">AI 助手</h2>
+<p>只读 AI 助手和只读连接以只读方式打开文件，并用 <code>query_only</code> 运行它们的查询。<code>estimate_change</code> 在 SQLite 上无法给出行数估计。见<a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">AI 助手和 CLI</a>。</p>
 <h2 id="已知限制">已知限制</h2>
 <ul>
 <li>可能有另一个进程占用着该文件：应用会等待忙碌的文件最多 5 秒，然后 SQLite 报告错误。</li>
-<li>代理调用 <code>load_extension(…)</code> 的语句会像更改一样先询问。</li>
+<li>AI 助手调用 <code>load_extension(…)</code> 的语句会像更改一样先询问。</li>
 </ul>
 <h2 id="测试环境">测试环境</h2>
 <p>一致性测试套件在应用内置的 SQLite 上运行，包括事务、计划、表编辑、保留 <code>AUTOINCREMENT</code> 的重建，以及以只读方式打开的文件。</p>
@@ -133,7 +133,7 @@
     <a href="#连接">连接</a>
     <a href="#权限">权限</a>
     <a href="#可用功能">可用功能</a>
-    <a href="#代理">代理</a>
+    <a href="#ai-助手">AI 助手</a>
     <a href="#已知限制">已知限制</a>
     <a href="#测试环境">测试环境</a>
   </aside>
@@ -152,7 +152,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

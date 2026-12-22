@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importare ed esportare</a>
 <a href="../safety.html">Lavorare in sicurezza: produzione, sola lettura, conferme, mascheramento</a>
 <a href="../projects-sharing.html">Progetti e condivisione</a>
-<a href="../agents.html">Usare PlatypusDB da un agente</a>
+<a href="../agents.html">Usare PlatypusDB da un assistente AI</a>
 <a href="../troubleshooting.html">Risoluzione dei problemi e FAQ</a>
 <a href="index.html">Database</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -125,8 +125,8 @@
 <li>Le importazioni usano <code>LOAD DATA LOCAL</code> quando il server lo permette (<code>local_infile</code> attivo), altrimenti istruzioni <code>INSERT</code>.</li>
 <li>Gli errori nominano il server da cui vengono, per esempio <code>Unknown column &#39;x&#39; in &#39;field list&#39; (MySQL 5.7.44)</code>.</li>
 </ul>
-<h2 id="agenti">Agenti</h2>
-<p>Gli agenti di sola lettura e le connessioni di sola lettura eseguono <code>SET SESSION TRANSACTION READ ONLY</code>, e le loro query girano in una transazione di sola lettura. <code>server_activity</code> e <code>top_queries</code> funzionano. Una <code>@variabile</code>, una tabella temporanea o un <code>SET</code> fatti da una chiamata di un agente ci sono ancora nella successiva, in MySQL e MariaDB. Vedi <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agenti e la CLI</a>.</p>
+<h2 id="assistenti-ai">Assistenti AI</h2>
+<p>Gli assistenti AI di sola lettura e le connessioni di sola lettura eseguono <code>SET SESSION TRANSACTION READ ONLY</code>, e le loro query girano in una transazione di sola lettura. <code>server_activity</code> e <code>top_queries</code> funzionano. Una <code>@variabile</code>, una tabella temporanea o un <code>SET</code> fatti da una chiamata di un assistente AI ci sono ancora nella successiva, in MySQL e MariaDB. Vedi <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistenti AI e la CLI</a>.</p>
 <h2 id="limiti-noti">Limiti noti</h2>
 <ul>
 <li>Più vecchio di MySQL 5.7 o MariaDB 10.6: si connette, con un avviso che alcune funzioni potrebbero non funzionare.</li>
@@ -143,7 +143,7 @@
     <a href="#connettersi">Connettersi</a>
     <a href="#privilegi">Privilegi</a>
     <a href="#cosa-funziona">Cosa funziona</a>
-    <a href="#agenti">Agenti</a>
+    <a href="#assistenti-ai">Assistenti AI</a>
     <a href="#limiti-noti">Limiti noti</a>
     <a href="#testato-su">Testato su</a>
   </aside>
@@ -162,7 +162,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

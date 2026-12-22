@@ -51,7 +51,7 @@
 <a href="../import-export.html">导入和导出</a>
 <a href="../safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="../projects-sharing.html">项目与共享</a>
-<a href="../agents.html">通过代理使用 PlatypusDB</a>
+<a href="../agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="../troubleshooting.html">故障排除与常见问题</a>
 <a href="index.html">数据库</a>
 <a href="postgresql.html" class="sub on" aria-current="page">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -125,7 +125,7 @@
 <li><strong>哪些构建支持。</strong> Windows（SSPI）和 Linux（GSSAPI，MIT Kerberos）的软件包。macOS 的不支持：还没有 Mac 构建过它，表单会这样说明。<code>platypus-driver-pg</code> 的 Cargo 特性 <code>kerberos</code> 会启用它；没有它，不会链接或运行任何与 Kerberos 有关的内容。</li>
 <li><strong>GSS 加密</strong>（<code>hostgssenc</code>、<code>gssencmode</code>）不使用：请用 TLS 加密，配合 <code>hostssl</code> 或 <code>host</code> 行。粘贴的 URL 中的 <code>krbsrvname</code> 会被忽略，与应用不认识的任何其他参数一样。</li>
 </ul>
-<p><strong>连接池。</strong> 在事务模式的 PgBouncer、Supavisor 或 Neon 连接池之后，请在表单中选择<em>事务模式</em>（或在 URL 中加上 <code>pgbouncer=true</code>）。此时语句以匿名方式运行，因为下一个事务可能在另一个服务器会话上。对于以 <code>.pooler.supabase.com</code> 结尾的主机和名称中带有 <code>-pooler</code> 的 Neon 主机，表单会建议这样做。在该模式下，PL/pgSQL 调试器关闭，代理的只读会话只依靠语句检查。</p>
+<p><strong>连接池。</strong> 在事务模式的 PgBouncer、Supavisor 或 Neon 连接池之后，请在表单中选择<em>事务模式</em>（或在 URL 中加上 <code>pgbouncer=true</code>）。此时语句以匿名方式运行，因为下一个事务可能在另一个服务器会话上。对于以 <code>.pooler.supabase.com</code> 结尾的主机和名称中带有 <code>-pooler</code> 的 Neon 主机，表单会建议这样做。在该模式下，PL/pgSQL 调试器关闭，AI 助手的只读会话只依靠语句检查。</p>
 <p>其他服务器有各自的图块，它们只设置默认值：</p>
 <div class="table-wrap"><table class="grid">
 <thead><tr><th>图块</th><th>它设置的默认值</th></tr></thead>
@@ -159,8 +159,8 @@
 <li>上面的每个管理标签页、PL/pgSQL 调试器，以及模式工具（表编辑器、ER 图、比较）。</li>
 </ul>
 <p><strong>CockroachDB 和 YugabyteDB</strong> 使用同一个驱动打开，但应用会识别出是哪种服务器，并关闭依赖 PostgreSQL 自身视图的服务器工具：没有会话、锁、仪表板、语句、表和索引、参数、用户或维护标签页，也没有调试器。CockroachDB 有自己的计划格式（执行计划和分析执行计划可用），导入以 <code>INSERT</code> 语句而不是 <code>COPY</code> 进行。没有键的 CockroachDB 表通过其隐藏的 <code>rowid</code> 编辑。TimescaleDB（已测试）、Supabase、Neon 和 AlloyDB（没有针对这些服务测试过）在应用看来就是 PostgreSQL，具备上面的一切；托管服务对你的角色有哪些限制，是它自己的规则。</p>
-<h2 id="代理">代理</h2>
-<p>只读代理和只读连接用 <code>default_transaction_read_only</code> 打开会话（PostgreSQL、CockroachDB 和 YugabyteDB），所以由服务器本身拒绝写入；在事务模式连接池之后，则只有语句检查。<code>server_activity</code> 和 <code>top_queries</code> 适用于真正的 PostgreSQL，不适用于 CockroachDB 或 YugabyteDB。见<a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">代理和 CLI</a>。</p>
+<h2 id="ai-助手">AI 助手</h2>
+<p>只读 AI 助手和只读连接用 <code>default_transaction_read_only</code> 打开会话（PostgreSQL、CockroachDB 和 YugabyteDB），所以由服务器本身拒绝写入；在事务模式连接池之后，则只有语句检查。<code>server_activity</code> 和 <code>top_queries</code> 适用于真正的 PostgreSQL，不适用于 CockroachDB 或 YugabyteDB。见<a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">AI 助手和 CLI</a>。</p>
 <h2 id="已知限制">已知限制</h2>
 <ul>
 <li>低于 12：应用会连接，并警告某些功能可能无法工作。</li>
@@ -178,7 +178,7 @@
     <a href="#连接">连接</a>
     <a href="#权限">权限</a>
     <a href="#可用功能">可用功能</a>
-    <a href="#代理">代理</a>
+    <a href="#ai-助手">AI 助手</a>
     <a href="#已知限制">已知限制</a>
     <a href="#测试环境">测试环境</a>
   </aside>
@@ -197,7 +197,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

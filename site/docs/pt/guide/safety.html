@@ -51,13 +51,13 @@
 <a href="import-export.html">Importar e exportar</a>
 <a href="safety.html" class="on" aria-current="page">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="projects-sharing.html">Projetos e compartilhamento</a>
-<a href="agents.html">Usar o PlatypusDB a partir de um agente</a>
+<a href="agents.html">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="troubleshooting.html">Solução de problemas e FAQ</a>
 <a href="databases/index.html">Bancos de dados</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -83,22 +83,22 @@
 <li>Defina o ambiente como <strong>Produção</strong> (as outras opções são Desenvolvimento e Teste). A produção pergunta antes das alterações e começa em commit manual.</li>
 <li>Se quiser, escolha uma cor, para distinguir a conexão com facilidade.</li>
 </ol>
-<p>A partir daí, toda alteração nessa conexão é listada em uma caixa de diálogo intitulada &quot;Alterações em <code>&lt;name&gt;</code> (produção)&quot;, com as instruções, e só é executada depois que você confirma. Configurações (<code>Ctrl+,</code>) › <strong>Segurança</strong> › <strong>Perguntar antes de alterações em conexões de produção</strong> desativa isso para o app. Os agentes nunca passam de somente leitura em uma conexão de produção.</p>
+<p>A partir daí, toda alteração nessa conexão é listada em uma caixa de diálogo intitulada &quot;Alterações em <code>&lt;name&gt;</code> (produção)&quot;, com as instruções, e só é executada depois que você confirma. Configurações (<code>Ctrl+,</code>) › <strong>Segurança</strong> › <strong>Perguntar antes de alterações em conexões de produção</strong> desativa isso para o app. Os assistentes de IA nunca passam de somente leitura em uma conexão de produção.</p>
 <h2 id="tornar-uma-conexão-somente-leitura">Tornar uma conexão somente leitura</h2>
 <ol>
 <li>Na mesma página, marque <strong>Somente leitura (recusa alterações nos dados)</strong>.</li>
 <li>Uma instrução que pode modificar dados não é executada. O editor mostra &quot;<code>&lt;name&gt;</code> é somente leitura e isto pode alterar dados.&quot; sem nenhuma forma de contornar. O mesmo vale para o Explain com analyze (&quot;<code>&lt;name&gt;</code> é somente leitura e esta instrução pode alterar dados.&quot;), um arquivo incluído com <code>@include</code>, uma célula de notebook (&quot;<code>&lt;name&gt;</code> é somente leitura: esta célula pode alterar dados.&quot;), o cliente de linha de comando e uma execução em várias conexões, que lista a conexão como ignorada (&quot;Conexão somente leitura&quot;).</li>
-<li>Não são oferecidos de forma alguma: <strong>Importar dados…</strong>, <strong>Importar dados para uma nova tabela…</strong>, <strong>Colar CSV como nova tabela…</strong>, <strong>Gerar dados…</strong>, <strong>Executar arquivo SQL…</strong>, a criação de objetos, o salvamento no designer de tabelas e a edição de linhas na grade. Os agentes continuam somente leitura.</li>
+<li>Não são oferecidos de forma alguma: <strong>Importar dados…</strong>, <strong>Importar dados para uma nova tabela…</strong>, <strong>Colar CSV como nova tabela…</strong>, <strong>Gerar dados…</strong>, <strong>Executar arquivo SQL…</strong>, a criação de objetos, o salvamento no designer de tabelas e a edição de linhas na grade. Os assistentes de IA continuam somente leitura.</li>
 </ol>
 <p>O botão de cadeado de uma aba do editor torna somente leitura apenas essa aba, sem alterar a conexão salva. Este é o único caso que pergunta: o editor mostra a mesma mensagem com um botão <strong>Executar mesmo assim</strong>, e o cliente de linha de comando pergunta &quot;Run anyway?&quot;.</p>
-<p>A mesma página tem mais duas caixas: <strong>Sem exportações</strong> (seus dados não vão para nenhum arquivo, outro banco de dados ou agente) e <strong>Sem edição de dados</strong> (as linhas mudam só por SQL, não na grade, em importações nem em dados gerados).</p>
+<p>A mesma página tem mais duas caixas: <strong>Sem exportações</strong> (seus dados não vão para nenhum arquivo, outro banco de dados ou assistente de IA) e <strong>Sem edição de dados</strong> (as linhas mudam só por SQL, não na grade, em importações nem em dados gerados).</p>
 <h2 id="confirmações">Confirmações</h2>
 <p>Configurações › <strong>Segurança</strong> › <strong>Antes das alterações</strong>:</p>
 <ul>
 <li><strong>UPDATE ou DELETE sem WHERE</strong> (também <code>TRUNCATE</code>): <strong>Perguntar antes de executar</strong> (o padrão), <strong>Nunca executar</strong> ou <strong>Executar sem perguntar</strong>. A caixa de diálogo pergunta &quot;Alterar todas as linhas?&quot; e diz aproximadamente quantas linhas.</li>
 <li><strong>Avisar quando uma transação ficar aberta por (minutos)</strong>: 10 por padrão, 0 nunca avisa.</li>
 <li><strong>Adicionar um LIMIT às consultas que não têm (linhas)</strong>: 0 (o padrão) nunca adiciona.</li>
-<li><strong>Perguntar antes que os agentes alterem dados</strong>: veja <a href="agents.html">Agentes</a>.</li>
+<li><strong>Perguntar antes que os assistentes de IA alterem dados</strong>: veja <a href="agents.html">Assistentes de IA</a>.</li>
 </ul>
 <h2 id="desfazer-uma-alteração">Desfazer uma alteração</h2>
 <p>Ativada por padrão, a opção <strong>Guardar as linhas que um UPDATE ou DELETE altera, para restaurá-las</strong> (Configurações › Segurança › <strong>Bloqueio e cópias</strong>) guarda as linhas de um <code>UPDATE</code> ou <code>DELETE</code> de uma só tabela, até 10.000, executado pelo editor. Abra o <strong>Registro de transações</strong> na barra de ferramentas do editor e clique em <strong>Restaurar…</strong>, ou execute <strong>Snapshots antes de alterações…</strong> na paleta de comandos, para obter o script que as devolve.</p>
@@ -107,8 +107,8 @@
 <li>Pressione <code>Ctrl+Alt+M</code> (ou execute <strong>Mascarar dados sensíveis</strong> na paleta de comandos): os valores das colunas sensíveis aparecem como pontos enquanto a tela é compartilhada. As cópias mantêm os valores reais.</li>
 <li>Configurações › <strong>Segurança</strong> › <strong>Mascaramento</strong> define quais colunas são sensíveis, pelo nome (<code>*password*</code>, <code>*token*</code>, <code>*email*</code> e outros por padrão; <code>*</code> vale por quaisquer caracteres) e pelo tipo. Você também pode marcar uma coluna na aba da tabela dela.</li>
 </ol>
-<p>Os agentes também leem as colunas sensíveis mascaradas, a menos que você marque <strong>Mostrar aos agentes os valores das colunas sensíveis</strong> para essa conexão em Configurações › Agentes › <strong>Segurança</strong>. Um campo sensível dentro de um documento do MongoDB (<code>user.password</code>) também é mascarado. Quando um agente pergunta no que você está trabalhando, uma coluna lida com outro nome (<code>SELECT email AS contact</code>) também é mascarada; se a instrução a esconde atrás de uma subconsulta, o resultado compartilhado inteiro é mascarado.</p>
-<p>Uma regra ou uma marca removida fora do app (um agente com ferramentas de arquivo editando <code>settings.toml</code> ou <code>catalog.db</code>) não chega aos agentes até você aceitar: o app pergunta, e Configurações › Agentes › <strong>Segurança</strong> a lista, com uma forma de aceitar ou desfazer. Uma regra adicionada fora do app vale na hora. Isso cobre edições desses arquivos e nada mais. Um agente que pode executar comandos como o seu usuário pode ler o banco de dados por outros caminhos, ou o chaveiro do sistema onde fica o selo: para manter os valores longe de um agente assim, execute-o como outro usuário e dê à conexão um usuário de banco de dados sem acesso a essas colunas.</p>
+<p>Os assistentes de IA também leem as colunas sensíveis mascaradas, a menos que você marque <strong>Mostrar aos assistentes de IA os valores das colunas sensíveis</strong> para essa conexão em Configurações › Assistentes de IA › <strong>Segurança</strong>. Um campo sensível dentro de um documento do MongoDB (<code>user.password</code>) também é mascarado. Quando um assistente de IA pergunta no que você está trabalhando, uma coluna lida com outro nome (<code>SELECT email AS contact</code>) também é mascarada; se a instrução a esconde atrás de uma subconsulta, o resultado compartilhado inteiro é mascarado.</p>
+<p>Uma regra ou uma marca removida fora do app (um assistente de IA com ferramentas de arquivo editando <code>settings.toml</code> ou <code>catalog.db</code>) não chega aos assistentes de IA até você aceitar: o app pergunta, e Configurações › Assistentes de IA › <strong>Segurança</strong> a lista, com uma forma de aceitar ou desfazer. Uma regra adicionada fora do app vale na hora. Isso cobre edições desses arquivos e nada mais. Um assistente de IA que pode executar comandos como o seu usuário pode ler o banco de dados por outros caminhos, ou o chaveiro do sistema onde fica o selo: para manter os valores longe de um assistente de IA assim, execute-o como outro usuário e dê à conexão um usuário de banco de dados sem acesso a essas colunas.</p>
 <p>Uma resposta vale para o que a pergunta listava: se os arquivos mudarem de novo enquanto ela está aberta, <strong>Accept</strong> não aceita nada e a lista é mostrada outra vez.</p>
 <h2 id="bloquear-o-app">Bloquear o app</h2>
 <p>Com uma senha mestra definida (veja <a href="connect.html#senha-mestra">Conectar</a>), Configurações › <strong>Segurança</strong> › <strong>Bloquear o app após estes minutos inativo</strong> (0, o padrão, nunca bloqueia) bloqueia o PlatypusDB e fecha as conexões de produção. <strong>Bloquear PlatypusDB</strong> na paleta de comandos o bloqueia na hora. Digite a senha mestra para desbloquear: as conexões de produção se reconectam quando são usadas.</p>
@@ -138,7 +138,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

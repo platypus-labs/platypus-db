@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar e exportar</a>
 <a href="../safety.html">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="../projects-sharing.html">Projetos e compartilhamento</a>
-<a href="../agents.html">Usar o PlatypusDB a partir de um agente</a>
+<a href="../agents.html">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="../troubleshooting.html">Solução de problemas e FAQ</a>
 <a href="index.html">Bancos de dados</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -124,8 +124,8 @@
 <li><strong>Sem transações</strong>: a barra de commit manual fica oculta; cada instrução tem efeito sozinha.</li>
 <li>Sem chaves estrangeiras nem constraints únicas (a chave primária só ordena os dados).</li>
 </ul>
-<h2 id="agentes">Agentes</h2>
-<p>Um agente somente leitura, e uma conexão somente leitura, enviam toda instrução, exceto <code>SET</code>, com <code>readonly = 1</code>, então o servidor recusa gravações e as funções de tabela que alcançam outros servidores ou os arquivos dele (<code>url</code>, <code>s3</code>, <code>remote</code>, <code>file</code> e semelhantes). A instrução de um agente também é verificada contra uma lista de funções de tabela que só leem dados locais. Veja <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes e a CLI</a>. O modo terminal não está disponível: o <code>clickhouse-client</code> usa a porta nativa.</p>
+<h2 id="assistentes-de-ia">Assistentes de IA</h2>
+<p>Um assistente de IA somente leitura, e uma conexão somente leitura, enviam toda instrução, exceto <code>SET</code>, com <code>readonly = 1</code>, então o servidor recusa gravações e as funções de tabela que alcançam outros servidores ou os arquivos dele (<code>url</code>, <code>s3</code>, <code>remote</code>, <code>file</code> e semelhantes). A instrução de um assistente de IA também é verificada contra uma lista de funções de tabela que só leem dados locais. Veja <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistentes de IA e a CLI</a>. O modo terminal não está disponível: o <code>clickhouse-client</code> usa a porta nativa.</p>
 <h2 id="limites-conhecidos">Limites conhecidos</h2>
 <ul>
 <li>HTTP simples, a menos que o modo seja <code>require</code> ou mais forte: o padrão <code>prefer</code> não criptografa.</li>
@@ -142,7 +142,7 @@
     <a href="#privilégios">Privilégios</a>
     <a href="#o-que-funciona">O que funciona</a>
     <a href="#o-que-não-funciona">O que não funciona</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#assistentes-de-ia">Assistentes de IA</a>
     <a href="#limites-conhecidos">Limites conhecidos</a>
     <a href="#testado-em">Testado em</a>
   </aside>
@@ -161,7 +161,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

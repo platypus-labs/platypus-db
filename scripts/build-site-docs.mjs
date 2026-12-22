@@ -336,7 +336,7 @@ ${body}${extra}
           ${f("docs/guide/index.html", "User guide")}
           ${f("docs/features.html", "Features")}
           ${f("docs/shortcuts.html", "Shortcuts")}
-          ${f("docs/agents.html", "Agents and the CLI")}
+          ${f("docs/agents.html", "AI assistants and the CLI")}
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

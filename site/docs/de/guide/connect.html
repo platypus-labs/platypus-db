@@ -51,13 +51,13 @@
 <a href="import-export.html">Import und Export</a>
 <a href="safety.html">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="projects-sharing.html">Projekte und Teilen</a>
-<a href="agents.html">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="agents.html">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="troubleshooting.html">Fehlerbehebung und FAQ</a>
 <a href="databases/index.html">Datenbanken</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>Das Formular hat vier Seiten: <strong>Allgemein</strong>, <strong>Darstellung und Sicherheit</strong>, <strong>Netzwerk</strong> und <strong>Initialisierung</strong>. Ein Punkt hinter dem Namen einer Seite bedeutet, dass sie Einstellungen enthält.</p>
 <ul>
 <li><strong>Allgemein</strong>: Host, Port, Benutzer, Datenbank und woher das Passwort kommt (siehe unten).</li>
-<li><strong>Darstellung und Sicherheit</strong>: die Umgebung (Entwicklung, Test oder Produktion), eine Farbe, das Kästchen <strong>Schreibgeschützt (lehnt Datenänderungen ab)</strong>, die Kästchen, die Exporte und Datenbearbeitung sperren, und der Zugriff der Agenten. Siehe <a href="safety.html">Sicherheit</a> und <a href="agents.html">Agenten</a>.</li>
+<li><strong>Darstellung und Sicherheit</strong>: die Umgebung (Entwicklung, Test oder Produktion), eine Farbe, das Kästchen <strong>Schreibgeschützt (lehnt Datenänderungen ab)</strong>, die Kästchen, die Exporte und Datenbearbeitung sperren, und der Zugriff der KI-Assistenten. Siehe <a href="safety.html">Sicherheit</a> und <a href="agents.html">KI-Assistenten</a>.</li>
 <li><strong>Netzwerk</strong>: SSH-Tunnel, SSL-Modus und Zertifikate, Proxy, Portweiterleitung und Befehle rund um die Verbindung.</li>
 <li><strong>Initialisierung</strong>: eine Variablendatei, ein Standardschema oder eine Zeitzone und Anweisungen, die bei jedem Verbindungsaufbau laufen.</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>Unter <strong>Allgemein</strong> kommt das Passwort aus einer dieser Quellen:</p>
 <ul>
 <li><strong>Im Schlüsselbund gespeichert</strong>: der Schlüsselbund des Systems. <strong>Verbindung testen</strong> sendet es nur an den Server, für den es gespeichert wurde: Änderst du den Host, den Port oder die SSH-Server auf dem Weg, fragt es dich, das Passwort für diesen Test einzugeben. Eine andere Datenbank desselben PostgreSQL- oder MySQL-Servers ist kein anderer Server.</li>
-<li><strong>Jedes Mal fragen</strong>: wird bei jeder Verbindung eingegeben. Agenten können eine solche Verbindung nicht öffnen.</li>
+<li><strong>Jedes Mal fragen</strong>: wird bei jeder Verbindung eingegeben. KI-Assistenten können eine solche Verbindung nicht öffnen.</li>
 <li><strong>.pgpass-Datei</strong> (nur PostgreSQL; Host, Port, Datenbank und Benutzer der Verbindung wählen die Zeile, wie es libpq macht).</li>
 <li><strong>Shell-Befehl</strong>: ein Befehl, der das Passwort ausgibt.</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>Klicke auf <strong>Master-Passwort festlegen…</strong>, gib es zweimal ein (mindestens 8 Zeichen) und bestätige.</li>
 <li>Um zum Schlüsselbund zurückzukehren, klicke auf derselben Seite auf <strong>Ausschalten…</strong>. <strong>Jetzt sperren</strong> sperrt sofort.</li>
 </ol>
-<p>Es lässt sich nicht wiederherstellen: Ohne es sind die gespeicherten Passwörter verloren. Agenten können es nicht eingeben (siehe <a href="troubleshooting.html#ein-agent-sieht-eine-verbindung-nicht">Fehlerbehebung</a>).</p>
+<p>Es lässt sich nicht wiederherstellen: Ohne es sind die gespeicherten Passwörter verloren. KI-Assistenten können es nicht eingeben (siehe <a href="troubleshooting.html#ein-ki-assistent-sieht-eine-verbindung-nicht">Fehlerbehebung</a>).</p>
 <h2 id="tls">TLS</h2>
 <p>Auf der Seite <strong>Netzwerk</strong> nimmt <strong>SSL-Modus</strong> die libpq-Werte: <code>disable</code>, <code>prefer</code>, <code>require</code>, <code>verify-ca</code> und <code>verify-full</code>. <code>prefer</code> und <code>require</code> verschlüsseln, ohne das Zertifikat zu prüfen; <code>verify-ca</code> und <code>verify-full</code> prüfen es, daher kann ein <strong>CA-Zertifikat (PEM)</strong> nötig sein. Für Server, die Clients per Zertifikat authentifizieren, gib das <strong>Client-Zertifikat (PEM)</strong> und den <strong>Client-Schlüssel (PEM)</strong> an (PostgreSQL und MySQL).</p>
 <h2 id="ssh-tunnel">SSH-Tunnel</h2>
@@ -152,7 +152,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

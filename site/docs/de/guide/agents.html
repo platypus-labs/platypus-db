@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PlatypusDB · PlatypusDB von einem Agenten aus nutzen</title>
+  <title>PlatypusDB · PlatypusDB von einem KI-Assistenten aus nutzen</title>
   <meta name="description" content="Claude Code, Codex, Cursor und andere MCP-Clients können deine gespeicherten Verbindungen über den MCP-Server von PlatypusDB nutzen. Diese Seite ist der…">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0d0f">
@@ -51,13 +51,13 @@
 <a href="import-export.html">Import und Export</a>
 <a href="safety.html">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="projects-sharing.html">Projekte und Teilen</a>
-<a href="agents.html" class="on" aria-current="page">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="agents.html" class="on" aria-current="page">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="troubleshooting.html">Fehlerbehebung und FAQ</a>
 <a href="databases/index.html">Datenbanken</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -71,39 +71,39 @@
   </nav>
 
   <article>
-    <div class="crumbs">Docs / PlatypusDB von einem Agenten aus nutzen</div>
+    <div class="crumbs">Docs / PlatypusDB von einem KI-Assistenten aus nutzen</div>
     <nav class="crumbs" aria-label="Languages"><a href="../../guide/agents.html" lang="en" hreflang="en">English</a> · <span lang="de">Deutsch</span> · <a href="../../es/guide/agents.html" lang="es" hreflang="es">Español</a> · <a href="../../fr/guide/agents.html" lang="fr" hreflang="fr">Français</a> · <a href="../../it/guide/agents.html" lang="it" hreflang="it">Italiano</a> · <a href="../../pt/guide/agents.html" lang="pt" hreflang="pt">Português</a> · <a href="../../zh/guide/agents.html" lang="zh" hreflang="zh">中文</a></nav>
 <p><a href="index.html">← Benutzerhandbuch</a></p>
-<h1 id="platypusdb-von-einem-agenten-aus-nutzen">PlatypusDB von einem Agenten aus nutzen</h1>
+<h1 id="platypusdb-von-einem-ki-assistenten-aus-nutzen">PlatypusDB von einem KI-Assistenten aus nutzen</h1>
 <p>Claude Code, Codex, Cursor und andere MCP-Clients können deine gespeicherten Verbindungen über den MCP-Server von PlatypusDB nutzen. Diese Seite ist der kurze Weg; jedes Tool, jedes Limit und jede Einstellung steht in der Referenz, <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">AGENTS.md</a>.</p>
-<h2 id="einen-agenten-verbinden">Einen Agenten verbinden</h2>
+<h2 id="einen-ki-assistenten-verbinden">Einen KI-Assistenten verbinden</h2>
 <ol>
-<li>Öffne die Einstellungen (<code>Ctrl+,</code>) › <strong>Agenten</strong> › <strong>Einrichtung</strong>.</li>
+<li>Öffne die Einstellungen (<code>Ctrl+,</code>) › <strong>KI-Assistenten</strong> › <strong>Einrichtung</strong>.</li>
 <li>Suche deinen Client in der Liste (Claude Desktop, Claude Code, Codex, Cursor, Windsurf, Antigravity, Gemini CLI). Klicke auf <strong>Installieren</strong>: Die App fragt nach, speichert eine Kopie der Datei des Clients daneben und trägt den Server darin ein. Für einen Client, der nicht in der Liste steht, kopierst du den Eintrag von Hand von derselben Seite.</li>
 <li>Starte den Client neu. Er startet PlatypusDB selbst mit <code>--mcp</code>; es öffnet sich kein Fenster, und zum Lesen muss die App nicht geöffnet sein.</li>
 </ol>
 <h2 id="festlegen-was-jede-verbindung-erlaubt">Festlegen, was jede Verbindung erlaubt</h2>
-<p>Einstellungen, Agenten, die Seite Sicherheit</p>
+<p>Einstellungen, KI-Assistenten, die Seite Sicherheit</p>
 <ol>
-<li>Einstellungen › <strong>Agenten</strong> › <strong>Sicherheit</strong> listet deine Verbindungen auf. Auch das Formular einer Verbindung hat dieselbe Auswahl, unter <strong>Agenten</strong> auf der Seite <strong>Darstellung und Sicherheit</strong>.</li>
+<li>Einstellungen › <strong>KI-Assistenten</strong> › <strong>Sicherheit</strong> listet deine Verbindungen auf. Auch das Formular einer Verbindung hat dieselbe Auswahl, unter <strong>KI-Assistenten</strong> auf der Seite <strong>Darstellung und Sicherheit</strong>.</li>
 <li>Wähle <strong>Aus</strong>, <strong>Nur lesen</strong> (der Standard) oder <strong>Lesen und schreiben</strong>.</li>
 </ol>
 <p>Produktions- und schreibgeschützte Verbindungen sind nie mehr als „Nur lesen“: Das Panel sagt „Nicht verfügbar: Produktions- und schreibgeschützte Verbindungen bleiben schreibgeschützt.“ Eine Verbindung, die neu aus einem geteilten Projekt kommt, startet auf deinem Computer mit <strong>Aus</strong>.</p>
 <h2 id="limits-und-maskierung">Limits und Maskierung</h2>
 <ul>
-<li>Unter <strong>Sicherheit</strong> begrenzt <strong>Grenzen für Agenten</strong> pro Verbindung die Zeilen, Bytes und Sekunden eines Ergebnisses oder einer Anweisung, die Aufrufe pro Minute und die geschätzten Zeilen oder Plankosten eines Lesezugriffs; darüber wird der Lesezugriff mit seinem Plan abgelehnt. Leer heißt kein Limit über die festen Obergrenzen hinaus.</li>
-<li>Sensible Spalten erscheinen für Agenten als <code>••••••</code>, wie im Raster bei aktiver Maskierung. Hake bei einer Verbindung <strong>Agenten die Werte sensibler Spalten zeigen</strong> an, um sie zu zeigen. Siehe <a href="safety.html">Sicherheit</a>.</li>
+<li>Unter <strong>Sicherheit</strong> begrenzt <strong>Grenzen für KI-Assistenten</strong> pro Verbindung die Zeilen, Bytes und Sekunden eines Ergebnisses oder einer Anweisung, die Aufrufe pro Minute und die geschätzten Zeilen oder Plankosten eines Lesezugriffs; darüber wird der Lesezugriff mit seinem Plan abgelehnt. Leer heißt kein Limit über die festen Obergrenzen hinaus.</li>
+<li>Sensible Spalten erscheinen für KI-Assistenten als <code>••••••</code>, wie im Raster bei aktiver Maskierung. Hake bei einer Verbindung <strong>KI-Assistenten die Werte sensibler Spalten zeigen</strong> an, um sie zu zeigen. Siehe <a href="safety.html">Sicherheit</a>.</li>
 </ul>
 <h2 id="änderungen-warten-auf-dich">Änderungen warten auf dich</h2>
-<p>Bei einer Verbindung mit <strong>Lesen und schreiben</strong> öffnet jede Änderung, die ein Agent ausführen will, einen Dialog in der App mit der Anweisung, in den Farben des Editors und bei SQL-Datenbanken formatiert (<strong>So anzeigen, wie der Agent es gesendet hat</strong> zeigt den Text, der läuft, auf den Buchstaben genau), den Zeilen, die die Datenbank voraussichtlich ändert, und ihrem Plan. Klicke auf <strong>Ablehnen</strong> (der Agent liest deinen Grund), <strong>Einmal erlauben</strong> oder <strong>Für diese Sitzung erlauben</strong>. Nach fünf Minuten ohne Antwort wird sie abgelehnt, und bei geschlossener App werden die Änderungen abgelehnt. Einstellungen › <strong>Sicherheit</strong> › <strong>Fragen, bevor Agenten Daten ändern</strong> schaltet die Fragen aus.</p>
-<p>Ein Agent kann auch etwas vorschlagen, ohne etwas auszuführen:</p>
+<p>Bei einer Verbindung mit <strong>Lesen und schreiben</strong> öffnet jede Änderung, die ein KI-Assistent ausführen will, einen Dialog in der App mit der Anweisung, in den Farben des Editors und bei SQL-Datenbanken formatiert (<strong>So anzeigen, wie der KI-Assistent es gesendet hat</strong> zeigt den Text, der läuft, auf den Buchstaben genau), den Zeilen, die die Datenbank voraussichtlich ändert, und ihrem Plan. Klicke auf <strong>Ablehnen</strong> (der KI-Assistent liest deinen Grund), <strong>Einmal erlauben</strong> oder <strong>Für diese Sitzung erlauben</strong>. Nach fünf Minuten ohne Antwort wird sie abgelehnt, und bei geschlossener App werden die Änderungen abgelehnt. Einstellungen › <strong>Sicherheit</strong> › <strong>Fragen, bevor KI-Assistenten Daten ändern</strong> schaltet die Fragen aus.</p>
+<p>Ein KI-Assistent kann auch etwas vorschlagen, ohne etwas auszuführen:</p>
 <ul>
 <li>SQL mit <code>propose_sql</code>: Es öffnet sich in einem neuen Editor-Tab, damit du es liest und ausführst.</li>
 <li>Zeilen zum Einfügen, Aktualisieren oder Löschen mit <code>propose_edits</code>: Die Tabelle öffnet sich in ihrem Datenviewer mit ihnen als ausstehenden Änderungen, die du speicherst oder verwirfst (siehe <a href="edit-data.html">Daten bearbeiten</a>).</li>
 </ul>
-<h2 id="sehen-was-agenten-getan-haben">Sehen, was Agenten getan haben</h2>
-<p>Einstellungen › <strong>Agenten</strong> › <strong>Aktivität</strong> listet jeden Tool-Aufruf nach Sitzung auf, mit einem Filter und <strong>CSV exportieren</strong>. Ihre Abfragen stehen im Verlauf unter dem Namen des Agenten.</p>
-<p>Über der Liste addiert <strong>Zusammenfassung pro Agent und Sitzung</strong> (eingeklappt, bis du sie öffnest) die Aufrufe, die die Filter auswählen: eine Zeile pro Agent und darunter eine pro Sitzung, mit dem Zeitraum, den Aufrufen, den gelesenen Tabellen, den gelieferten Zeilen, den erlaubten Änderungen, den abgelehnten Änderungen und den Fehlern. <strong>Markdown exportieren</strong> und <strong>HTML exportieren</strong> speichern sie als Dokument zum Teilen; das HTML ist eine einzige Datei ohne Skript und ohne etwas, das von außen geladen wird.</p>
+<h2 id="sehen-was-ki-assistenten-getan-haben">Sehen, was KI-Assistenten getan haben</h2>
+<p>Einstellungen › <strong>KI-Assistenten</strong> › <strong>Aktivität</strong> listet jeden Tool-Aufruf nach Sitzung auf, mit einem Filter und <strong>CSV exportieren</strong>. Ihre Abfragen stehen im Verlauf unter dem Namen des KI-Assistenten.</p>
+<p>Über der Liste addiert <strong>Zusammenfassung pro KI-Assistent und Sitzung</strong> (eingeklappt, bis du sie öffnest) die Aufrufe, die die Filter auswählen: eine Zeile pro KI-Assistent und darunter eine pro Sitzung, mit dem Zeitraum, den Aufrufen, den gelesenen Tabellen, den gelieferten Zeilen, den erlaubten Änderungen, den abgelehnten Änderungen und den Fehlern. <strong>Markdown exportieren</strong> und <strong>HTML exportieren</strong> speichern sie als Dokument zum Teilen; das HTML ist eine einzige Datei ohne Skript und ohne etwas, das von außen geladen wird.</p>
 <ul>
 <li>Eine <strong>Sitzung</strong> ist ein Start des MCP-Servers, wie das Log ihn aufzeichnet (ein Client, der tagelang verbunden bleibt, ist eine Sitzung).</li>
 <li>Eine <strong>Änderung</strong> ist eine Anweisung, die Daten oder das Schema ändert. Sie ist <em>erlaubt</em>, wenn sie lief, und <em>abgelehnt</em>, wenn der Zugriff der Verbindung, eine Sicherheitseinstellung oder deine Antwort in der App nein gesagt hat. Eine Anweisung, die aus einem anderen Grund fehlschlug, zählt nur als Fehler.</li>
@@ -112,16 +112,16 @@
 <li>Aufrufe, die vor dieser Version gemacht wurden und diese Zahlen nicht aufgezeichnet haben, zeigen <strong>–</strong>, nie eine 0; die übrigen Zahlen zählen nur die Aufrufe, die sie haben, und die Zusammenfassung sagt das.</li>
 </ul>
 <h2 id="wenn-es-nicht-funktioniert">Wenn es nicht funktioniert</h2>
-<p>Siehe <a href="troubleshooting.html#ein-agent-sieht-eine-verbindung-nicht">Fehlerbehebung</a>.</p>
+<p>Siehe <a href="troubleshooting.html#ein-ki-assistent-sieht-eine-verbindung-nicht">Fehlerbehebung</a>.</p>
   </article>
 
   <aside class="toc-r">
     <div class="lbl">On this page</div>
-    <a href="#einen-agenten-verbinden">Einen Agenten verbinden</a>
+    <a href="#einen-ki-assistenten-verbinden">Einen KI-Assistenten verbinden</a>
     <a href="#festlegen-was-jede-verbindung-erlaubt">Festlegen, was jede Verbindung erlaubt</a>
     <a href="#limits-und-maskierung">Limits und Maskierung</a>
     <a href="#änderungen-warten-auf-dich">Änderungen warten auf dich</a>
-    <a href="#sehen-was-agenten-getan-haben">Sehen, was Agenten getan haben</a>
+    <a href="#sehen-was-ki-assistenten-getan-haben">Sehen, was KI-Assistenten getan haben</a>
     <a href="#wenn-es-nicht-funktioniert">Wenn es nicht funktioniert</a>
   </aside>
 </main>
@@ -139,7 +139,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

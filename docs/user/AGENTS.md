@@ -1,6 +1,6 @@
 [← README](../../README.md)
 
-# Agents (MCP) and the CLI
+# AI assistants (MCP) and the CLI
 
 Claude Code, Codex, Cursor and other MCP clients use your saved connections through
 PlatypusDB's MCP server: the app itself, started with `--mcp`, which they start themselves
@@ -13,20 +13,20 @@ PlatypusDB's MCP server: the app itself, started with `--mcp`, which they start 
   computer and is not written back to the team's file.
 - **Edits outside the app wait for you**: `connections.toml` and `settings.toml` are files a
   coding agent with file tools can write, so the app keeps what you allowed agents (agent
-  access, "Ask before agents change data", the Safety setting for `UPDATE` or `DELETE` without
+  access, "Ask before AI assistants change data", the Safety setting for `UPDATE` or `DELETE` without
   `WHERE`, what shows or masks sensitive values) in `agent-policy.json`, sealed by its SHA-256 in
   the system keychain. Agents get what the files say, never more than what is sealed; an edit
   that gives them more is asked about when the app starts or its window gets focus, and listed
-  in Settings → Agents → Security (accept it, or undo it), and an edit that gives them less
+  in Settings → AI assistants → Security (accept it, or undo it), and an edit that gives them less
   applies at once. Without a keychain there is no seal, and the files are taken as they are.
   This keeps an agent from raising its access by editing those files. It is no protection
   against one that can run commands as you: see "What the seal does not protect against" below.
 - Passwords stay in the keychain and no answer shows a host, a user or a secret.
 - Agents' queries are in the history with the agent's name, and every tool call is in the
-  agents' call log (Settings → Agents → Activity), by session, with a filter and a CSV export.
+  agents' call log (Settings → AI assistants → Activity), by session, with a filter and a CSV export.
   Above the list, a summary per agent and per session (calls, tables read, rows returned,
   changes allowed and refused, errors) follows the same filters and exports as Markdown or HTML.
-  See [The agent report](#the-agent-report).
+  See [The AI assistant report](#the-ai-assistant-report).
 - An agent can propose SQL with `propose_sql`: it opens in a new editor tab, for you to
   review and run. With `propose_edits` it proposes rows to insert, update or delete in a table: they
   open in the table's data viewer as pending edits, for you to save or discard.
@@ -40,11 +40,11 @@ PlatypusDB's MCP server: the app itself, started with `--mcp`, which they start 
   A query that calls what acts outside the transaction (`dblink_exec`, `pg_terminate_backend`,
   Trino's `query()`, Snowflake's `SYSTEM$` functions, Oracle's packages: the names read-only
   agents are refused) is asked about before it runs, as a change.
-  Settings → Safety → "Ask before agents change data" turns the questions off.
+  Settings → Safety → "Ask before AI assistants change data" turns the questions off.
 - While the app is open, agents reach it through a **bridge** on a local port with a token:
   the top bar shows the agents connected, and the `list_open_sessions` tool shows them the
   sessions open in the app (connection, database, manual commit, open transaction).
-  Settings → Agents → Setup turns the bridge off, changes its port (47337 by default), shows
+  Settings → AI assistants → Setup turns the bridge off, changes its port (47337 by default), shows
   its address and token for MCP clients over HTTP and makes a new token.
 - An agent's statements run on **one database session per connection**, kept open between
   calls: a MySQL or MariaDB `@variable`, a temporary table or a `SET` made by one call is there
@@ -55,7 +55,7 @@ PlatypusDB's MCP server: the app itself, started with `--mcp`, which they start 
   `platypus` CLI command is a process of its own, so it never keeps session state from one
   command to the next.
 
-Settings → Agents → Setup lists Claude Desktop, Claude Code, Codex, Cursor, Windsurf,
+Settings → AI assistants → Setup lists Claude Desktop, Claude Code, Codex, Cursor, Windsurf,
 Antigravity and Gemini CLI with their configuration file and whether PlatypusDB is in it:
 **Install** writes the server there, after asking and after a copy of the file
 (`<file>.platypus-backup-<date>`), keeping the rest of the file as it was; once installed,
@@ -69,7 +69,7 @@ the installers no longer ship that second executable.
 claude mcp add -s user platypus -- "C:\Program Files\PlatypusDB\platypus-db.exe" --mcp
 ```
 
-or, with the app open, over HTTP (address and token from Settings → Agents):
+or, with the app open, over HTTP (address and token from Settings → AI assistants):
 
 ```bash
 claude mcp add --transport http platypus http://127.0.0.1:47337/mcp --header "Authorization: Bearer <token>"
@@ -277,7 +277,7 @@ count, so a column can be masked for nothing. In MongoDB documents and arrays, a
 at any depth reads `••••••` in the document. A result says which columns it masked: `masked_columns` in JSON, a
 last line in text, and a note in `get_user_context`.
 
-Settings › Agents › Security can show the values on one connection. It is part of what the user
+Settings › AI assistants › Security can show the values on one connection. It is part of what the user
 approves, like the agent access: written in `connections.toml` by hand it changes nothing
 until the user accepts it in the app.
 
@@ -285,7 +285,7 @@ The rules and the marks are approved too. `settings.toml` and `catalog.db` are f
 edit, so the rules are sealed in `agent-policy.json` and the marks in `agent-policy-marks.json`,
 whose hash is in the policy. Agents get the union of what is sealed and what the files say: a
 rule or a mark added by hand applies at once, and one removed or narrowed by hand, or a mark
-"not sensitive" added by hand, changes nothing until the user accepts it in Settings › Agents ›
+"not sensitive" added by hand, changes nothing until the user accepts it in Settings › AI assistants ›
 Security or in the question the app asks. What the user changes in the app is sealed as it is
 saved. The first time this version runs on a profile it takes the files as they are as the first
 seal, once, without asking. When the policy or the marks file no longer matches its seal, what
@@ -304,7 +304,7 @@ without access to those columns.
 
 ### Limits per connection
 
-Settings › Agents › Security also holds the limits of a connection. Each is optional (empty
+Settings › AI assistants › Security also holds the limits of a connection. Each is optional (empty
 means none) and only tightens the fixed caps, which no setting can exceed (10,000 rows, 1 MB, 300
 seconds): `max_rows`, `max_bytes` and `timeout_seconds` lower what `run_query`, `sample_rows` and
 `explain` accept, so an agent that asks for more gets the connection's maximum, and a default
@@ -339,7 +339,7 @@ The history and the agents' call log never keep a password a statement sets
 `'********'`, in the statement, in a call's arguments and in the error, whether the app or an
 agent ran it.
 
-## The agent report
+## The AI assistant report
 
 The call log (`agent-calls.db`, in the data folder) keeps, for each call recorded since the
 report exists, three figures besides what a row had: `rows_returned` (rows the call gave the

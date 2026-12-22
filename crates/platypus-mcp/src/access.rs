@@ -536,7 +536,7 @@ fn check_statement<'a>(
         (AgentAccess::ReadOnly, kind) => Err(AgentError::Denied(format!(
             "`{connection}` is read-only for agents: only statements that change nothing may run, \
              and this one {}. The user can allow agents to write in PlatypusDB's connection \
-             settings (Agent access), except on production and read-only connections",
+             settings (AI assistant access), except on production and read-only connections",
             match kind {
                 StatementKind::Dml => "changes data",
                 StatementKind::Ddl => "changes the schema or permissions",
@@ -615,7 +615,7 @@ pub fn check_mongo<'a>(
         (AgentAccess::ReadOnly, kind) => Err(AgentError::Denied(format!(
             "`{connection}` is read-only for agents: only statements that change nothing may run, \
              and this one {}. The user can allow agents to write in PlatypusDB's connection \
-             settings (Agent access), except on production and read-only connections",
+             settings (AI assistant access), except on production and read-only connections",
             match kind {
                 StatementKind::Dml => "changes documents",
                 StatementKind::Ddl => "changes collections or indexes",
@@ -676,7 +676,7 @@ pub fn check_redis<'a>(
         (AgentAccess::ReadOnly, kind) => Err(AgentError::Denied(format!(
             "`{connection}` is read-only for agents: only commands that change nothing may run, \
              and this one {}. The user can allow agents to write in PlatypusDB's connection \
-             settings (Agent access), except on production and read-only connections",
+             settings (AI assistant access), except on production and read-only connections",
             match kind {
                 Kind::Dml => "changes keys",
                 Kind::Ddl => "empties databases",
@@ -730,7 +730,7 @@ pub fn check_search<'a>(
         (AgentAccess::ReadOnly, kind) => Err(AgentError::Denied(format!(
             "`{connection}` is read-only for agents: only requests that change nothing may run, \
              and this one {}. The user can allow agents to write in PlatypusDB's connection \
-             settings (Agent access), except on production and read-only connections",
+             settings (AI assistant access), except on production and read-only connections",
             match kind {
                 Kind::Dml => "changes documents",
                 Kind::Ddl => "changes indices, mappings or aliases",

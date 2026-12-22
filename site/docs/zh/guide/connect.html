@@ -51,13 +51,13 @@
 <a href="import-export.html">导入和导出</a>
 <a href="safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="projects-sharing.html">项目与共享</a>
-<a href="agents.html">通过代理使用 PlatypusDB</a>
+<a href="agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="troubleshooting.html">故障排除与常见问题</a>
 <a href="databases/index.html">数据库</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>表单有四页：<strong>常规</strong>、<strong>外观与安全</strong>、<strong>网络</strong>和<strong>初始化</strong>。页面名称后的圆点表示该页中有设置。</p>
 <ul>
 <li><strong>常规</strong>：主机、端口、用户、数据库，以及密码的来源（见下文）。</li>
-<li><strong>外观与安全</strong>：环境（开发、测试或生产）、颜色、<strong>只读（拒绝修改数据）</strong>复选框、禁止导出和禁止编辑数据的复选框，以及代理的访问权限。见<a href="safety.html">安全</a>和<a href="agents.html">代理</a>。</li>
+<li><strong>外观与安全</strong>：环境（开发、测试或生产）、颜色、<strong>只读（拒绝修改数据）</strong>复选框、禁止导出和禁止编辑数据的复选框，以及 AI 助手的访问权限。见<a href="safety.html">安全</a>和<a href="agents.html">AI 助手</a>。</li>
 <li><strong>网络</strong>：SSH 隧道、SSL 模式和证书、代理、端口转发，以及围绕连接执行的命令。</li>
 <li><strong>初始化</strong>：变量文件、默认模式或时区，以及每次连接时运行的语句。</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>在<strong>常规</strong>中，密码来自以下之一：</p>
 <ul>
 <li><strong>保存在钥匙串中</strong>：系统钥匙串。<strong>测试连接</strong>只会把它发送给保存它时对应的服务器：如果你更改了主机、端口或途经的 SSH 服务器，就会要求你为这次测试输入密码。同一个 PostgreSQL 或 MySQL 服务器上的另一个数据库不算另一台服务器。</li>
-<li><strong>每次询问</strong>：每次连接时输入。代理无法打开这样的连接。</li>
+<li><strong>每次询问</strong>：每次连接时输入。AI 助手无法打开这样的连接。</li>
 <li><strong>.pgpass 文件</strong>（仅限 PostgreSQL；由连接的主机、端口、数据库和用户来选定行，与 libpq 相同）。</li>
 <li><strong>Shell 命令</strong>：打印出密码的命令。</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>点击<strong>设置主密码…</strong>，输入两次（至少 8 个字符）并确认。</li>
 <li>要回到钥匙串，在同一页面点击<strong>关闭…</strong>。<strong>立即锁定</strong>会马上锁定。</li>
 </ol>
-<p>它无法找回：没有它，已保存的密码就会丢失。代理无法输入它（见<a href="troubleshooting.html#代理看不到连接">故障排除</a>）。</p>
+<p>它无法找回：没有它，已保存的密码就会丢失。AI 助手无法输入它（见<a href="troubleshooting.html#ai-助手看不到连接">故障排除</a>）。</p>
 <h2 id="tls">TLS</h2>
 <p>在<strong>网络</strong>页面，<strong>SSL 模式</strong>取 libpq 的值：<code>disable</code>、<code>prefer</code>、<code>require</code>、<code>verify-ca</code> 和 <code>verify-full</code>。<code>prefer</code> 和 <code>require</code> 只加密而不检查证书；<code>verify-ca</code> 和 <code>verify-full</code> 会检查证书，因此可能需要 <strong>CA 证书 (PEM)</strong>。对于通过证书验证客户端的服务器，请提供<strong>客户端证书 (PEM)</strong> 和<strong>客户端密钥（PEM）</strong>（PostgreSQL 和 MySQL）。</p>
 <h2 id="ssh-隧道">SSH 隧道</h2>
@@ -152,7 +152,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

@@ -51,13 +51,13 @@
 <a href="import-export.html">Importar e exportar</a>
 <a href="safety.html">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="projects-sharing.html">Projetos e compartilhamento</a>
-<a href="agents.html">Usar o PlatypusDB a partir de um agente</a>
+<a href="agents.html">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="troubleshooting.html">Solução de problemas e FAQ</a>
 <a href="databases/index.html">Bancos de dados</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>O formulário tem quatro páginas: <strong>Geral</strong>, <strong>Aparência e segurança</strong>, <strong>Rede</strong> e <strong>Inicialização</strong>. Um ponto depois do nome de uma página indica que ela contém configurações.</p>
 <ul>
 <li><strong>Geral</strong>: host, porta, usuário, banco de dados e de onde vem a senha (abaixo).</li>
-<li><strong>Aparência e segurança</strong>: o ambiente (Desenvolvimento, Teste ou Produção), uma cor, a caixa <strong>Somente leitura (recusa alterações nos dados)</strong>, as caixas que impedem exportações e edição de dados, e o acesso dos agentes. Veja <a href="safety.html">Segurança</a> e <a href="agents.html">Agentes</a>.</li>
+<li><strong>Aparência e segurança</strong>: o ambiente (Desenvolvimento, Teste ou Produção), uma cor, a caixa <strong>Somente leitura (recusa alterações nos dados)</strong>, as caixas que impedem exportações e edição de dados, e o acesso dos assistentes de IA. Veja <a href="safety.html">Segurança</a> e <a href="agents.html">Assistentes de IA</a>.</li>
 <li><strong>Rede</strong>: túnel SSH, modo SSL e certificados, proxy, port forward e comandos em volta da conexão.</li>
 <li><strong>Inicialização</strong>: um arquivo de variáveis, um schema ou fuso horário padrão, e instruções que rodam a cada conexão.</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>Em <strong>Geral</strong>, a senha vem de uma destas fontes:</p>
 <ul>
 <li><strong>Salva no chaveiro</strong>: o chaveiro do sistema. <strong>Testar conexão</strong> a envia só ao servidor para o qual ela foi salva: se você mudar o host, a porta ou os servidores SSH do caminho, o app pede que você digite a senha para esse teste. Outro banco de dados do mesmo servidor PostgreSQL ou MySQL não é outro servidor.</li>
-<li><strong>Perguntar sempre</strong>: digitada a cada conexão. Agentes não conseguem abrir uma conexão assim.</li>
+<li><strong>Perguntar sempre</strong>: digitada a cada conexão. Assistentes de IA não conseguem abrir uma conexão assim.</li>
 <li><strong>Arquivo .pgpass</strong> (só PostgreSQL; o host, a porta, o banco de dados e o usuário da conexão escolhem a linha, como faz a libpq).</li>
 <li><strong>Comando de shell</strong>: um comando que imprime a senha.</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>Clique em <strong>Definir uma senha mestra…</strong>, digite-a duas vezes (no mínimo 8 caracteres) e confirme.</li>
 <li>Para voltar ao chaveiro, clique em <strong>Desativar…</strong> na mesma página. <strong>Bloquear agora</strong> bloqueia na hora.</li>
 </ol>
-<p>Ela não pode ser recuperada: sem ela, as senhas salvas se perdem. Agentes não conseguem digitá-la (veja <a href="troubleshooting.html#um-agente-não-vê-uma-conexão">Solução de problemas</a>).</p>
+<p>Ela não pode ser recuperada: sem ela, as senhas salvas se perdem. Assistentes de IA não conseguem digitá-la (veja <a href="troubleshooting.html#um-assistente-de-ia-não-vê-uma-conexão">Solução de problemas</a>).</p>
 <h2 id="tls">TLS</h2>
 <p>Na página <strong>Rede</strong>, o <strong>Modo SSL</strong> aceita os valores da libpq: <code>disable</code>, <code>prefer</code>, <code>require</code>, <code>verify-ca</code> e <code>verify-full</code>. <code>prefer</code> e <code>require</code> criptografam sem verificar o certificado; <code>verify-ca</code> e <code>verify-full</code> o verificam, então pode ser preciso um <strong>Certificado CA (PEM)</strong>. Para servidores que autenticam clientes por certificado, informe o <strong>Certificado de cliente (PEM)</strong> e a <strong>Chave do cliente (PEM)</strong> (PostgreSQL e MySQL).</p>
 <h2 id="túnel-ssh">Túnel SSH</h2>
@@ -117,7 +117,7 @@
 <ol>
 <li>Na página <strong>Rede</strong>, marque <strong>Conectar por um túnel SSH</strong>.</li>
 <li>Preencha <strong>Host SSH</strong>, a porta e <strong>Usuário SSH</strong>.</li>
-<li>Autentique com uma senha, um <strong>Arquivo da chave privada</strong> (e sua frase secreta) ou o <strong>Agente SSH</strong>. Para um bastion, adicione um <strong>Jump host</strong> (<strong>Passando antes por um jump host</strong>).</li>
+<li>Autentique com uma senha, um <strong>Arquivo da chave privada</strong> (e sua frase secreta) ou o <strong>Assistente de IA SSH</strong>. Para um bastion, adicione um <strong>Jump host</strong> (<strong>Passando antes por um jump host</strong>).</li>
 <li>Clique em <strong>Testar conexão</strong>.</li>
 </ol>
 <p>A chave do servidor é verificada em <code>~/.ssh/known_hosts</code>: um servidor desconhecido é aprendido na primeira vez, e uma chave que mudou desde então é recusada. Um <strong>Perfil de rede</strong> compartilha um túnel e uma configuração de SSL entre conexões.</p>
@@ -152,7 +152,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

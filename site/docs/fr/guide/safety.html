@@ -51,13 +51,13 @@
 <a href="import-export.html">Import et export</a>
 <a href="safety.html" class="on" aria-current="page">Travailler en sécurité : production, lecture seule, confirmations, masquage</a>
 <a href="projects-sharing.html">Projets et partage</a>
-<a href="agents.html">Utiliser PlatypusDB depuis un agent</a>
+<a href="agents.html">Utiliser PlatypusDB depuis un assistant IA</a>
 <a href="troubleshooting.html">Dépannage et FAQ</a>
 <a href="databases/index.html">Bases de données</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -83,22 +83,22 @@
 <li>Réglez l&#39;environnement sur <strong>Production</strong> (les autres choix sont Développement et Test). La production demande confirmation avant les modifications et démarre en commit manuel.</li>
 <li>Choisissez si vous le souhaitez une couleur, pour distinguer facilement la connexion.</li>
 </ol>
-<p>Dès lors, chaque modification sur cette connexion est listée, avec ses instructions, dans une boîte de dialogue intitulée « Modifications sur <code>&lt;name&gt;</code> (production) », et ne s&#39;exécute qu&#39;après votre confirmation. Paramètres (<code>Ctrl+,</code>) › <strong>Sécurité</strong> › <strong>Demander avant les modifications sur les connexions de production</strong> le désactive pour toute l&#39;application. Les agents ne dépassent jamais la lecture seule sur une connexion de production.</p>
+<p>Dès lors, chaque modification sur cette connexion est listée, avec ses instructions, dans une boîte de dialogue intitulée « Modifications sur <code>&lt;name&gt;</code> (production) », et ne s&#39;exécute qu&#39;après votre confirmation. Paramètres (<code>Ctrl+,</code>) › <strong>Sécurité</strong> › <strong>Demander avant les modifications sur les connexions de production</strong> le désactive pour toute l&#39;application. Les assistants IA ne dépassent jamais la lecture seule sur une connexion de production.</p>
 <h2 id="mettre-une-connexion-en-lecture-seule">Mettre une connexion en lecture seule</h2>
 <ol>
 <li>Sur la même page, cochez <strong>Lecture seule (refuse les modifications de données)</strong>.</li>
 <li>Une instruction qui peut modifier des données ne s&#39;exécute pas. L&#39;éditeur affiche « <code>&lt;name&gt;</code> est en lecture seule et ceci peut modifier des données. » sans moyen de passer outre. Il en va de même pour Explain avec analyze (« <code>&lt;name&gt;</code> est en lecture seule et cette instruction peut modifier des données. »), un fichier inclus avec <code>@include</code>, une cellule de notebook (« <code>&lt;name&gt;</code> est en lecture seule : cette cellule peut modifier des données. »), le client en ligne de commande, et une exécution sur plusieurs connexions, qui indique la connexion comme ignorée (« Connexion en lecture seule »).</li>
-<li>Ne sont pas proposés du tout : <strong>Importer des données…</strong>, <strong>Importer des données dans une nouvelle table…</strong>, <strong>Coller un CSV comme nouvelle table…</strong>, <strong>Générer des données…</strong>, <strong>Exécuter un fichier SQL…</strong>, la création d&#39;objets, l&#39;enregistrement dans le concepteur de tables, et la modification de lignes dans la grille. Les agents restent en lecture seule.</li>
+<li>Ne sont pas proposés du tout : <strong>Importer des données…</strong>, <strong>Importer des données dans une nouvelle table…</strong>, <strong>Coller un CSV comme nouvelle table…</strong>, <strong>Générer des données…</strong>, <strong>Exécuter un fichier SQL…</strong>, la création d&#39;objets, l&#39;enregistrement dans le concepteur de tables, et la modification de lignes dans la grille. Les assistants IA restent en lecture seule.</li>
 </ol>
 <p>Le bouton cadenas d&#39;un onglet d&#39;éditeur met seulement cet onglet en lecture seule, sans changer la connexion enregistrée. C&#39;est le seul cas où l&#39;on demande : l&#39;éditeur affiche le même message avec un bouton <strong>Exécuter quand même</strong>, et le client en ligne de commande demande « Exécuter quand même ? ».</p>
-<p>La même page a deux autres cases : <strong>Pas d&#39;export</strong> (ses données ne vont ni dans un fichier, ni dans une autre base, ni à un agent) et <strong>Pas de modification des données</strong> (les lignes changent seulement en SQL, pas dans la grille, les imports ou les données générées).</p>
+<p>La même page a deux autres cases : <strong>Pas d&#39;export</strong> (ses données ne vont ni dans un fichier, ni dans une autre base, ni à un assistant IA) et <strong>Pas de modification des données</strong> (les lignes changent seulement en SQL, pas dans la grille, les imports ou les données générées).</p>
 <h2 id="confirmations">Confirmations</h2>
 <p>Paramètres › <strong>Sécurité</strong> › <strong>Avant les modifications</strong> :</p>
 <ul>
 <li><strong>UPDATE ou DELETE sans WHERE</strong> (aussi <code>TRUNCATE</code>) : <strong>Demander avant d&#39;exécuter</strong> (par défaut), <strong>Ne jamais exécuter</strong> ou <strong>Exécuter sans demander</strong>. La boîte de dialogue demande « Modifier toutes les lignes ? » et indique à peu près combien de lignes.</li>
 <li><strong>Avertir quand une transaction reste ouverte pendant (minutes)</strong> : 10 par défaut, 0 n&#39;avertit jamais.</li>
 <li><strong>Ajouter un LIMIT aux requêtes qui n&#39;en ont pas (lignes)</strong> : 0 (par défaut) n&#39;en ajoute jamais.</li>
-<li><strong>Demander avant que les agents modifient des données</strong> : voir <a href="agents.html">Agents</a>.</li>
+<li><strong>Demander avant que les assistants IA modifient des données</strong> : voir <a href="agents.html">Assistants IA</a>.</li>
 </ul>
 <h2 id="annuler-une-modification">Annuler une modification</h2>
 <p>Activée par défaut, l&#39;option <strong>Garder les lignes qu&#39;un UPDATE ou DELETE modifie, pour les remettre</strong> (Paramètres › Sécurité › <strong>Verrouillage et copies</strong>) conserve les lignes d&#39;un <code>UPDATE</code> ou <code>DELETE</code> portant sur une table, jusqu&#39;à 10 000, exécuté depuis l&#39;éditeur. Ouvrez le <strong>Journal des transactions</strong> dans la barre d&#39;outils de l&#39;éditeur et cliquez sur <strong>Restaurer…</strong>, ou lancez <strong>Instantanés avant modifications…</strong> depuis la palette de commandes, pour obtenir le script qui les remet en place.</p>
@@ -107,8 +107,8 @@
 <li>Appuyez sur <code>Ctrl+Alt+M</code> (ou lancez <strong>Masquer les données sensibles</strong> depuis la palette de commandes) : les valeurs des colonnes sensibles s&#39;affichent sous forme de points pendant que l&#39;écran est partagé. Les copies gardent les vraies valeurs.</li>
 <li>Paramètres › <strong>Sécurité</strong> › <strong>Masquage</strong> définit quelles colonnes sont sensibles, par nom (<code>*password*</code>, <code>*token*</code>, <code>*email*</code> et d&#39;autres par défaut ; <code>*</code> remplace n&#39;importe quels caractères) et par type. Vous pouvez aussi marquer une colonne dans l&#39;onglet de sa table.</li>
 </ol>
-<p>Les agents lisent aussi les colonnes sensibles masquées, sauf si vous cochez <strong>Montrer aux agents les valeurs des colonnes sensibles</strong> pour cette connexion dans Paramètres › Agents › <strong>Sécurité</strong>. Un champ sensible à l&#39;intérieur d&#39;un document MongoDB (<code>user.password</code>) est lui aussi masqué. Quand un agent demande sur quoi vous travaillez, une colonne lue sous un autre nom (<code>SELECT email AS contact</code>) est elle aussi masquée ; si l&#39;instruction la cache derrière une sous-requête, tout le résultat partagé est masqué.</p>
-<p>Une règle ou une marque supprimée hors de l&#39;application (un agent avec des outils de fichiers qui modifie <code>settings.toml</code> ou <code>catalog.db</code>) n&#39;atteint pas les agents tant que vous ne l&#39;acceptez pas : l&#39;application demande, et Paramètres › Agents › <strong>Sécurité</strong> la liste, avec un moyen de l&#39;accepter ou de l&#39;annuler. Une règle ajoutée hors de l&#39;application s&#39;applique aussitôt. Cela ne couvre que les modifications de ces fichiers. Un agent qui peut lancer des commandes sous votre utilisateur peut lire la base de données par d&#39;autres voies, ou lire le trousseau du système où se trouve le sceau : pour garder des valeurs hors de portée d&#39;un tel agent, lancez-le sous un autre utilisateur et donnez à la connexion un utilisateur de base de données sans accès à ces colonnes.</p>
+<p>Les assistants IA lisent aussi les colonnes sensibles masquées, sauf si vous cochez <strong>Montrer aux assistants IA les valeurs des colonnes sensibles</strong> pour cette connexion dans Paramètres › Assistants IA › <strong>Sécurité</strong>. Un champ sensible à l&#39;intérieur d&#39;un document MongoDB (<code>user.password</code>) est lui aussi masqué. Quand un assistant IA demande sur quoi vous travaillez, une colonne lue sous un autre nom (<code>SELECT email AS contact</code>) est elle aussi masquée ; si l&#39;instruction la cache derrière une sous-requête, tout le résultat partagé est masqué.</p>
+<p>Une règle ou une marque supprimée hors de l&#39;application (un assistant IA avec des outils de fichiers qui modifie <code>settings.toml</code> ou <code>catalog.db</code>) n&#39;atteint pas les assistants IA tant que vous ne l&#39;acceptez pas : l&#39;application demande, et Paramètres › Assistants IA › <strong>Sécurité</strong> la liste, avec un moyen de l&#39;accepter ou de l&#39;annuler. Une règle ajoutée hors de l&#39;application s&#39;applique aussitôt. Cela ne couvre que les modifications de ces fichiers. Un assistant IA qui peut lancer des commandes sous votre utilisateur peut lire la base de données par d&#39;autres voies, ou lire le trousseau du système où se trouve le sceau : pour garder des valeurs hors de portée d&#39;un tel assistant IA, lancez-le sous un autre utilisateur et donnez à la connexion un utilisateur de base de données sans accès à ces colonnes.</p>
 <p>Une réponse vaut pour ce que la question listait : si les fichiers changent de nouveau pendant qu&#39;elle est ouverte, <strong>Accepter la modification</strong> n&#39;accepte rien et la liste est affichée de nouveau.</p>
 <h2 id="verrouiller-lapplication">Verrouiller l&#39;application</h2>
 <p>Avec un mot de passe principal défini (voir <a href="connect.html#mot-de-passe-principal">Se connecter</a>), Paramètres › <strong>Sécurité</strong> › <strong>Verrouiller l&#39;app après ce nombre de minutes d&#39;inactivité</strong> (0, par défaut, ne verrouille jamais) verrouille PlatypusDB et ferme les connexions de production. <strong>Verrouiller PlatypusDB</strong> dans la palette de commandes le verrouille aussitôt. Saisissez le mot de passe principal pour déverrouiller : les connexions de production se reconnectent quand on les utilise.</p>
@@ -138,7 +138,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

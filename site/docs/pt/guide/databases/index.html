@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar e exportar</a>
 <a href="../safety.html">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="../projects-sharing.html">Projetos e compartilhamento</a>
-<a href="../agents.html">Usar o PlatypusDB a partir de um agente</a>
+<a href="../agents.html">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="../troubleshooting.html">Solução de problemas e FAQ</a>
 <a href="index.html" class="on" aria-current="page">Bancos de dados</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -168,8 +168,8 @@
 </tbody>
 </table></div>
 <p>Não testados de forma alguma: Azure SQL, Supabase, Neon, AlloyDB, a nuvem do Turso, Snowflake, BigQuery, Databricks e IBM Db2.</p>
-<h2 id="agentes">Agentes</h2>
-<p><a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes e a CLI</a> funciona em todos os bancos de dados acima. As diferenças estão em cada página: como uma sessão somente leitura é feita (o servidor recusa gravações no PostgreSQL, CockroachDB, YugabyteDB, MySQL, MariaDB, SQLite, DuckDB e ClickHouse; em todos os outros, só a verificação da instrução), e o que é recusado (<code>explain</code> no MongoDB, Redis, Elasticsearch e Cassandra; <code>get_er_diagram</code> no MongoDB, Redis e Elasticsearch; <code>propose_edits</code> onde quer que a grade não edite linhas por chave: Redis, Elasticsearch, Cassandra, ClickHouse e os bancos de dados ADBC; no MongoDB ele nomeia os documentos por <code>_id</code>). <code>server_activity</code> e <code>top_queries</code> funcionam no PostgreSQL, MySQL, MariaDB e SQL Server.</p>
+<h2 id="assistentes-de-ia">Assistentes de IA</h2>
+<p><a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistentes de IA e a CLI</a> funciona em todos os bancos de dados acima. As diferenças estão em cada página: como uma sessão somente leitura é feita (o servidor recusa gravações no PostgreSQL, CockroachDB, YugabyteDB, MySQL, MariaDB, SQLite, DuckDB e ClickHouse; em todos os outros, só a verificação da instrução), e o que é recusado (<code>explain</code> no MongoDB, Redis, Elasticsearch e Cassandra; <code>get_er_diagram</code> no MongoDB, Redis e Elasticsearch; <code>propose_edits</code> onde quer que a grade não edite linhas por chave: Redis, Elasticsearch, Cassandra, ClickHouse e os bancos de dados ADBC; no MongoDB ele nomeia os documentos por <code>_id</code>). <code>server_activity</code> e <code>top_queries</code> funcionam no PostgreSQL, MySQL, MariaDB e SQL Server.</p>
   </article>
 
   <aside class="toc-r">
@@ -177,7 +177,7 @@
     <a href="#o-que-funciona-onde">O que funciona onde</a>
     <a href="#drivers-baixados-no-primeiro-uso">Drivers baixados no primeiro uso</a>
     <a href="#versões">Versões</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#assistentes-de-ia">Assistentes de IA</a>
   </aside>
 </main>
 
@@ -194,7 +194,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

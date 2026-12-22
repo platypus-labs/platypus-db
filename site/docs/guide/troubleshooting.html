@@ -51,13 +51,13 @@
 <a href="import-export.html">Import and export</a>
 <a href="safety.html">Work safely: production, read-only, confirmations, masking</a>
 <a href="projects-sharing.html">Projects and sharing</a>
-<a href="agents.html">Use PlatypusDB from an agent</a>
+<a href="agents.html">Use PlatypusDB from an AI assistant</a>
 <a href="troubleshooting.html" class="on" aria-current="page">Troubleshooting and FAQ</a>
 <a href="databases/index.html">Databases</a>
 <h6>Reference</h6>
 <a href="../features.html">Features</a>
 <a href="../shortcuts.html">Keyboard shortcuts</a>
-<a href="../agents.html">Agents (MCP) and the CLI</a>
+<a href="../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../plugins.html">Plugins</a>
 <a href="../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -127,15 +127,15 @@
 <li><strong>Cancel</strong> leaves the form usable; the offer returns at <strong>Test connection</strong> or at the first opening.</li>
 </ul>
 <p>Settings › <strong>Drivers</strong> lists what is downloaded, removes a driver, and shows the system&#39;s ODBC drivers. A removal Windows refused is finished at the next start.</p>
-<h2 id="an-agent-does-not-see-a-connection">An agent does not see a connection</h2>
+<h2 id="an-ai-assistant-does-not-see-a-connection">An AI assistant does not see a connection</h2>
 <p>Work down this list.</p>
 <ol>
-<li><strong>Access is off.</strong> The agent answers &quot;<code>&lt;name&gt;</code> is not available to agents&quot;. In Settings › <strong>Agents</strong> › <strong>Security</strong>, set the connection to <strong>Read only</strong> or <strong>Read and write</strong>. A connection that came from a shared project starts at <strong>Off</strong> on your computer.</li>
-<li><strong>A master password.</strong> The agent answers &quot;the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter&quot;. Give that connection a password command or <code>.pgpass</code>, or turn the master password off.</li>
-<li><strong>The password is asked every time.</strong> The agent answers &quot;<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it&quot;. Save it in the keychain, or use <code>.pgpass</code> or a password command.</li>
-<li><strong>Writes refused.</strong> Production and read-only connections are never more than read only; on others the change waits for your answer in the app (<a href="agents.html">Agents</a>).</li>
-<li><strong>The client was not restarted</strong> after <strong>Install</strong>, or the entry is missing: Settings › <strong>Agents</strong> › <strong>Setup</strong> says whether PlatypusDB is in the client&#39;s file.</li>
-<li><strong>A portable copy or another profile.</strong> The agent reads the connections of the profile it was started from; a client set up with the installed app does not see a portable copy&#39;s <code>data</code> folder.</li>
+<li><strong>Access is off.</strong> The AI assistant answers &quot;<code>&lt;name&gt;</code> is not available to AI assistants&quot;. In Settings › <strong>AI assistants</strong> › <strong>Security</strong>, set the connection to <strong>Read only</strong> or <strong>Read and write</strong>. A connection that came from a shared project starts at <strong>Off</strong> on your computer.</li>
+<li><strong>A master password.</strong> The AI assistant answers &quot;the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which AI assistants cannot enter&quot;. Give that connection a password command or <code>.pgpass</code>, or turn the master password off.</li>
+<li><strong>The password is asked every time.</strong> The AI assistant answers &quot;<code>&lt;name&gt;</code> asks for its password at each connection, and AI assistants cannot type it&quot;. Save it in the keychain, or use <code>.pgpass</code> or a password command.</li>
+<li><strong>Writes refused.</strong> Production and read-only connections are never more than read only; on others the change waits for your answer in the app (<a href="agents.html">AI assistants</a>).</li>
+<li><strong>The client was not restarted</strong> after <strong>Install</strong>, or the entry is missing: Settings › <strong>AI assistants</strong> › <strong>Setup</strong> says whether PlatypusDB is in the client&#39;s file.</li>
+<li><strong>A portable copy or another profile.</strong> The AI assistant reads the connections of the profile it was started from; a client set up with the installed app does not see a portable copy&#39;s <code>data</code> folder.</li>
 </ol>
 <h2 id="the-portable-copy">The portable copy</h2>
 <ul>
@@ -172,7 +172,7 @@
     <div class="lbl">On this page</div>
     <a href="#connection-errors">Connection errors</a>
     <a href="#a-driver-download-fails">A driver download fails</a>
-    <a href="#an-agent-does-not-see-a-connection">An agent does not see a connection</a>
+    <a href="#an-ai-assistant-does-not-see-a-connection">An AI assistant does not see a connection</a>
     <a href="#the-portable-copy">The portable copy</a>
     <a href="#where-the-data-and-the-logs-are">Where the data and the logs are</a>
     <a href="#updates">Updates</a>
@@ -193,7 +193,7 @@
           <li><a href="../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../docs/features.html">Features</a></li>
           <li><a href="../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

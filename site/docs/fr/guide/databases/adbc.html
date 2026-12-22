@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import et export</a>
 <a href="../safety.html">Travailler en sécurité : production, lecture seule, confirmations, masquage</a>
 <a href="../projects-sharing.html">Projets et partage</a>
-<a href="../agents.html">Utiliser PlatypusDB depuis un agent</a>
+<a href="../agents.html">Utiliser PlatypusDB depuis un assistant IA</a>
 <a href="../troubleshooting.html">Dépannage et FAQ</a>
 <a href="index.html">Bases de données</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -124,8 +124,8 @@
 <li><strong>Pas de modification des données dans la grille</strong> : un enregistrement vérifie chaque modification dans une transaction, et ces connexions n&#39;en ont pas. Les résultats restent en lecture seule ; utilisez le SQL pour les modifications.</li>
 <li>Le mode terminal n&#39;est pas disponible.</li>
 </ul>
-<h2 id="agents">Agents</h2>
-<p><code>run_query</code>, <code>sample_rows</code> et les autres outils fonctionnent, dans le cadre des vérifications. Sans session en lecture seule côté serveur, les agents en lecture seule reposent sur la seule vérification de l&#39;instruction. Les instructions qui agissent en dehors de la base sont soumises à une question avant de s&#39;exécuter : le <code>query()</code> de Trino et les fonctions <code>SYSTEM$</code> de Snowflake. Voir <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agents et la CLI</a>.</p>
+<h2 id="assistants-ia">Assistants IA</h2>
+<p><code>run_query</code>, <code>sample_rows</code> et les autres outils fonctionnent, dans le cadre des vérifications. Sans session en lecture seule côté serveur, les assistants IA en lecture seule reposent sur la seule vérification de l&#39;instruction. Les instructions qui agissent en dehors de la base sont soumises à une question avant de s&#39;exécuter : le <code>query()</code> de Trino et les fonctions <code>SYSTEM$</code> de Snowflake. Voir <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistants IA et la CLI</a>.</p>
 <h2 id="limites-connues">Limites connues</h2>
 <ul>
 <li>Une connexion à un entrepôt cloud autre que les champs ci-dessus (paire de clés, authentification unique) n&#39;est pas dans le formulaire ; le pilote générique accepte les options propres au pilote.</li>
@@ -143,7 +143,7 @@
     <a href="#privilèges">Privilèges</a>
     <a href="#ce-qui-fonctionne">Ce qui fonctionne</a>
     <a href="#ce-qui-ne-fonctionne-pas">Ce qui ne fonctionne pas</a>
-    <a href="#agents">Agents</a>
+    <a href="#assistants-ia">Assistants IA</a>
     <a href="#limites-connues">Limites connues</a>
     <a href="#testé-sur">Testé sur</a>
   </aside>
@@ -162,7 +162,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

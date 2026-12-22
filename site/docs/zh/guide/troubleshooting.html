@@ -51,13 +51,13 @@
 <a href="import-export.html">导入和导出</a>
 <a href="safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="projects-sharing.html">项目与共享</a>
-<a href="agents.html">通过代理使用 PlatypusDB</a>
+<a href="agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="troubleshooting.html" class="on" aria-current="page">故障排除与常见问题</a>
 <a href="databases/index.html">数据库</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -127,15 +127,15 @@
 <li><strong>取消</strong>后表单仍可使用；在<strong>测试连接</strong>或第一次打开时会再次提示。</li>
 </ul>
 <p>设置 › <strong>驱动</strong>列出已下载的内容、移除驱动，并显示系统的 ODBC 驱动。Windows 拒绝的移除操作会在下次启动时完成。</p>
-<h2 id="代理看不到连接">代理看不到连接</h2>
+<h2 id="ai-助手看不到连接">AI 助手看不到连接</h2>
 <p>按下面的清单逐项排查。</p>
 <ol>
-<li><strong>访问已关闭。</strong> 代理回答 &quot;<code>&lt;name&gt;</code> is not available to agents&quot;。在设置 › <strong>代理</strong> › <strong>安全</strong>中，把该连接设为<strong>只读</strong>或<strong>读写</strong>。来自共享项目的连接在你的电脑上起初是<strong>关闭</strong>。</li>
-<li><strong>主密码。</strong> 代理回答 &quot;the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter&quot;。请为该连接配置密码命令或 <code>.pgpass</code>，或关闭主密码。</li>
-<li><strong>每次询问密码。</strong> 代理回答 &quot;<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it&quot;。请把密码保存在钥匙串中，或使用 <code>.pgpass</code> 或密码命令。</li>
-<li><strong>写入被拒绝。</strong> 生产连接和只读连接最多只能是只读；其他连接的更改会等待你在应用中回答（<a href="agents.html">代理</a>）。</li>
-<li><strong>客户端没有重启</strong>（在点击<strong>安装</strong>之后），或条目缺失：设置 › <strong>代理</strong> › <strong>配置</strong>会说明 PlatypusDB 是否在客户端的文件中。</li>
-<li><strong>便携版或另一个配置文件。</strong> 代理读取的是它启动时所用配置文件的连接；用已安装的应用配置的客户端看不到便携版的 <code>data</code> 文件夹。</li>
+<li><strong>访问已关闭。</strong> AI 助手回答 &quot;<code>&lt;name&gt;</code> is not available to agents&quot;。在设置 › <strong>AI 助手</strong> › <strong>安全</strong>中，把该连接设为<strong>只读</strong>或<strong>读写</strong>。来自共享项目的连接在你的电脑上起初是<strong>关闭</strong>。</li>
+<li><strong>主密码。</strong> AI 助手回答 &quot;the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter&quot;。请为该连接配置密码命令或 <code>.pgpass</code>，或关闭主密码。</li>
+<li><strong>每次询问密码。</strong> AI 助手回答 &quot;<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it&quot;。请把密码保存在钥匙串中，或使用 <code>.pgpass</code> 或密码命令。</li>
+<li><strong>写入被拒绝。</strong> 生产连接和只读连接最多只能是只读；其他连接的更改会等待你在应用中回答（<a href="agents.html">AI 助手</a>）。</li>
+<li><strong>客户端没有重启</strong>（在点击<strong>安装</strong>之后），或条目缺失：设置 › <strong>AI 助手</strong> › <strong>配置</strong>会说明 PlatypusDB 是否在客户端的文件中。</li>
+<li><strong>便携版或另一个配置文件。</strong> AI 助手读取的是它启动时所用配置文件的连接；用已安装的应用配置的客户端看不到便携版的 <code>data</code> 文件夹。</li>
 </ol>
 <h2 id="便携版">便携版</h2>
 <ul>
@@ -172,7 +172,7 @@
     <div class="lbl">On this page</div>
     <a href="#连接错误">连接错误</a>
     <a href="#驱动下载失败">驱动下载失败</a>
-    <a href="#代理看不到连接">代理看不到连接</a>
+    <a href="#ai-助手看不到连接">AI 助手看不到连接</a>
     <a href="#便携版">便携版</a>
     <a href="#数据和日志的位置">数据和日志的位置</a>
     <a href="#更新">更新</a>
@@ -193,7 +193,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

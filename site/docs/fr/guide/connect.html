@@ -51,13 +51,13 @@
 <a href="import-export.html">Import et export</a>
 <a href="safety.html">Travailler en sécurité : production, lecture seule, confirmations, masquage</a>
 <a href="projects-sharing.html">Projets et partage</a>
-<a href="agents.html">Utiliser PlatypusDB depuis un agent</a>
+<a href="agents.html">Utiliser PlatypusDB depuis un assistant IA</a>
 <a href="troubleshooting.html">Dépannage et FAQ</a>
 <a href="databases/index.html">Bases de données</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>Le formulaire a quatre pages : <strong>Général</strong>, <strong>Apparence et sécurité</strong>, <strong>Réseau</strong> et <strong>Initialisation</strong>. Un point après le nom d&#39;une page indique qu&#39;elle contient des réglages.</p>
 <ul>
 <li><strong>Général</strong> : hôte, port, utilisateur, base de données et origine du mot de passe (voir plus bas).</li>
-<li><strong>Apparence et sécurité</strong> : l&#39;environnement (Développement, Test ou Production), une couleur, la case <strong>Lecture seule (refuse les modifications de données)</strong>, les cases qui bloquent les exports et la modification des données, et l&#39;accès des agents. Voir <a href="safety.html">Sécurité</a> et <a href="agents.html">Agents</a>.</li>
+<li><strong>Apparence et sécurité</strong> : l&#39;environnement (Développement, Test ou Production), une couleur, la case <strong>Lecture seule (refuse les modifications de données)</strong>, les cases qui bloquent les exports et la modification des données, et l&#39;accès des assistants IA. Voir <a href="safety.html">Sécurité</a> et <a href="agents.html">Assistants IA</a>.</li>
 <li><strong>Réseau</strong> : tunnel SSH, mode SSL et certificats, proxy, redirection de port et commandes autour de la connexion.</li>
 <li><strong>Initialisation</strong> : un fichier de variables, un schéma ou un fuseau horaire par défaut, et des instructions exécutées à chaque connexion.</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>Dans <strong>Général</strong>, le mot de passe vient de l&#39;une de ces sources :</p>
 <ul>
 <li><strong>Enregistré dans le trousseau</strong> : le trousseau du système. <strong>Tester la connexion</strong> ne l&#39;envoie qu&#39;au serveur pour lequel il a été enregistré : si vous changez l&#39;hôte, le port ou les serveurs SSH intermédiaires, l&#39;application vous demande de saisir le mot de passe pour ce test. Une autre base de données du même serveur PostgreSQL ou MySQL n&#39;est pas un autre serveur.</li>
-<li><strong>Demander à chaque fois</strong> : saisi à chaque connexion. Les agents ne peuvent pas ouvrir une telle connexion.</li>
+<li><strong>Demander à chaque fois</strong> : saisi à chaque connexion. Les assistants IA ne peuvent pas ouvrir une telle connexion.</li>
 <li><strong>Fichier .pgpass</strong> (PostgreSQL uniquement ; l&#39;hôte, le port, la base de données et l&#39;utilisateur de la connexion choisissent la ligne, comme le fait libpq).</li>
 <li><strong>Commande shell</strong> : une commande qui affiche le mot de passe.</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>Cliquez sur <strong>Définir un mot de passe principal…</strong>, saisissez-le deux fois (8 caractères au minimum) et confirmez.</li>
 <li>Pour revenir au trousseau, cliquez sur <strong>Désactiver…</strong> sur la même page. <strong>Verrouiller maintenant</strong> verrouille aussitôt.</li>
 </ol>
-<p>Il est impossible de le récupérer : sans lui, les mots de passe enregistrés sont perdus. Les agents ne peuvent pas le saisir (voir <a href="troubleshooting.html#un-agent-ne-voit-pas-une-connexion">Dépannage</a>).</p>
+<p>Il est impossible de le récupérer : sans lui, les mots de passe enregistrés sont perdus. Les assistants IA ne peuvent pas le saisir (voir <a href="troubleshooting.html#un-assistant-ia-ne-voit-pas-une-connexion">Dépannage</a>).</p>
 <h2 id="tls">TLS</h2>
 <p>Sur la page <strong>Réseau</strong>, <strong>Mode SSL</strong> prend les valeurs de libpq : <code>disable</code>, <code>prefer</code>, <code>require</code>, <code>verify-ca</code> et <code>verify-full</code>. <code>prefer</code> et <code>require</code> chiffrent sans vérifier le certificat ; <code>verify-ca</code> et <code>verify-full</code> le vérifient, donc un <strong>Certificat CA (PEM)</strong> peut être nécessaire. Pour les serveurs qui authentifient les clients par certificat, indiquez le <strong>Certificat client (PEM)</strong> et la <strong>Clé client (PEM)</strong> (PostgreSQL et MySQL).</p>
 <h2 id="tunnel-ssh">Tunnel SSH</h2>
@@ -152,7 +152,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

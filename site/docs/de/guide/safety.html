@@ -51,13 +51,13 @@
 <a href="import-export.html">Import und Export</a>
 <a href="safety.html" class="on" aria-current="page">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="projects-sharing.html">Projekte und Teilen</a>
-<a href="agents.html">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="agents.html">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="troubleshooting.html">Fehlerbehebung und FAQ</a>
 <a href="databases/index.html">Datenbanken</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -83,22 +83,22 @@
 <li>Stelle die Umgebung auf <strong>Produktion</strong> (die anderen Möglichkeiten sind Entwicklung und Test). Produktion fragt vor Änderungen nach und startet mit manuellem Commit.</li>
 <li>Wähle optional eine Farbe, damit sich die Verbindung leicht unterscheiden lässt.</li>
 </ol>
-<p>Von da an wird jede Änderung auf dieser Verbindung in einem Dialog mit dem Titel „Änderungen auf <code>&lt;name&gt;</code> (Produktion)“ mit den Anweisungen aufgelistet und läuft erst nach deiner Bestätigung. Einstellungen (<code>Ctrl+,</code>) › <strong>Sicherheit</strong> › <strong>Vor Änderungen auf Produktionsverbindungen fragen</strong> schaltet das für die App aus. Agenten sind auf einer Produktionsverbindung nie mehr als „Nur lesen“.</p>
+<p>Von da an wird jede Änderung auf dieser Verbindung in einem Dialog mit dem Titel „Änderungen auf <code>&lt;name&gt;</code> (Produktion)“ mit den Anweisungen aufgelistet und läuft erst nach deiner Bestätigung. Einstellungen (<code>Ctrl+,</code>) › <strong>Sicherheit</strong> › <strong>Vor Änderungen auf Produktionsverbindungen fragen</strong> schaltet das für die App aus. KI-Assistenten sind auf einer Produktionsverbindung nie mehr als „Nur lesen“.</p>
 <h2 id="eine-verbindung-schreibgeschützt-machen">Eine Verbindung schreibgeschützt machen</h2>
 <ol>
 <li>Hake auf derselben Seite <strong>Schreibgeschützt (lehnt Datenänderungen ab)</strong> an.</li>
 <li>Eine Anweisung, die Daten ändern könnte, läuft nicht. Der Editor zeigt „<code>&lt;name&gt;</code> ist schreibgeschützt und dies kann Daten ändern.“ ohne Möglichkeit, daran vorbeizukommen. Dasselbe gilt für Explain analyze („diese Anweisung kann Daten ändern.“), eine mit <code>@include</code> eingebundene Datei, eine Notebook-Zelle („Diese Zelle könnte Daten ändern.“), den Kommandozeilen-Client und einen Lauf auf mehreren Verbindungen, der die Verbindung als übersprungen auflistet („Schreibgeschützte Verbindung“).</li>
-<li>Gar nicht angeboten werden: <strong>Daten importieren…</strong>, <strong>Daten in eine neue Tabelle importieren…</strong>, <strong>CSV als neue Tabelle einfügen…</strong>, <strong>Daten generieren…</strong>, <strong>SQL-Datei ausführen…</strong>, das Anlegen von Objekten, das Speichern im Tabellen-Designer und das Bearbeiten von Zeilen im Raster. Agenten bleiben „Nur lesen“.</li>
+<li>Gar nicht angeboten werden: <strong>Daten importieren…</strong>, <strong>Daten in eine neue Tabelle importieren…</strong>, <strong>CSV als neue Tabelle einfügen…</strong>, <strong>Daten generieren…</strong>, <strong>SQL-Datei ausführen…</strong>, das Anlegen von Objekten, das Speichern im Tabellen-Designer und das Bearbeiten von Zeilen im Raster. KI-Assistenten bleiben „Nur lesen“.</li>
 </ol>
 <p>Die Schloss-Schaltfläche eines Editor-Tabs macht nur diesen Tab schreibgeschützt, ohne die gespeicherte Verbindung zu ändern. Das ist der eine Fall, der nachfragt: Der Editor zeigt dieselbe Meldung mit einer Schaltfläche <strong>Trotzdem ausführen</strong>, und der Kommandozeilen-Client fragt „Trotzdem ausführen?“.</p>
-<p>Dieselbe Seite hat zwei weitere Kästchen: <strong>Keine Exporte</strong> (ihre Daten gehen in keine Datei, keine andere Datenbank und an keinen Agenten) und <strong>Keine Datenbearbeitung</strong> (Zeilen ändern sich nur per SQL, nicht im Raster, durch Importe oder generierte Daten).</p>
+<p>Dieselbe Seite hat zwei weitere Kästchen: <strong>Keine Exporte</strong> (ihre Daten gehen in keine Datei, keine andere Datenbank und an keinen KI-Assistenten) und <strong>Keine Datenbearbeitung</strong> (Zeilen ändern sich nur per SQL, nicht im Raster, durch Importe oder generierte Daten).</p>
 <h2 id="bestätigungen">Bestätigungen</h2>
 <p>Einstellungen › <strong>Sicherheit</strong> › <strong>Vor Änderungen</strong>:</p>
 <ul>
 <li><strong>UPDATE oder DELETE ohne WHERE</strong> (auch <code>TRUNCATE</code>): <strong>Vor dem Ausführen fragen</strong> (der Standard), <strong>Nie ausführen</strong> oder <strong>Ohne Nachfrage ausführen</strong>. Der Dialog fragt „Jede Zeile ändern?“ und sagt ungefähr, wie viele Zeilen betroffen sind.</li>
 <li><strong>Warnen, wenn eine Transaktion offen bleibt für (Minuten)</strong>: standardmäßig 10, bei 0 gibt es nie eine Warnung.</li>
 <li><strong>Abfragen ohne LIMIT ein LIMIT hinzufügen (Zeilen)</strong>: 0 (der Standard) fügt nie eines hinzu.</li>
-<li><strong>Fragen, bevor Agenten Daten ändern</strong>: siehe <a href="agents.html">Agenten</a>.</li>
+<li><strong>Fragen, bevor KI-Assistenten Daten ändern</strong>: siehe <a href="agents.html">KI-Assistenten</a>.</li>
 </ul>
 <h2 id="eine-änderung-rückgängig-machen">Eine Änderung rückgängig machen</h2>
 <p>Standardmäßig an, bewahrt <strong>Zeilen, die ein UPDATE oder DELETE ändert, aufbewahren, um sie zurückzusetzen</strong> (Einstellungen › Sicherheit › <strong>Sperre und Sicherungen</strong>) die Zeilen eines <code>UPDATE</code> oder <code>DELETE</code> auf eine Tabelle auf, bis zu 10.000, aus dem Editor ausgeführt. Öffne das <strong>Transaktionsprotokoll</strong> in der Symbolleiste des Editors und klicke auf <strong>Wiederherstellen…</strong>, oder führe <strong>Snapshots vor Änderungen…</strong> in der Befehlspalette aus, um das Skript zu bekommen, das sie zurückholt.</p>
@@ -107,8 +107,8 @@
 <li>Drücke <code>Ctrl+Alt+M</code> (oder führe <strong>Sensible Daten maskieren</strong> in der Befehlspalette aus): Die Werte sensibler Spalten erscheinen als Punkte, solange der Bildschirm geteilt wird. Kopien behalten die echten Werte.</li>
 <li>Einstellungen › <strong>Sicherheit</strong> › <strong>Maskierung</strong> legt fest, welche Spalten sensibel sind, nach Name (<code>*password*</code>, <code>*token*</code>, <code>*email*</code> und weitere standardmäßig; <code>*</code> steht für beliebige Zeichen) und nach Typ. Du kannst eine Spalte auch im Tab ihrer Tabelle markieren.</li>
 </ol>
-<p>Agenten lesen die sensiblen Spalten ebenfalls maskiert, außer du hakst für diese Verbindung in Einstellungen › Agenten › <strong>Sicherheit</strong> <strong>Agenten die Werte sensibler Spalten zeigen</strong> an. Ein sensibles Feld in einem MongoDB-Dokument (<code>user.password</code>) wird ebenfalls maskiert. Wenn ein Agent fragt, woran du gerade arbeitest, wird auch eine Spalte maskiert, die unter anderem Namen gelesen wird (<code>SELECT email AS contact</code>); versteckt die Anweisung sie hinter einer Unterabfrage, wird das ganze geteilte Ergebnis maskiert.</p>
-<p>Eine Regel oder Markierung, die außerhalb der App entfernt wurde (ein Agent mit Dateitools, der <code>settings.toml</code> oder <code>catalog.db</code> bearbeitet), erreicht Agenten erst, wenn du sie annimmst: Die App fragt nach, und Einstellungen › Agenten › <strong>Sicherheit</strong> listet sie auf, mit der Möglichkeit, sie anzunehmen oder rückgängig zu machen. Eine außerhalb der App hinzugefügte gilt sofort. Das betrifft Änderungen an diesen Dateien und nichts darüber hinaus. Ein Agent, der Befehle als dein Benutzer ausführen kann, kann die Datenbank auf anderen Wegen lesen oder den Schlüsselbund des Systems, in dem das Siegel liegt: Um Werte vor einem solchen Agenten zu schützen, führe ihn als anderen Benutzer aus und gib der Verbindung einen Datenbankbenutzer ohne Zugriff auf diese Spalten.</p>
+<p>KI-Assistenten lesen die sensiblen Spalten ebenfalls maskiert, außer du hakst für diese Verbindung in Einstellungen › KI-Assistenten › <strong>Sicherheit</strong> <strong>KI-Assistenten die Werte sensibler Spalten zeigen</strong> an. Ein sensibles Feld in einem MongoDB-Dokument (<code>user.password</code>) wird ebenfalls maskiert. Wenn ein KI-Assistent fragt, woran du gerade arbeitest, wird auch eine Spalte maskiert, die unter anderem Namen gelesen wird (<code>SELECT email AS contact</code>); versteckt die Anweisung sie hinter einer Unterabfrage, wird das ganze geteilte Ergebnis maskiert.</p>
+<p>Eine Regel oder Markierung, die außerhalb der App entfernt wurde (ein KI-Assistent mit Dateitools, der <code>settings.toml</code> oder <code>catalog.db</code> bearbeitet), erreicht KI-Assistenten erst, wenn du sie annimmst: Die App fragt nach, und Einstellungen › KI-Assistenten › <strong>Sicherheit</strong> listet sie auf, mit der Möglichkeit, sie anzunehmen oder rückgängig zu machen. Eine außerhalb der App hinzugefügte gilt sofort. Das betrifft Änderungen an diesen Dateien und nichts darüber hinaus. Ein KI-Assistent, der Befehle als dein Benutzer ausführen kann, kann die Datenbank auf anderen Wegen lesen oder den Schlüsselbund des Systems, in dem das Siegel liegt: Um Werte vor einem solchen KI-Assistenten zu schützen, führe ihn als anderen Benutzer aus und gib der Verbindung einen Datenbankbenutzer ohne Zugriff auf diese Spalten.</p>
 <p>Eine Antwort gilt für das, was die Frage aufgelistet hat: Ändern sich die Dateien erneut, während sie offen ist, nimmt <strong>Änderung annehmen</strong> nichts an, und die Liste wird erneut gezeigt.</p>
 <h2 id="die-app-sperren">Die App sperren</h2>
 <p>Ist ein Master-Passwort gesetzt (siehe <a href="connect.html#master-passwort">Verbinden</a>), sperrt Einstellungen › <strong>Sicherheit</strong> › <strong>App nach so vielen untätigen Minuten sperren</strong> (0, der Standard, sperrt nie) PlatypusDB und schließt die Produktionsverbindungen. <strong>PlatypusDB sperren</strong> in der Befehlspalette sperrt sie sofort. Gib zum Entsperren das Master-Passwort ein: Produktionsverbindungen verbinden sich bei Bedarf neu.</p>
@@ -138,7 +138,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

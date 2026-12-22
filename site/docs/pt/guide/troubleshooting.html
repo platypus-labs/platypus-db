@@ -51,13 +51,13 @@
 <a href="import-export.html">Importar e exportar</a>
 <a href="safety.html">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="projects-sharing.html">Projetos e compartilhamento</a>
-<a href="agents.html">Usar o PlatypusDB a partir de um agente</a>
+<a href="agents.html">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="troubleshooting.html" class="on" aria-current="page">Solução de problemas e FAQ</a>
 <a href="databases/index.html">Bancos de dados</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -127,15 +127,15 @@
 <li><strong>Cancelar</strong> deixa o formulário utilizável; a oferta volta em <strong>Testar conexão</strong> ou na primeira abertura.</li>
 </ul>
 <p>Configurações › <strong>Drivers</strong> lista o que foi baixado, remove um driver e mostra os drivers ODBC do sistema. Uma remoção que o Windows recusou é concluída na próxima inicialização.</p>
-<h2 id="um-agente-não-vê-uma-conexão">Um agente não vê uma conexão</h2>
+<h2 id="um-assistente-de-ia-não-vê-uma-conexão">Um assistente de IA não vê uma conexão</h2>
 <p>Siga esta lista de cima para baixo.</p>
 <ol>
-<li><strong>O acesso está desativado.</strong> O agente responde &quot;<code>&lt;name&gt;</code> is not available to agents&quot;. Em Configurações › <strong>Agentes</strong> › <strong>Segurança</strong>, defina a conexão como <strong>Somente leitura</strong> ou <strong>Leitura e gravação</strong>. Uma conexão vinda de um projeto compartilhado começa em <strong>Desativado</strong> no seu computador.</li>
-<li><strong>Uma senha mestra.</strong> O agente responde &quot;the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter&quot;. Dê a essa conexão um comando de senha ou um <code>.pgpass</code>, ou desative a senha mestra.</li>
-<li><strong>A senha é pedida a cada vez.</strong> O agente responde &quot;<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it&quot;. Salve-a no chaveiro, ou use um <code>.pgpass</code> ou um comando de senha.</li>
-<li><strong>Gravações recusadas.</strong> As conexões de produção e as somente leitura nunca passam de somente leitura; nas outras, a alteração espera a sua resposta no app (<a href="agents.html">Agentes</a>).</li>
-<li><strong>O cliente não foi reiniciado</strong> depois de <strong>Instalar</strong>, ou a entrada está faltando: Configurações › <strong>Agentes</strong> › <strong>Configuração</strong> diz se o PlatypusDB está no arquivo do cliente.</li>
-<li><strong>Uma cópia portátil ou outro perfil.</strong> O agente lê as conexões do perfil a partir do qual foi iniciado; um cliente configurado com o app instalado não vê a pasta <code>data</code> de uma cópia portátil.</li>
+<li><strong>O acesso está desativado.</strong> O assistente de IA responde &quot;<code>&lt;name&gt;</code> is not available to agents&quot;. Em Configurações › <strong>Assistentes de IA</strong> › <strong>Segurança</strong>, defina a conexão como <strong>Somente leitura</strong> ou <strong>Leitura e gravação</strong>. Uma conexão vinda de um projeto compartilhado começa em <strong>Desativado</strong> no seu computador.</li>
+<li><strong>Uma senha mestra.</strong> O assistente de IA responde &quot;the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter&quot;. Dê a essa conexão um comando de senha ou um <code>.pgpass</code>, ou desative a senha mestra.</li>
+<li><strong>A senha é pedida a cada vez.</strong> O assistente de IA responde &quot;<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it&quot;. Salve-a no chaveiro, ou use um <code>.pgpass</code> ou um comando de senha.</li>
+<li><strong>Gravações recusadas.</strong> As conexões de produção e as somente leitura nunca passam de somente leitura; nas outras, a alteração espera a sua resposta no app (<a href="agents.html">Assistentes de IA</a>).</li>
+<li><strong>O cliente não foi reiniciado</strong> depois de <strong>Instalar</strong>, ou a entrada está faltando: Configurações › <strong>Assistentes de IA</strong> › <strong>Configuração</strong> diz se o PlatypusDB está no arquivo do cliente.</li>
+<li><strong>Uma cópia portátil ou outro perfil.</strong> O assistente de IA lê as conexões do perfil a partir do qual foi iniciado; um cliente configurado com o app instalado não vê a pasta <code>data</code> de uma cópia portátil.</li>
 </ol>
 <h2 id="a-cópia-portátil">A cópia portátil</h2>
 <ul>
@@ -172,7 +172,7 @@
     <div class="lbl">On this page</div>
     <a href="#erros-de-conexão">Erros de conexão</a>
     <a href="#um-download-de-driver-falha">Um download de driver falha</a>
-    <a href="#um-agente-não-vê-uma-conexão">Um agente não vê uma conexão</a>
+    <a href="#um-assistente-de-ia-não-vê-uma-conexão">Um assistente de IA não vê uma conexão</a>
     <a href="#a-cópia-portátil">A cópia portátil</a>
     <a href="#onde-ficam-os-dados-e-os-logs">Onde ficam os dados e os logs</a>
     <a href="#atualizações">Atualizações</a>
@@ -193,7 +193,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

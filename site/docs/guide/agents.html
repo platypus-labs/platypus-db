@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PlatypusDB · Use PlatypusDB from an agent</title>
+  <title>PlatypusDB · Use PlatypusDB from an AI assistant</title>
   <meta name="description" content="Claude Code, Codex, Cursor and other MCP clients can use your saved connections through PlatypusDB&#39;s MCP server. This page is the short path; every tool,…">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0d0f">
@@ -51,13 +51,13 @@
 <a href="import-export.html">Import and export</a>
 <a href="safety.html">Work safely: production, read-only, confirmations, masking</a>
 <a href="projects-sharing.html">Projects and sharing</a>
-<a href="agents.html" class="on" aria-current="page">Use PlatypusDB from an agent</a>
+<a href="agents.html" class="on" aria-current="page">Use PlatypusDB from an AI assistant</a>
 <a href="troubleshooting.html">Troubleshooting and FAQ</a>
 <a href="databases/index.html">Databases</a>
 <h6>Reference</h6>
 <a href="../features.html">Features</a>
 <a href="../shortcuts.html">Keyboard shortcuts</a>
-<a href="../agents.html">Agents (MCP) and the CLI</a>
+<a href="../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../plugins.html">Plugins</a>
 <a href="../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -71,39 +71,39 @@
   </nav>
 
   <article>
-    <div class="crumbs">Docs / Use PlatypusDB from an agent</div>
+    <div class="crumbs">Docs / Use PlatypusDB from an AI assistant</div>
     <nav class="crumbs" aria-label="Languages"><span lang="en">English</span> · <a href="../de/guide/agents.html" lang="de" hreflang="de">Deutsch</a> · <a href="../es/guide/agents.html" lang="es" hreflang="es">Español</a> · <a href="../fr/guide/agents.html" lang="fr" hreflang="fr">Français</a> · <a href="../it/guide/agents.html" lang="it" hreflang="it">Italiano</a> · <a href="../pt/guide/agents.html" lang="pt" hreflang="pt">Português</a> · <a href="../zh/guide/agents.html" lang="zh" hreflang="zh">中文</a></nav>
 <p><a href="index.html">← User guide</a></p>
-<h1 id="use-platypusdb-from-an-agent">Use PlatypusDB from an agent</h1>
+<h1 id="use-platypusdb-from-an-ai-assistant">Use PlatypusDB from an AI assistant</h1>
 <p>Claude Code, Codex, Cursor and other MCP clients can use your saved connections through PlatypusDB&#39;s MCP server. This page is the short path; every tool, limit and setting is in the reference, <a href="../agents.html">AGENTS.md</a>.</p>
-<h2 id="connect-an-agent">Connect an agent</h2>
+<h2 id="connect-an-ai-assistant">Connect an AI assistant</h2>
 <ol>
-<li>Open Settings (<code>Ctrl+,</code>) › <strong>Agents</strong> › <strong>Setup</strong>.</li>
+<li>Open Settings (<code>Ctrl+,</code>) › <strong>AI assistants</strong> › <strong>Setup</strong>.</li>
 <li>Find your client in the list (Claude Desktop, Claude Code, Codex, Cursor, Windsurf, Antigravity, Gemini CLI). Click <strong>Install</strong>: the app asks, saves a copy of the client&#39;s file beside it, and writes the server in it. For a client not listed, copy the entry by hand from the same page.</li>
 <li>Restart the client. It starts PlatypusDB itself with <code>--mcp</code>; no window opens, and the app need not be open for reading.</li>
 </ol>
 <h2 id="choose-what-each-connection-allows">Choose what each connection allows</h2>
-<p><img src="../../img/screenshots/guide/agents-security.png" alt="Settings, Agents, the Security page" loading="lazy"></p>
+<p><img src="../../img/screenshots/guide/agents-security.png" alt="Settings, AI assistants, the Security page" loading="lazy"></p>
 <ol>
-<li>Settings › <strong>Agents</strong> › <strong>Security</strong> lists your connections. A connection&#39;s own form has the same choice, under <strong>Agents</strong> on its <strong>Appearance and safety</strong> page.</li>
+<li>Settings › <strong>AI assistants</strong> › <strong>Security</strong> lists your connections. A connection&#39;s own form has the same choice, under <strong>AI assistants</strong> on its <strong>Appearance and safety</strong> page.</li>
 <li>Choose <strong>Off</strong>, <strong>Read only</strong> (the default) or <strong>Read and write</strong>.</li>
 </ol>
 <p>Production and read-only connections are never more than read only: the panel says &quot;Not available: production and read-only connections stay read only.&quot; A connection that is new from a shared project starts with <strong>Off</strong> on your computer.</p>
 <h2 id="limits-and-masking">Limits and masking</h2>
 <ul>
-<li>In <strong>Security</strong>, <strong>Limits for agents</strong> caps, per connection, the rows, bytes and seconds of a result or statement, the calls per minute, and the estimated rows or plan cost of a read, above which the read is refused with its plan. Empty means no limit beyond the fixed caps.</li>
-<li>Sensitive columns read as <code>••••••</code> for agents, as in the grid while masking. Tick <strong>Show agents the values of sensitive columns</strong> on a connection to show them. See <a href="safety.html">Safety</a>.</li>
+<li>In <strong>Security</strong>, <strong>Limits for AI assistants</strong> caps, per connection, the rows, bytes and seconds of a result or statement, the calls per minute, and the estimated rows or plan cost of a read, above which the read is refused with its plan. Empty means no limit beyond the fixed caps.</li>
+<li>Sensitive columns read as <code>••••••</code> for AI assistants, as in the grid while masking. Tick <strong>Show AI assistants the values of sensitive columns</strong> on a connection to show them. See <a href="safety.html">Safety</a>.</li>
 </ul>
 <h2 id="changes-wait-for-you">Changes wait for you</h2>
-<p>On a <strong>Read and write</strong> connection, each change an agent wants to run opens a dialog in the app with the statement, in the editor&#39;s colors and laid out on SQL databases (<strong>Show it as the agent sent it</strong> shows the text that runs, to the letter), the rows the database expects it to change and its plan. Click <strong>Refuse</strong> (the agent reads your reason), <strong>Allow once</strong>, or <strong>Allow for this session</strong>. After five minutes without an answer it is refused, and with the app closed the changes are refused. Settings › <strong>Safety</strong> › <strong>Ask before agents change data</strong> turns the questions off.</p>
-<p>An agent can also propose, without running anything:</p>
+<p>On a <strong>Read and write</strong> connection, each change an AI assistant wants to run opens a dialog in the app with the statement, in the editor&#39;s colors and laid out on SQL databases (<strong>Show it as the AI assistant sent it</strong> shows the text that runs, to the letter), the rows the database expects it to change and its plan. Click <strong>Refuse</strong> (the AI assistant reads your reason), <strong>Allow once</strong>, or <strong>Allow for this session</strong>. After five minutes without an answer it is refused, and with the app closed the changes are refused. Settings › <strong>Safety</strong> › <strong>Ask before AI assistants change data</strong> turns the questions off.</p>
+<p>An AI assistant can also propose, without running anything:</p>
 <ul>
 <li>SQL with <code>propose_sql</code>: it opens in a new editor tab, for you to read and run.</li>
 <li>Rows to insert, update or delete with <code>propose_edits</code>: the table opens in its data viewer with them as pending changes, for you to save or discard (see <a href="edit-data.html">Edit data</a>).</li>
 </ul>
-<h2 id="see-what-agents-did">See what agents did</h2>
-<p>Settings › <strong>Agents</strong> › <strong>Activity</strong> lists every tool call by session, with a filter and <strong>Export CSV</strong>. Their queries are in the history under the agent&#39;s name.</p>
-<p>Above the list, <strong>Summary per agent and session</strong> (folded until you open it) adds up the calls the filters select: one row per agent and, under it, one per session, with the period, the calls, the tables read, the rows returned, the changes allowed, the changes refused and the errors. <strong>Export Markdown</strong> and <strong>Export HTML</strong> save it as a document to share; the HTML is one file with no script and nothing loaded from outside.</p>
+<h2 id="see-what-ai-assistants-did">See what AI assistants did</h2>
+<p>Settings › <strong>AI assistants</strong> › <strong>Activity</strong> lists every tool call by session, with a filter and <strong>Export CSV</strong>. Their queries are in the history under the AI assistant&#39;s name.</p>
+<p>Above the list, <strong>Summary per AI assistant and session</strong> (folded until you open it) adds up the calls the filters select: one row per AI assistant and, under it, one per session, with the period, the calls, the tables read, the rows returned, the changes allowed, the changes refused and the errors. <strong>Export Markdown</strong> and <strong>Export HTML</strong> save it as a document to share; the HTML is one file with no script and nothing loaded from outside.</p>
 <ul>
 <li>A <strong>session</strong> is one start of the MCP server, as the log records it (a client that stays connected for days is one session).</li>
 <li>A <strong>change</strong> is a statement that changes data or the schema. It is <em>allowed</em> when it ran and <em>refused</em> when the connection&#39;s access, a safety setting or your answer in the app said no. A statement that failed for another reason counts as an error only.</li>
@@ -112,16 +112,16 @@
 <li>Calls made before this version recorded these figures show <strong>–</strong>, never a 0; the other figures count only the calls that have them, and the summary says so.</li>
 </ul>
 <h2 id="when-it-does-not-work">When it does not work</h2>
-<p>See <a href="troubleshooting.html#an-agent-does-not-see-a-connection">Troubleshooting</a>.</p>
+<p>See <a href="troubleshooting.html#an-ai-assistant-does-not-see-a-connection">Troubleshooting</a>.</p>
   </article>
 
   <aside class="toc-r">
     <div class="lbl">On this page</div>
-    <a href="#connect-an-agent">Connect an agent</a>
+    <a href="#connect-an-ai-assistant">Connect an AI assistant</a>
     <a href="#choose-what-each-connection-allows">Choose what each connection allows</a>
     <a href="#limits-and-masking">Limits and masking</a>
     <a href="#changes-wait-for-you">Changes wait for you</a>
-    <a href="#see-what-agents-did">See what agents did</a>
+    <a href="#see-what-ai-assistants-did">See what AI assistants did</a>
     <a href="#when-it-does-not-work">When it does not work</a>
   </aside>
 </main>
@@ -139,7 +139,7 @@
           <li><a href="../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../docs/features.html">Features</a></li>
           <li><a href="../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

@@ -51,13 +51,13 @@
 <a href="import-export.html">导入和导出</a>
 <a href="safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="projects-sharing.html">项目与共享</a>
-<a href="agents.html">通过代理使用 PlatypusDB</a>
+<a href="agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="troubleshooting.html">故障排除与常见问题</a>
 <a href="databases/index.html">数据库</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -94,8 +94,8 @@
 <p>用 <code>Ctrl+V</code> 把电子表格的内容粘贴到单元格上，或用 <code>Ctrl+Shift+V</code> 粘贴为新行。</p>
 <h2 id="将文件载入单元格">将文件载入单元格</h2>
 <p>从表格菜单，或单元格编辑器的 <code>…</code> 按钮：字节写入二进制列，UTF-8 文本写入文本列。超过 50 MB 的文件会先询问；超过 200 MB 的文件会被拒绝。</p>
-<h2 id="代理提议的行">代理提议的行</h2>
-<p>当代理调用 <code>propose_edits</code> 时，表会在其数据查看器中打开，提议的行作为待保存的更改显示，颜色与你自己的更改相同。在你保存之前不会写入任何内容；丢弃它们即为拒绝。见<a href="agents.html">代理</a>。</p>
+<h2 id="ai-助手提议的行">AI 助手提议的行</h2>
+<p>当 AI 助手调用 <code>propose_edits</code> 时，表会在其数据查看器中打开，提议的行作为待保存的更改显示，颜色与你自己的更改相同。在你保存之前不会写入任何内容；丢弃它们即为拒绝。见<a href="agents.html">AI 助手</a>。</p>
 <h2 id="更多">更多</h2>
 <p>外键、数组、表编辑器（列、键、索引）和假数据见 <a href="https://github.com/platypus-labs/platypus-db/blob/main/FEATURES.md#data-editor">FEATURES.md</a>。生产连接会先确认每处更改：见<a href="safety.html">安全</a>。</p>
   </article>
@@ -107,7 +107,7 @@
     <a href="#无需-sql-编辑文档键和行">无需 SQL 编辑文档、键和行</a>
     <a href="#一次编辑多个单元格">一次编辑多个单元格</a>
     <a href="#将文件载入单元格">将文件载入单元格</a>
-    <a href="#代理提议的行">代理提议的行</a>
+    <a href="#ai-助手提议的行">AI 助手提议的行</a>
     <a href="#更多">更多</a>
   </aside>
 </main>
@@ -125,7 +125,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

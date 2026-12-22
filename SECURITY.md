@@ -31,7 +31,7 @@ In scope:
   read from `.pgpass`, password commands and imports from other tools.
 - **Connection data**: hosts, users or secrets leaking into logs, the history, exports, copied
   URLs or error messages.
-- **Agent access (MCP and CLI)**: an agent reading or writing beyond the access set for a
+- **AI assistant access (MCP and CLI)**: an AI assistant reading or writing beyond the access set for a
   connection (none, read only, read and write), getting more than read-only access to a
   production or read-only connection, or seeing a host, a user or a secret.
 - **Safety checks**: statements that bypass the read-only mode or the confirmations before risky

@@ -51,7 +51,7 @@
 <a href="../import-export.html">导入和导出</a>
 <a href="../safety.html">安全工作：生产环境、只读、确认、遮蔽</a>
 <a href="../projects-sharing.html">项目与共享</a>
-<a href="../agents.html">通过代理使用 PlatypusDB</a>
+<a href="../agents.html">通过 AI 助手使用 PlatypusDB</a>
 <a href="../troubleshooting.html">故障排除与常见问题</a>
 <a href="index.html" class="on" aria-current="page">数据库</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -168,8 +168,8 @@
 </tbody>
 </table></div>
 <p>完全没有测试过的：Azure SQL、Supabase、Neon、AlloyDB、Turso 的云服务、Snowflake、BigQuery、Databricks 和 IBM Db2。</p>
-<h2 id="代理">代理</h2>
-<p><a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">代理和 CLI</a>适用于上面的每一种数据库。差异见各页面：只读会话是如何建立的（在 PostgreSQL、CockroachDB、YugabyteDB、MySQL、MariaDB、SQLite、DuckDB 和 ClickHouse 上由服务器拒绝写入；其他地方只靠语句检查），以及哪些会被拒绝（MongoDB、Redis、Elasticsearch 和 Cassandra 上的 <code>explain</code>；MongoDB、Redis 和 Elasticsearch 上的 <code>get_er_diagram</code>；凡是表格不按键编辑行的地方的 <code>propose_edits</code>：Redis、Elasticsearch、Cassandra、ClickHouse 和 ADBC 数据库；在 MongoDB 上它按 <code>_id</code> 指明文档）。<code>server_activity</code> 和 <code>top_queries</code> 适用于 PostgreSQL、MySQL、MariaDB 和 SQL Server。</p>
+<h2 id="ai-助手">AI 助手</h2>
+<p><a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">AI 助手和 CLI</a>适用于上面的每一种数据库。差异见各页面：只读会话是如何建立的（在 PostgreSQL、CockroachDB、YugabyteDB、MySQL、MariaDB、SQLite、DuckDB 和 ClickHouse 上由服务器拒绝写入；其他地方只靠语句检查），以及哪些会被拒绝（MongoDB、Redis、Elasticsearch 和 Cassandra 上的 <code>explain</code>；MongoDB、Redis 和 Elasticsearch 上的 <code>get_er_diagram</code>；凡是表格不按键编辑行的地方的 <code>propose_edits</code>：Redis、Elasticsearch、Cassandra、ClickHouse 和 ADBC 数据库；在 MongoDB 上它按 <code>_id</code> 指明文档）。<code>server_activity</code> 和 <code>top_queries</code> 适用于 PostgreSQL、MySQL、MariaDB 和 SQL Server。</p>
   </article>
 
   <aside class="toc-r">
@@ -177,7 +177,7 @@
     <a href="#各数据库的支持情况">各数据库的支持情况</a>
     <a href="#首次使用时下载的驱动">首次使用时下载的驱动</a>
     <a href="#版本">版本</a>
-    <a href="#代理">代理</a>
+    <a href="#ai-助手">AI 助手</a>
   </aside>
 </main>
 
@@ -194,7 +194,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

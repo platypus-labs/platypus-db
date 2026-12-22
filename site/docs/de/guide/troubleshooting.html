@@ -51,13 +51,13 @@
 <a href="import-export.html">Import und Export</a>
 <a href="safety.html">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="projects-sharing.html">Projekte und Teilen</a>
-<a href="agents.html">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="agents.html">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="troubleshooting.html" class="on" aria-current="page">Fehlerbehebung und FAQ</a>
 <a href="databases/index.html">Datenbanken</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -127,15 +127,15 @@
 <li><strong>Abbrechen</strong> lässt das Formular benutzbar; das Angebot kommt bei <strong>Verbindung testen</strong> oder beim ersten Öffnen wieder.</li>
 </ul>
 <p>Einstellungen › <strong>Treiber</strong> listet auf, was heruntergeladen ist, entfernt einen Treiber und zeigt die ODBC-Treiber des Systems. Ein Entfernen, das Windows abgelehnt hat, wird beim nächsten Start abgeschlossen.</p>
-<h2 id="ein-agent-sieht-eine-verbindung-nicht">Ein Agent sieht eine Verbindung nicht</h2>
+<h2 id="ein-ki-assistent-sieht-eine-verbindung-nicht">Ein KI-Assistent sieht eine Verbindung nicht</h2>
 <p>Gehe diese Liste von oben nach unten durch.</p>
 <ol>
-<li><strong>Der Zugriff ist aus.</strong> Der Agent antwortet „<code>&lt;name&gt;</code> is not available to agents“. Stelle die Verbindung in Einstellungen › <strong>Agenten</strong> › <strong>Sicherheit</strong> auf <strong>Nur lesen</strong> oder <strong>Lesen und schreiben</strong>. Eine Verbindung aus einem geteilten Projekt startet auf deinem Computer mit <strong>Aus</strong>.</li>
-<li><strong>Ein Master-Passwort.</strong> Der Agent antwortet „the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter“. Gib dieser Verbindung einen Passwort-Befehl oder <code>.pgpass</code>, oder schalte das Master-Passwort aus.</li>
-<li><strong>Das Passwort wird jedes Mal abgefragt.</strong> Der Agent antwortet „<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it“. Speichere es im Schlüsselbund oder nimm <code>.pgpass</code> oder einen Passwort-Befehl.</li>
-<li><strong>Schreibzugriffe abgelehnt.</strong> Produktions- und schreibgeschützte Verbindungen sind nie mehr als „Nur lesen“; bei den anderen wartet die Änderung auf deine Antwort in der App (<a href="agents.html">Agenten</a>).</li>
-<li><strong>Der Client wurde nicht neu gestartet</strong> nach <strong>Installieren</strong>, oder der Eintrag fehlt: Einstellungen › <strong>Agenten</strong> › <strong>Einrichtung</strong> zeigt, ob PlatypusDB in der Datei des Clients steht.</li>
-<li><strong>Eine portable Kopie oder ein anderes Profil.</strong> Der Agent liest die Verbindungen des Profils, von dem aus er gestartet wurde; ein Client, der mit der installierten App eingerichtet wurde, sieht den <code>data</code>-Ordner einer portablen Kopie nicht.</li>
+<li><strong>Der Zugriff ist aus.</strong> Der KI-Assistent antwortet „<code>&lt;name&gt;</code> is not available to agents“. Stelle die Verbindung in Einstellungen › <strong>KI-Assistenten</strong> › <strong>Sicherheit</strong> auf <strong>Nur lesen</strong> oder <strong>Lesen und schreiben</strong>. Eine Verbindung aus einem geteilten Projekt startet auf deinem Computer mit <strong>Aus</strong>.</li>
+<li><strong>Ein Master-Passwort.</strong> Der KI-Assistent antwortet „the saved password of <code>&lt;name&gt;</code> is locked by PlatypusDB&#39;s master password, which agents cannot enter“. Gib dieser Verbindung einen Passwort-Befehl oder <code>.pgpass</code>, oder schalte das Master-Passwort aus.</li>
+<li><strong>Das Passwort wird jedes Mal abgefragt.</strong> Der KI-Assistent antwortet „<code>&lt;name&gt;</code> asks for its password at each connection, and agents cannot type it“. Speichere es im Schlüsselbund oder nimm <code>.pgpass</code> oder einen Passwort-Befehl.</li>
+<li><strong>Schreibzugriffe abgelehnt.</strong> Produktions- und schreibgeschützte Verbindungen sind nie mehr als „Nur lesen“; bei den anderen wartet die Änderung auf deine Antwort in der App (<a href="agents.html">KI-Assistenten</a>).</li>
+<li><strong>Der Client wurde nicht neu gestartet</strong> nach <strong>Installieren</strong>, oder der Eintrag fehlt: Einstellungen › <strong>KI-Assistenten</strong> › <strong>Einrichtung</strong> zeigt, ob PlatypusDB in der Datei des Clients steht.</li>
+<li><strong>Eine portable Kopie oder ein anderes Profil.</strong> Der KI-Assistent liest die Verbindungen des Profils, von dem aus er gestartet wurde; ein Client, der mit der installierten App eingerichtet wurde, sieht den <code>data</code>-Ordner einer portablen Kopie nicht.</li>
 </ol>
 <h2 id="die-portable-kopie">Die portable Kopie</h2>
 <ul>
@@ -172,7 +172,7 @@
     <div class="lbl">On this page</div>
     <a href="#verbindungsfehler">Verbindungsfehler</a>
     <a href="#ein-treiber-download-schlägt-fehl">Ein Treiber-Download schlägt fehl</a>
-    <a href="#ein-agent-sieht-eine-verbindung-nicht">Ein Agent sieht eine Verbindung nicht</a>
+    <a href="#ein-ki-assistent-sieht-eine-verbindung-nicht">Ein KI-Assistent sieht eine Verbindung nicht</a>
     <a href="#die-portable-kopie">Die portable Kopie</a>
     <a href="#wo-daten-und-logs-liegen">Wo Daten und Logs liegen</a>
     <a href="#updates">Updates</a>
@@ -193,7 +193,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

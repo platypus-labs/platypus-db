@@ -51,13 +51,13 @@
 <a href="import-export.html">Importare ed esportare</a>
 <a href="safety.html">Lavorare in sicurezza: produzione, sola lettura, conferme, mascheramento</a>
 <a href="projects-sharing.html">Progetti e condivisione</a>
-<a href="agents.html">Usare PlatypusDB da un agente</a>
+<a href="agents.html">Usare PlatypusDB da un assistente AI</a>
 <a href="troubleshooting.html">Risoluzione dei problemi e FAQ</a>
 <a href="databases/index.html">Database</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>Il modulo ha quattro pagine: <strong>Generale</strong>, <strong>Aspetto e sicurezza</strong>, <strong>Rete</strong> e <strong>Avvio</strong>. Un puntino dopo il nome di una pagina indica che contiene delle impostazioni.</p>
 <ul>
 <li><strong>Generale</strong>: host, porta, utente, database e da dove arriva la password (sotto).</li>
-<li><strong>Aspetto e sicurezza</strong>: l&#39;ambiente (Sviluppo, Test o Produzione), un colore, la casella <strong>Sola lettura (rifiuta le modifiche ai dati)</strong>, le caselle che bloccano gli export e la modifica dei dati, e l&#39;accesso degli agenti. Vedi <a href="safety.html">Sicurezza</a> e <a href="agents.html">Agenti</a>.</li>
+<li><strong>Aspetto e sicurezza</strong>: l&#39;ambiente (Sviluppo, Test o Produzione), un colore, la casella <strong>Sola lettura (rifiuta le modifiche ai dati)</strong>, le caselle che bloccano gli export e la modifica dei dati, e l&#39;accesso degli assistenti AI. Vedi <a href="safety.html">Sicurezza</a> e <a href="agents.html">Assistenti AI</a>.</li>
 <li><strong>Rete</strong>: tunnel SSH, modalità SSL e certificati, proxy, port forward e comandi prima e dopo la connessione.</li>
 <li><strong>Avvio</strong>: un file di variabili, uno schema o un fuso orario predefinito, e istruzioni che vengono eseguite a ogni connessione.</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>In <strong>Generale</strong>, la password può arrivare da:</p>
 <ul>
 <li><strong>Salvata nel portachiavi</strong>: il portachiavi del sistema. <strong>Prova la connessione</strong> la invia solo al server per cui è stata salvata: se cambi l&#39;host, la porta o i server SSH intermedi, ti chiede di digitare la password per quella prova. Un altro database dello stesso server PostgreSQL o MySQL non è un altro server.</li>
-<li><strong>Chiedi ogni volta</strong>: la digiti a ogni connessione. Gli agenti non possono aprire una connessione così.</li>
+<li><strong>Chiedi ogni volta</strong>: la digiti a ogni connessione. Gli assistenti AI non possono aprire una connessione così.</li>
 <li><strong>File .pgpass</strong> (solo PostgreSQL; host, porta, database e utente della connessione scelgono la riga, come fa libpq).</li>
 <li><strong>Comando di shell</strong>: un comando che stampa la password.</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>Fai clic su <strong>Imposta una password principale…</strong>, digitala due volte (almeno 8 caratteri) e conferma.</li>
 <li>Per tornare al portachiavi, fai clic su <strong>Disattiva…</strong> nella stessa pagina. <strong>Blocca ora</strong> blocca subito.</li>
 </ol>
-<p>Non si può recuperare: senza di essa le password salvate sono perse. Gli agenti non possono inserirla (vedi <a href="troubleshooting.html#un-agente-non-vede-una-connessione">Risoluzione dei problemi</a>).</p>
+<p>Non si può recuperare: senza di essa le password salvate sono perse. Gli assistenti AI non possono inserirla (vedi <a href="troubleshooting.html#un-assistente-ai-non-vede-una-connessione">Risoluzione dei problemi</a>).</p>
 <h2 id="tls">TLS</h2>
 <p>Nella pagina <strong>Rete</strong>, <strong>Modalità SSL</strong> accetta i valori di libpq: <code>disable</code>, <code>prefer</code>, <code>require</code>, <code>verify-ca</code> e <code>verify-full</code>. <code>prefer</code> e <code>require</code> cifrano senza controllare il certificato; <code>verify-ca</code> e <code>verify-full</code> lo controllano, quindi può servire un <strong>Certificato CA (PEM)</strong>. Per i server che autenticano i client con un certificato, indica il <strong>Certificato client (PEM)</strong> e la <strong>Chiave client (PEM)</strong> (PostgreSQL e MySQL).</p>
 <h2 id="tunnel-ssh">Tunnel SSH</h2>
@@ -117,7 +117,7 @@
 <ol>
 <li>Nella pagina <strong>Rete</strong>, spunta <strong>Connetti attraverso un tunnel SSH</strong>.</li>
 <li>Compila <strong>Host SSH</strong>, la porta e <strong>Utente SSH</strong>.</li>
-<li>Autenticati con una password, un <strong>File della chiave privata</strong> (e la sua passphrase) o l&#39;<strong>Agente SSH</strong>. Per un bastion, aggiungi un <strong>Jump host</strong> (<strong>Prima attraverso un jump host</strong>).</li>
+<li>Autenticati con una password, un <strong>File della chiave privata</strong> (e la sua passphrase) o l&#39;<strong>Assistente AI SSH</strong>. Per un bastion, aggiungi un <strong>Jump host</strong> (<strong>Prima attraverso un jump host</strong>).</li>
 <li>Fai clic su <strong>Prova la connessione</strong>.</li>
 </ol>
 <p>La chiave del server viene controllata con <code>~/.ssh/known_hosts</code>: un server sconosciuto viene memorizzato la prima volta, e una chiave cambiata da allora viene rifiutata. Un <strong>Profilo di rete</strong> condivide un solo tunnel e le stesse impostazioni SSL tra più connessioni.</p>
@@ -152,7 +152,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

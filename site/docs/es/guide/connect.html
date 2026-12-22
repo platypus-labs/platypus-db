@@ -51,13 +51,13 @@
 <a href="import-export.html">Importar y exportar</a>
 <a href="safety.html">Trabajar con seguridad: producción, solo lectura, confirmaciones, enmascarado</a>
 <a href="projects-sharing.html">Proyectos y uso compartido</a>
-<a href="agents.html">Usar PlatypusDB desde un agente</a>
+<a href="agents.html">Usar PlatypusDB desde un asistente de IA</a>
 <a href="troubleshooting.html">Solución de problemas y preguntas frecuentes</a>
 <a href="databases/index.html">Bases de datos</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>El formulario tiene cuatro páginas: <strong>General</strong>, <strong>Apariencia y seguridad</strong>, <strong>Red</strong> e <strong>Inicio</strong>. Un punto junto al nombre de una página indica que contiene ajustes.</p>
 <ul>
 <li><strong>General</strong>: host, puerto, usuario, base de datos y de dónde viene la contraseña (más abajo).</li>
-<li><strong>Apariencia y seguridad</strong>: el entorno (Desarrollo, Pruebas o Producción), un color, la casilla <strong>Solo lectura (rechaza cambios en los datos)</strong>, las casillas que impiden exportar y editar datos, y el acceso de los agentes. Consulta <a href="safety.html">Seguridad</a> y <a href="agents.html">Agentes</a>.</li>
+<li><strong>Apariencia y seguridad</strong>: el entorno (Desarrollo, Pruebas o Producción), un color, la casilla <strong>Solo lectura (rechaza cambios en los datos)</strong>, las casillas que impiden exportar y editar datos, y el acceso de los asistentes de IA. Consulta <a href="safety.html">Seguridad</a> y <a href="agents.html">Asistentes de IA</a>.</li>
 <li><strong>Red</strong>: túnel SSH, modo SSL y certificados, proxy, reenvío de puerto y comandos antes y después de la conexión.</li>
 <li><strong>Inicio</strong>: un archivo de variables, un esquema o una zona horaria por defecto, y sentencias que se ejecutan en cada conexión.</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>En <strong>General</strong>, la contraseña viene de una de estas fuentes:</p>
 <ul>
 <li><strong>Guardada en el llavero</strong>: el llavero del sistema. <strong>Probar la conexión</strong> la envía solo al servidor para el que se guardó: si cambias el host, el puerto o los servidores SSH intermedios, te pide que escribas la contraseña para esa prueba. Otra base de datos del mismo servidor PostgreSQL o MySQL no es otro servidor.</li>
-<li><strong>Preguntar cada vez</strong>: se escribe en cada conexión. Los agentes no pueden abrir una conexión así.</li>
+<li><strong>Preguntar cada vez</strong>: se escribe en cada conexión. Los asistentes de IA no pueden abrir una conexión así.</li>
 <li><strong>Archivo .pgpass</strong> (solo PostgreSQL; el host, el puerto, la base de datos y el usuario de la conexión eligen la línea, como hace libpq).</li>
 <li><strong>Comando de shell</strong>: un comando que imprime la contraseña.</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>Haz clic en <strong>Establecer una contraseña maestra…</strong>, escríbela dos veces (8 caracteres como mínimo) y confirma.</li>
 <li>Para volver al llavero, haz clic en <strong>Desactivar…</strong> en la misma página. <strong>Bloquear ahora</strong> bloquea al instante.</li>
 </ol>
-<p>No se puede recuperar: sin ella, las contraseñas guardadas se pierden. Los agentes no pueden introducirla (consulta <a href="troubleshooting.html#un-agente-no-ve-una-conexión">Solución de problemas</a>).</p>
+<p>No se puede recuperar: sin ella, las contraseñas guardadas se pierden. Los asistentes de IA no pueden introducirla (consulta <a href="troubleshooting.html#un-asistente-de-ia-no-ve-una-conexión">Solución de problemas</a>).</p>
 <h2 id="tls">TLS</h2>
 <p>En la página <strong>Red</strong>, <strong>Modo SSL</strong> admite los valores de libpq: <code>disable</code>, <code>prefer</code>, <code>require</code>, <code>verify-ca</code> y <code>verify-full</code>. <code>prefer</code> y <code>require</code> cifran sin comprobar el certificado; <code>verify-ca</code> y <code>verify-full</code> lo comprueban, así que puede hacer falta un <strong>Certificado CA (PEM)</strong>. Para los servidores que autentican a los clientes con certificado, indica el <strong>Certificado de cliente (PEM)</strong> y la <strong>Clave de cliente (PEM)</strong> (PostgreSQL y MySQL).</p>
 <h2 id="túnel-ssh">Túnel SSH</h2>
@@ -152,7 +152,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

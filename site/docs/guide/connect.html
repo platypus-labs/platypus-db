@@ -51,13 +51,13 @@
 <a href="import-export.html">Import and export</a>
 <a href="safety.html">Work safely: production, read-only, confirmations, masking</a>
 <a href="projects-sharing.html">Projects and sharing</a>
-<a href="agents.html">Use PlatypusDB from an agent</a>
+<a href="agents.html">Use PlatypusDB from an AI assistant</a>
 <a href="troubleshooting.html">Troubleshooting and FAQ</a>
 <a href="databases/index.html">Databases</a>
 <h6>Reference</h6>
 <a href="../features.html">Features</a>
 <a href="../shortcuts.html">Keyboard shortcuts</a>
-<a href="../agents.html">Agents (MCP) and the CLI</a>
+<a href="../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../plugins.html">Plugins</a>
 <a href="../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -88,7 +88,7 @@
 <p>The form has four pages: <strong>General</strong>, <strong>Appearance and safety</strong>, <strong>Network</strong> and <strong>Init</strong>. A dot after a page&#39;s name means it holds settings.</p>
 <ul>
 <li><strong>General</strong>: host, port, user, database and where the password comes from (below).</li>
-<li><strong>Appearance and safety</strong>: the environment (Development, Test or Production), a color, the <strong>Read-only (refuses changes to data)</strong> box, the boxes that stop exports and data editing, and the agents&#39; access. See <a href="safety.html">Safety</a> and <a href="agents.html">Agents</a>.</li>
+<li><strong>Appearance and safety</strong>: the environment (Development, Test or Production), a color, the <strong>Read-only (refuses changes to data)</strong> box, the boxes that stop exports and data editing, and the AI assistants&#39; access. See <a href="safety.html">Safety</a> and <a href="agents.html">AI assistants</a>.</li>
 <li><strong>Network</strong>: SSH tunnel, SSL mode and certificates, proxy, port forward and commands around the connection.</li>
 <li><strong>Init</strong>: a variables file, a default schema or time zone, and statements that run at every connect.</li>
 </ul>
@@ -96,7 +96,7 @@
 <p>In <strong>General</strong>, the password comes from one of:</p>
 <ul>
 <li><strong>Saved in the keychain</strong>: the system keychain. <strong>Test connection</strong> sends it only to the server it was saved for: if you change the host, the port or the SSH servers on the way, it asks you to type the password for that test. Another database of the same PostgreSQL or MySQL server is not another server.</li>
-<li><strong>Ask every time</strong>: typed at each connection. Agents cannot open such a connection.</li>
+<li><strong>Ask every time</strong>: typed at each connection. AI assistants cannot open such a connection.</li>
 <li><strong>.pgpass file</strong> (PostgreSQL only; the connection&#39;s host, port, database and user pick the line, as libpq does).</li>
 <li><strong>Shell command</strong>: a command that prints the password.</li>
 </ul>
@@ -109,7 +109,7 @@
 <li>Click <strong>Set a master password…</strong>, type it twice (8 characters at least) and confirm.</li>
 <li>To go back to the keychain, click <strong>Turn off…</strong> on the same page. <strong>Lock now</strong> locks at once.</li>
 </ol>
-<p>It cannot be recovered: without it the saved passwords are lost. Agents cannot enter it (see <a href="troubleshooting.html#an-agent-does-not-see-a-connection">Troubleshooting</a>).</p>
+<p>It cannot be recovered: without it the saved passwords are lost. AI assistants cannot enter it (see <a href="troubleshooting.html#an-ai-assistant-does-not-see-a-connection">Troubleshooting</a>).</p>
 <h2 id="tls">TLS</h2>
 <p>On the <strong>Network</strong> page, <strong>SSL mode</strong> takes the libpq values: <code>disable</code>, <code>prefer</code>, <code>require</code>, <code>verify-ca</code> and <code>verify-full</code>. <code>prefer</code> and <code>require</code> encrypt without checking the certificate; <code>verify-ca</code> and <code>verify-full</code> check it, so a <strong>CA certificate (PEM)</strong> may be needed. For servers that authenticate clients by certificate, give the <strong>Client certificate (PEM)</strong> and the <strong>Client key (PEM)</strong> (PostgreSQL and MySQL).</p>
 <h2 id="ssh-tunnel">SSH tunnel</h2>
@@ -152,7 +152,7 @@
           <li><a href="../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../docs/features.html">Features</a></li>
           <li><a href="../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

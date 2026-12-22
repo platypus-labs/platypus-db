@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import and export</a>
 <a href="../safety.html">Work safely: production, read-only, confirmations, masking</a>
 <a href="../projects-sharing.html">Projects and sharing</a>
-<a href="../agents.html">Use PlatypusDB from an agent</a>
+<a href="../agents.html">Use PlatypusDB from an AI assistant</a>
 <a href="../troubleshooting.html">Troubleshooting and FAQ</a>
 <a href="index.html">Databases</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -120,8 +120,8 @@
 <li>No manual commit: <code>MULTI</code>/<code>EXEC</code> is the only transaction.</li>
 <li>No explain, no object DDL, no SQL tools (table editor, ER diagram, schema comparison, query builder, SQL import), no snapshots before changes.</li>
 </ul>
-<h2 id="agents">Agents</h2>
-<p><code>run_query</code> and <code>sample_rows</code> (<code>BROWSE … LIMIT n</code>) work; any command that is not a read is asked about first. The commands that show the server&#39;s credentials (<code>ACL GETUSER</code>, <code>ACL LIST</code>, and a <code>CONFIG GET</code> whose pattern matches a password setting) are refused to read-only agents. Refused on Redis: <code>explain</code>, <code>get_er_diagram</code>, <code>propose_edits</code> and <code>query_across_databases</code>. See <a href="../../agents.html">Agents and the CLI</a>.</p>
+<h2 id="ai-assistants">AI assistants</h2>
+<p><code>run_query</code> and <code>sample_rows</code> (<code>BROWSE … LIMIT n</code>) work; any command that is not a read is asked about first. The commands that show the server&#39;s credentials (<code>ACL GETUSER</code>, <code>ACL LIST</code>, and a <code>CONFIG GET</code> whose pattern matches a password setting) are refused to read-only AI assistants. Refused on Redis: <code>explain</code>, <code>get_er_diagram</code>, <code>propose_edits</code> and <code>query_across_databases</code>. See <a href="../../agents.html">AI assistants and the CLI</a>.</p>
 <h2 id="known-limits">Known limits</h2>
 <ul>
 <li>Older than 6.0: it connects with a warning that some features may not work.</li>
@@ -139,7 +139,7 @@
     <a href="#privileges">Privileges</a>
     <a href="#what-works">What works</a>
     <a href="#what-does-not">What does not</a>
-    <a href="#agents">Agents</a>
+    <a href="#ai-assistants">AI assistants</a>
     <a href="#known-limits">Known limits</a>
     <a href="#tested-on">Tested on</a>
   </aside>
@@ -158,7 +158,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

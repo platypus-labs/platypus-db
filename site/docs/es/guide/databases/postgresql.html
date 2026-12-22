@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar y exportar</a>
 <a href="../safety.html">Trabajar con seguridad: producción, solo lectura, confirmaciones, enmascarado</a>
 <a href="../projects-sharing.html">Proyectos y uso compartido</a>
-<a href="../agents.html">Usar PlatypusDB desde un agente</a>
+<a href="../agents.html">Usar PlatypusDB desde un asistente de IA</a>
 <a href="../troubleshooting.html">Solución de problemas y preguntas frecuentes</a>
 <a href="index.html">Bases de datos</a>
 <a href="postgresql.html" class="sub on" aria-current="page">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -125,7 +125,7 @@
 <li><strong>Qué compilaciones lo tienen.</strong> Los paquetes de Windows (SSPI) y de Linux (GSSAPI, MIT Kerberos). Los de macOS no: ningún Mac lo ha compilado todavía, y el formulario lo dice. La feature de Cargo <code>kerberos</code> de <code>platypus-driver-pg</code> lo activa; sin ella no se enlaza ni se ejecuta nada de Kerberos.</li>
 <li><strong>El cifrado GSS</strong> (<code>hostgssenc</code>, <code>gssencmode</code>) no se usa: usa TLS para cifrar, con líneas <code>hostssl</code> o <code>host</code>. Un <code>krbsrvname</code> en una URL pegada se omite, como cualquier otro parámetro que la app no conoce.</li>
 </ul>
-<p><strong>Poolers.</strong> Detrás de PgBouncer, Supavisor o el pooler de Neon en transaction mode, elige <em>Transaction mode</em> en el formulario (o añade <code>pgbouncer=true</code> a la URL). Las sentencias se ejecutan entonces sin nombre, porque la siguiente transacción puede estar en otra sesión del servidor. El formulario lo sugiere para los hosts que terminan en <code>.pooler.supabase.com</code> y para los hosts de Neon con <code>-pooler</code> en el nombre. En ese modo el depurador de PL/pgSQL está desactivado, y las sesiones de solo lectura de los agentes dependen solo de la comprobación de la sentencia.</p>
+<p><strong>Poolers.</strong> Detrás de PgBouncer, Supavisor o el pooler de Neon en transaction mode, elige <em>Transaction mode</em> en el formulario (o añade <code>pgbouncer=true</code> a la URL). Las sentencias se ejecutan entonces sin nombre, porque la siguiente transacción puede estar en otra sesión del servidor. El formulario lo sugiere para los hosts que terminan en <code>.pooler.supabase.com</code> y para los hosts de Neon con <code>-pooler</code> en el nombre. En ese modo el depurador de PL/pgSQL está desactivado, y las sesiones de solo lectura de los asistentes de IA dependen solo de la comprobación de la sentencia.</p>
 <p>Los otros servidores tienen iconos propios, que solo fijan valores por defecto:</p>
 <div class="table-wrap"><table class="grid">
 <thead><tr><th>Icono</th><th>Valores por defecto que fija</th></tr></thead>
@@ -159,8 +159,8 @@
 <li>Todas las pestañas de administración de arriba, el depurador de PL/pgSQL y las herramientas de esquema (editor de tablas, diagrama ER, comparación).</li>
 </ul>
 <p><strong>CockroachDB y YugabyteDB</strong> se abren con el mismo driver, pero la app detecta de qué servidor se trata, y las herramientas de servidor que dependen de las vistas propias de PostgreSQL se desactivan: sin pestañas de sesiones, bloqueos, panel, sentencias, tablas e índices, parámetros, usuarios ni mantenimiento, y sin depurador. CockroachDB tiene su propio formato de plan (Explain y Explain analyze funcionan) y las importaciones van como sentencias <code>INSERT</code> en lugar de <code>COPY</code>. Una tabla de CockroachDB sin clave se edita por su <code>rowid</code> oculto. TimescaleDB (probado), Supabase, Neon y AlloyDB (no probados contra los servicios) son PostgreSQL para la app, con todo lo anterior; lo que un servicio alojado restringe para tu rol es regla suya.</p>
-<h2 id="agentes">Agentes</h2>
-<p>Los agentes de solo lectura y las conexiones de solo lectura abren la sesión con <code>default_transaction_read_only</code> (PostgreSQL, CockroachDB y YugabyteDB), así que el propio servidor rechaza las escrituras; detrás de un pooler en transaction mode solo cuenta la comprobación de la sentencia. <code>server_activity</code> y <code>top_queries</code> funcionan en PostgreSQL propiamente dicho, no en CockroachDB ni en YugabyteDB. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes y la CLI</a>.</p>
+<h2 id="asistentes-de-ia">Asistentes de IA</h2>
+<p>Los asistentes de IA de solo lectura y las conexiones de solo lectura abren la sesión con <code>default_transaction_read_only</code> (PostgreSQL, CockroachDB y YugabyteDB), así que el propio servidor rechaza las escrituras; detrás de un pooler en transaction mode solo cuenta la comprobación de la sentencia. <code>server_activity</code> y <code>top_queries</code> funcionan en PostgreSQL propiamente dicho, no en CockroachDB ni en YugabyteDB. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Asistentes de IA y la CLI</a>.</p>
 <h2 id="límites-conocidos">Límites conocidos</h2>
 <ul>
 <li>Anterior a la 12: la app conecta y avisa de que algunas funciones pueden no funcionar.</li>
@@ -178,7 +178,7 @@
     <a href="#conectar">Conectar</a>
     <a href="#privilegios">Privilegios</a>
     <a href="#qué-funciona">Qué funciona</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#asistentes-de-ia">Asistentes de IA</a>
     <a href="#límites-conocidos">Límites conocidos</a>
     <a href="#probado-en">Probado en</a>
   </aside>
@@ -197,7 +197,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

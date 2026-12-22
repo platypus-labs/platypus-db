@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar y exportar</a>
 <a href="../safety.html">Trabajar con seguridad: producción, solo lectura, confirmaciones, enmascarado</a>
 <a href="../projects-sharing.html">Proyectos y uso compartido</a>
-<a href="../agents.html">Usar PlatypusDB desde un agente</a>
+<a href="../agents.html">Usar PlatypusDB desde un asistente de IA</a>
 <a href="../troubleshooting.html">Solución de problemas y preguntas frecuentes</a>
 <a href="index.html">Bases de datos</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -124,8 +124,8 @@
 <li><strong>Sin transacciones</strong>: la barra de confirmación manual está oculta; cada sentencia surte efecto por sí sola.</li>
 <li>Sin claves foráneas ni restricciones de unicidad (la clave primaria solo ordena los datos).</li>
 </ul>
-<h2 id="agentes">Agentes</h2>
-<p>Un agente de solo lectura, y una conexión de solo lectura, envían cada sentencia salvo <code>SET</code> con <code>readonly = 1</code>, así que el servidor rechaza las escrituras y las funciones de tabla que llegan a otros servidores o a sus archivos (<code>url</code>, <code>s3</code>, <code>remote</code>, <code>file</code> y similares). La sentencia de un agente también se comprueba contra una lista de funciones de tabla que solo leen datos locales. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes y la CLI</a>. El modo terminal no está disponible: <code>clickhouse-client</code> usa el puerto nativo.</p>
+<h2 id="asistentes-de-ia">Asistentes de IA</h2>
+<p>Un asistente de IA de solo lectura, y una conexión de solo lectura, envían cada sentencia salvo <code>SET</code> con <code>readonly = 1</code>, así que el servidor rechaza las escrituras y las funciones de tabla que llegan a otros servidores o a sus archivos (<code>url</code>, <code>s3</code>, <code>remote</code>, <code>file</code> y similares). La sentencia de un asistente de IA también se comprueba contra una lista de funciones de tabla que solo leen datos locales. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Asistentes de IA y la CLI</a>. El modo terminal no está disponible: <code>clickhouse-client</code> usa el puerto nativo.</p>
 <h2 id="límites-conocidos">Límites conocidos</h2>
 <ul>
 <li>HTTP sin cifrar salvo que el modo sea <code>require</code> o más estricto: el <code>prefer</code> por defecto no cifra.</li>
@@ -142,7 +142,7 @@
     <a href="#privilegios">Privilegios</a>
     <a href="#qué-funciona">Qué funciona</a>
     <a href="#qué-no-funciona">Qué no funciona</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#asistentes-de-ia">Asistentes de IA</a>
     <a href="#límites-conocidos">Límites conocidos</a>
     <a href="#probado-en">Probado en</a>
   </aside>
@@ -161,7 +161,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

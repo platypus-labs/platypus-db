@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import et export</a>
 <a href="../safety.html">Travailler en sécurité : production, lecture seule, confirmations, masquage</a>
 <a href="../projects-sharing.html">Projets et partage</a>
-<a href="../agents.html">Utiliser PlatypusDB depuis un agent</a>
+<a href="../agents.html">Utiliser PlatypusDB depuis un assistant IA</a>
 <a href="../troubleshooting.html">Dépannage et FAQ</a>
 <a href="index.html">Bases de données</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -117,8 +117,8 @@
 <li>La recherche de métadonnées, le DDL des objets, les outils de schéma. DuckDB modifie peu de choses sur place, donc changer une table la recrée et copie ses lignes.</li>
 <li>Les imports passent par l&#39;appender de DuckDB, dans la transaction de la session.</li>
 </ul>
-<h2 id="agents">Agents</h2>
-<p>Un agent en lecture seule, et une connexion en lecture seule, ouvrent le fichier de base de données en lecture seule, quand aucune autre session de l&#39;application ne le tient déjà ouvert ; une base de données en mémoire ou un fichier de données n&#39;est jamais en lecture seule, et la vérification de l&#39;instruction y arrête les écritures. Les sessions DuckDB des agents ne peuvent ni lire ni écrire d&#39;autres fichiers ni charger d&#39;extensions, et ferment le fichier après chaque appel pour que l&#39;application puisse l&#39;ouvrir. <code>query_across_databases</code> s&#39;exécute dans un DuckDB à part que l&#39;application télécharge comme celui-ci. Voir <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agents et la CLI</a>.</p>
+<h2 id="assistants-ia">Assistants IA</h2>
+<p>Un assistant IA en lecture seule, et une connexion en lecture seule, ouvrent le fichier de base de données en lecture seule, quand aucune autre session de l&#39;application ne le tient déjà ouvert ; une base de données en mémoire ou un fichier de données n&#39;est jamais en lecture seule, et la vérification de l&#39;instruction y arrête les écritures. Les sessions DuckDB des assistants IA ne peuvent ni lire ni écrire d&#39;autres fichiers ni charger d&#39;extensions, et ferment le fichier après chaque appel pour que l&#39;application puisse l&#39;ouvrir. <code>query_across_databases</code> s&#39;exécute dans un DuckDB à part que l&#39;application télécharge comme celui-ci. Voir <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistants IA et la CLI</a>.</p>
 <h2 id="limites-connues">Limites connues</h2>
 <ul>
 <li>Les fichiers Excel sont lus avec le lecteur propre de l&#39;application, pas avec l&#39;extension Excel de DuckDB.</li>
@@ -135,7 +135,7 @@
     <a href="#connexion">Connexion</a>
     <a href="#privilèges">Privilèges</a>
     <a href="#ce-qui-fonctionne">Ce qui fonctionne</a>
-    <a href="#agents">Agents</a>
+    <a href="#assistants-ia">Assistants IA</a>
     <a href="#limites-connues">Limites connues</a>
     <a href="#testé-sur">Testé sur</a>
   </aside>
@@ -154,7 +154,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

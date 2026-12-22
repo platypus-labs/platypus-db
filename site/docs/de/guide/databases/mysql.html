@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import und Export</a>
 <a href="../safety.html">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="../projects-sharing.html">Projekte und Teilen</a>
-<a href="../agents.html">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="../agents.html">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="../troubleshooting.html">Fehlerbehebung und FAQ</a>
 <a href="index.html">Datenbanken</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -125,8 +125,8 @@
 <li>Importe nutzen <code>LOAD DATA LOCAL</code>, wenn der Server es erlaubt (<code>local_infile</code> an), sonst <code>INSERT</code>-Anweisungen.</li>
 <li>Fehler nennen den Server, von dem sie kommen, z. B. <code>Unknown column &#39;x&#39; in &#39;field list&#39; (MySQL 5.7.44)</code>.</li>
 </ul>
-<h2 id="agenten">Agenten</h2>
-<p>Schreibgeschützte Agenten und schreibgeschützte Verbindungen führen <code>SET SESSION TRANSACTION READ ONLY</code> aus, und ihre Abfragen laufen in einer schreibgeschützten Transaktion. <code>server_activity</code> und <code>top_queries</code> funktionieren. Eine <code>@variable</code>, temporäre Tabelle oder ein <code>SET</code> von MySQL oder MariaDB, das ein Agent-Aufruf gemacht hat, ist im nächsten noch da. Siehe <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agenten und die CLI</a>.</p>
+<h2 id="ki-assistenten">KI-Assistenten</h2>
+<p>Schreibgeschützte KI-Assistenten und schreibgeschützte Verbindungen führen <code>SET SESSION TRANSACTION READ ONLY</code> aus, und ihre Abfragen laufen in einer schreibgeschützten Transaktion. <code>server_activity</code> und <code>top_queries</code> funktionieren. Eine <code>@variable</code>, temporäre Tabelle oder ein <code>SET</code> von MySQL oder MariaDB, das ein KI-Assistent-Aufruf gemacht hat, ist im nächsten noch da. Siehe <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">KI-Assistenten und die CLI</a>.</p>
 <h2 id="bekannte-grenzen">Bekannte Grenzen</h2>
 <ul>
 <li>Älter als MySQL 5.7 oder MariaDB 10.6: Die App verbindet sich mit einer Warnung, dass manche Funktionen vielleicht nicht gehen.</li>
@@ -143,7 +143,7 @@
     <a href="#verbinden">Verbinden</a>
     <a href="#berechtigungen">Berechtigungen</a>
     <a href="#was-funktioniert">Was funktioniert</a>
-    <a href="#agenten">Agenten</a>
+    <a href="#ki-assistenten">KI-Assistenten</a>
     <a href="#bekannte-grenzen">Bekannte Grenzen</a>
     <a href="#getestet-auf">Getestet auf</a>
   </aside>
@@ -162,7 +162,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

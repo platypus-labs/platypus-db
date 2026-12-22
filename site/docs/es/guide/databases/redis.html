@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar y exportar</a>
 <a href="../safety.html">Trabajar con seguridad: producción, solo lectura, confirmaciones, enmascarado</a>
 <a href="../projects-sharing.html">Proyectos y uso compartido</a>
-<a href="../agents.html">Usar PlatypusDB desde un agente</a>
+<a href="../agents.html">Usar PlatypusDB desde un asistente de IA</a>
 <a href="../troubleshooting.html">Solución de problemas y preguntas frecuentes</a>
 <a href="index.html">Bases de datos</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -120,8 +120,8 @@
 <li>Sin confirmación manual: <code>MULTI</code>/<code>EXEC</code> es la única transacción.</li>
 <li>Sin explain, sin DDL de objetos, sin herramientas SQL (editor de tablas, diagrama ER, comparación de esquemas, constructor de consultas, importación SQL), sin instantáneas antes de cambios.</li>
 </ul>
-<h2 id="agentes">Agentes</h2>
-<p><code>run_query</code> y <code>sample_rows</code> (<code>BROWSE … LIMIT n</code>) funcionan; cualquier comando que no sea de lectura se pregunta antes. Los comandos que muestran las credenciales del servidor (<code>ACL GETUSER</code>, <code>ACL LIST</code>, y un <code>CONFIG GET</code> cuyo patrón coincide con un ajuste de contraseña) se rechazan a los agentes de solo lectura. Rechazados en Redis: <code>explain</code>, <code>get_er_diagram</code>, <code>propose_edits</code> y <code>query_across_databases</code>. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes y la CLI</a>.</p>
+<h2 id="asistentes-de-ia">Asistentes de IA</h2>
+<p><code>run_query</code> y <code>sample_rows</code> (<code>BROWSE … LIMIT n</code>) funcionan; cualquier comando que no sea de lectura se pregunta antes. Los comandos que muestran las credenciales del servidor (<code>ACL GETUSER</code>, <code>ACL LIST</code>, y un <code>CONFIG GET</code> cuyo patrón coincide con un ajuste de contraseña) se rechazan a los asistentes de IA de solo lectura. Rechazados en Redis: <code>explain</code>, <code>get_er_diagram</code>, <code>propose_edits</code> y <code>query_across_databases</code>. Consulta <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Asistentes de IA y la CLI</a>.</p>
 <h2 id="límites-conocidos">Límites conocidos</h2>
 <ul>
 <li>Anterior a la 6.0: conecta con un aviso de que algunas funciones pueden no funcionar.</li>
@@ -139,7 +139,7 @@
     <a href="#privilegios">Privilegios</a>
     <a href="#qué-funciona">Qué funciona</a>
     <a href="#qué-no-funciona">Qué no funciona</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#asistentes-de-ia">Asistentes de IA</a>
     <a href="#límites-conocidos">Límites conocidos</a>
     <a href="#probado-en">Probado en</a>
   </aside>
@@ -158,7 +158,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

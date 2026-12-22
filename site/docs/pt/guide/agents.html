@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PlatypusDB · Usar o PlatypusDB a partir de um agente</title>
+  <title>PlatypusDB · Usar o PlatypusDB a partir de um assistente de IA</title>
   <meta name="description" content="O Claude Code, o Codex, o Cursor e outros clientes MCP podem usar suas conexões salvas pelo servidor MCP do PlatypusDB. Esta página é o caminho curto; cada…">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0d0f">
@@ -51,13 +51,13 @@
 <a href="import-export.html">Importar e exportar</a>
 <a href="safety.html">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="projects-sharing.html">Projetos e compartilhamento</a>
-<a href="agents.html" class="on" aria-current="page">Usar o PlatypusDB a partir de um agente</a>
+<a href="agents.html" class="on" aria-current="page">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="troubleshooting.html">Solução de problemas e FAQ</a>
 <a href="databases/index.html">Bancos de dados</a>
 <h6>Reference</h6>
 <a href="../../features.html">Features</a>
 <a href="../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../plugins.html">Plugins</a>
 <a href="../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -71,39 +71,39 @@
   </nav>
 
   <article>
-    <div class="crumbs">Docs / Usar o PlatypusDB a partir de um agente</div>
+    <div class="crumbs">Docs / Usar o PlatypusDB a partir de um assistente de IA</div>
     <nav class="crumbs" aria-label="Languages"><a href="../../guide/agents.html" lang="en" hreflang="en">English</a> · <a href="../../de/guide/agents.html" lang="de" hreflang="de">Deutsch</a> · <a href="../../es/guide/agents.html" lang="es" hreflang="es">Español</a> · <a href="../../fr/guide/agents.html" lang="fr" hreflang="fr">Français</a> · <a href="../../it/guide/agents.html" lang="it" hreflang="it">Italiano</a> · <span lang="pt">Português</span> · <a href="../../zh/guide/agents.html" lang="zh" hreflang="zh">中文</a></nav>
 <p><a href="index.html">← Guia do usuário</a></p>
-<h1 id="usar-o-platypusdb-a-partir-de-um-agente">Usar o PlatypusDB a partir de um agente</h1>
+<h1 id="usar-o-platypusdb-a-partir-de-um-assistente-de-ia">Usar o PlatypusDB a partir de um assistente de IA</h1>
 <p>O Claude Code, o Codex, o Cursor e outros clientes MCP podem usar suas conexões salvas pelo servidor MCP do PlatypusDB. Esta página é o caminho curto; cada ferramenta, limite e configuração está na referência, <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">AGENTS.md</a>.</p>
-<h2 id="conectar-um-agente">Conectar um agente</h2>
+<h2 id="conectar-um-assistente-de-ia">Conectar um assistente de IA</h2>
 <ol>
-<li>Abra as Configurações (<code>Ctrl+,</code>) › <strong>Agentes</strong> › <strong>Configuração</strong>.</li>
+<li>Abra as Configurações (<code>Ctrl+,</code>) › <strong>Assistentes de IA</strong> › <strong>Configuração</strong>.</li>
 <li>Encontre o seu cliente na lista (Claude Desktop, Claude Code, Codex, Cursor, Windsurf, Antigravity, Gemini CLI). Clique em <strong>Instalar</strong>: o app pergunta, salva uma cópia do arquivo do cliente ao lado dele e escreve o servidor nele. Para um cliente que não está na lista, copie a entrada à mão da mesma página.</li>
 <li>Reinicie o cliente. Ele inicia o próprio PlatypusDB com <code>--mcp</code>; nenhuma janela se abre, e o app não precisa estar aberto para leitura.</li>
 </ol>
 <h2 id="escolher-o-que-cada-conexão-permite">Escolher o que cada conexão permite</h2>
-<p>Configurações, Agentes, a página Segurança</p>
+<p>Configurações, Assistentes de IA, a página Segurança</p>
 <ol>
-<li>Configurações › <strong>Agentes</strong> › <strong>Segurança</strong> lista as suas conexões. O formulário de cada conexão tem a mesma escolha, em <strong>Agentes</strong>, na página <strong>Aparência e segurança</strong>.</li>
+<li>Configurações › <strong>Assistentes de IA</strong> › <strong>Segurança</strong> lista as suas conexões. O formulário de cada conexão tem a mesma escolha, em <strong>Assistentes de IA</strong>, na página <strong>Aparência e segurança</strong>.</li>
 <li>Escolha <strong>Desativado</strong>, <strong>Somente leitura</strong> (o padrão) ou <strong>Leitura e gravação</strong>.</li>
 </ol>
 <p>As conexões de produção e as somente leitura nunca passam de somente leitura: o painel diz &quot;Indisponível: as ligações de produção e só de leitura permanecem só de leitura.&quot; Uma conexão nova vinda de um projeto compartilhado começa em <strong>Desativado</strong> no seu computador.</p>
 <h2 id="limites-e-mascaramento">Limites e mascaramento</h2>
 <ul>
-<li>Em <strong>Segurança</strong>, <strong>Limites para agentes</strong> define, por conexão, um teto para as linhas, os bytes e os segundos de um resultado ou de uma instrução, as chamadas por minuto, e as linhas estimadas ou o custo do plano de uma leitura; acima disso, a leitura é recusada junto com o seu plano. Vazio significa sem limite além dos tetos fixos.</li>
-<li>As colunas sensíveis aparecem como <code>••••••</code> para os agentes, como na grade durante o mascaramento. Marque <strong>Mostrar aos agentes os valores das colunas sensíveis</strong> em uma conexão para mostrá-los. Veja <a href="safety.html">Segurança</a>.</li>
+<li>Em <strong>Segurança</strong>, <strong>Limites para assistentes de IA</strong> define, por conexão, um teto para as linhas, os bytes e os segundos de um resultado ou de uma instrução, as chamadas por minuto, e as linhas estimadas ou o custo do plano de uma leitura; acima disso, a leitura é recusada junto com o seu plano. Vazio significa sem limite além dos tetos fixos.</li>
+<li>As colunas sensíveis aparecem como <code>••••••</code> para os assistentes de IA, como na grade durante o mascaramento. Marque <strong>Mostrar aos assistentes de IA os valores das colunas sensíveis</strong> em uma conexão para mostrá-los. Veja <a href="safety.html">Segurança</a>.</li>
 </ul>
 <h2 id="as-alterações-esperam-por-você">As alterações esperam por você</h2>
-<p>Em uma conexão <strong>Leitura e gravação</strong>, cada alteração que um agente quer executar abre uma caixa de diálogo no app com a instrução, nas cores do editor e formatada nos bancos de dados SQL (<strong>Mostrar como o agente enviou</strong> mostra o texto que é executado, ao pé da letra), as linhas que o banco de dados espera alterar e o plano dela. Clique em <strong>Recusar</strong> (o agente lê o seu motivo), <strong>Permitir uma vez</strong> ou <strong>Permitir nesta sessão</strong>. Depois de cinco minutos sem resposta, ela é recusada, e com o app fechado as alterações são recusadas. Configurações › <strong>Segurança</strong> › <strong>Perguntar antes que os agentes alterem dados</strong> desativa as perguntas.</p>
-<p>Um agente também pode propor, sem executar nada:</p>
+<p>Em uma conexão <strong>Leitura e gravação</strong>, cada alteração que um assistente de IA quer executar abre uma caixa de diálogo no app com a instrução, nas cores do editor e formatada nos bancos de dados SQL (<strong>Mostrar como o assistente de IA enviou</strong> mostra o texto que é executado, ao pé da letra), as linhas que o banco de dados espera alterar e o plano dela. Clique em <strong>Recusar</strong> (o assistente de IA lê o seu motivo), <strong>Permitir uma vez</strong> ou <strong>Permitir nesta sessão</strong>. Depois de cinco minutos sem resposta, ela é recusada, e com o app fechado as alterações são recusadas. Configurações › <strong>Segurança</strong> › <strong>Perguntar antes que os assistentes de IA alterem dados</strong> desativa as perguntas.</p>
+<p>Um assistente de IA também pode propor, sem executar nada:</p>
 <ul>
 <li>SQL com <code>propose_sql</code>: ele abre em uma nova aba do editor, para você ler e executar.</li>
 <li>Linhas para inserir, atualizar ou excluir com <code>propose_edits</code>: a tabela abre no seu visualizador de dados com elas como alterações pendentes, para você salvar ou descartar (veja <a href="edit-data.html">Editar dados</a>).</li>
 </ul>
-<h2 id="ver-o-que-os-agentes-fizeram">Ver o que os agentes fizeram</h2>
-<p>Configurações › <strong>Agentes</strong> › <strong>Atividade</strong> lista cada chamada de ferramenta por sessão, com um filtro e <strong>Exportar CSV</strong>. As consultas deles estão no histórico, com o nome do agente.</p>
-<p>Acima da lista, <strong>Resumo por agente e sessão</strong> (recolhido até você abri-lo) soma as chamadas que os filtros selecionam: uma linha por agente e, abaixo dela, uma por sessão, com o período, as chamadas, as tabelas lidas, as linhas devolvidas, as alterações permitidas, as alterações recusadas e os erros. <strong>Exportar Markdown</strong> e <strong>Exportar HTML</strong> o salvam como um documento para compartilhar; o HTML é um só arquivo, sem script e sem nada carregado de fora.</p>
+<h2 id="ver-o-que-os-assistentes-de-ia-fizeram">Ver o que os assistentes de IA fizeram</h2>
+<p>Configurações › <strong>Assistentes de IA</strong> › <strong>Atividade</strong> lista cada chamada de ferramenta por sessão, com um filtro e <strong>Exportar CSV</strong>. As consultas deles estão no histórico, com o nome do assistente de IA.</p>
+<p>Acima da lista, <strong>Resumo por assistente de IA e sessão</strong> (recolhido até você abri-lo) soma as chamadas que os filtros selecionam: uma linha por assistente de IA e, abaixo dela, uma por sessão, com o período, as chamadas, as tabelas lidas, as linhas devolvidas, as alterações permitidas, as alterações recusadas e os erros. <strong>Exportar Markdown</strong> e <strong>Exportar HTML</strong> o salvam como um documento para compartilhar; o HTML é um só arquivo, sem script e sem nada carregado de fora.</p>
 <ul>
 <li>Uma <strong>sessão</strong> é uma inicialização do servidor MCP, como o log registra (um cliente que fica conectado por dias é uma sessão).</li>
 <li>Uma <strong>alteração</strong> é uma instrução que muda dados ou o schema. Ela é <em>permitida</em> quando foi executada e <em>recusada</em> quando o acesso da conexão, uma configuração de segurança ou a sua resposta no app disse não. Uma instrução que falhou por outro motivo conta apenas como erro.</li>
@@ -112,16 +112,16 @@
 <li>As chamadas feitas antes de esta versão registrar esses números mostram <strong>–</strong>, nunca um 0; os outros números contam só as chamadas que os têm, e o resumo diz isso.</li>
 </ul>
 <h2 id="quando-não-funciona">Quando não funciona</h2>
-<p>Veja <a href="troubleshooting.html#um-agente-não-vê-uma-conexão">Solução de problemas</a>.</p>
+<p>Veja <a href="troubleshooting.html#um-assistente-de-ia-não-vê-uma-conexão">Solução de problemas</a>.</p>
   </article>
 
   <aside class="toc-r">
     <div class="lbl">On this page</div>
-    <a href="#conectar-um-agente">Conectar um agente</a>
+    <a href="#conectar-um-assistente-de-ia">Conectar um assistente de IA</a>
     <a href="#escolher-o-que-cada-conexão-permite">Escolher o que cada conexão permite</a>
     <a href="#limites-e-mascaramento">Limites e mascaramento</a>
     <a href="#as-alterações-esperam-por-você">As alterações esperam por você</a>
-    <a href="#ver-o-que-os-agentes-fizeram">Ver o que os agentes fizeram</a>
+    <a href="#ver-o-que-os-assistentes-de-ia-fizeram">Ver o que os assistentes de IA fizeram</a>
     <a href="#quando-não-funciona">Quando não funciona</a>
   </aside>
 </main>
@@ -139,7 +139,7 @@
           <li><a href="../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../docs/features.html">Features</a></li>
           <li><a href="../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

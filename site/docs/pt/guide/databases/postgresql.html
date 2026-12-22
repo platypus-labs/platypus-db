@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importar e exportar</a>
 <a href="../safety.html">Trabalhar com segurança: produção, somente leitura, confirmações, mascaramento</a>
 <a href="../projects-sharing.html">Projetos e compartilhamento</a>
-<a href="../agents.html">Usar o PlatypusDB a partir de um agente</a>
+<a href="../agents.html">Usar o PlatypusDB a partir de um assistente de IA</a>
 <a href="../troubleshooting.html">Solução de problemas e FAQ</a>
 <a href="index.html">Bancos de dados</a>
 <a href="postgresql.html" class="sub on" aria-current="page">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -125,7 +125,7 @@
 <li><strong>Quais builds o têm.</strong> Os pacotes do Windows (SSPI) e do Linux (GSSAPI, MIT Kerberos). Os do macOS não: nenhum Mac o compilou ainda, e o formulário diz isso. O recurso Cargo <code>kerberos</code> do <code>platypus-driver-pg</code> o ativa; sem ele, nada do Kerberos é ligado ou executado.</li>
 <li><strong>A criptografia GSS</strong> (<code>hostgssenc</code>, <code>gssencmode</code>) não é usada: use TLS para criptografar, com linhas <code>hostssl</code> ou <code>host</code>. Um <code>krbsrvname</code> em uma URL colada é deixado de fora, como qualquer outro parâmetro que o app não conhece.</li>
 </ul>
-<p><strong>Poolers.</strong> Atrás do PgBouncer, do Supavisor ou do pooler do Neon em modo de transação, escolha <em>Transaction mode</em> no formulário (ou adicione <code>pgbouncer=true</code> à URL). As instruções então rodam sem nome, porque a próxima transação pode estar em outra sessão do servidor. O formulário sugere isso para hosts terminados em <code>.pooler.supabase.com</code> e para hosts do Neon com <code>-pooler</code> no nome. Nesse modo o depurador PL/pgSQL fica desativado, e as sessões somente leitura dos agentes dependem só da verificação da instrução.</p>
+<p><strong>Poolers.</strong> Atrás do PgBouncer, do Supavisor ou do pooler do Neon em modo de transação, escolha <em>Transaction mode</em> no formulário (ou adicione <code>pgbouncer=true</code> à URL). As instruções então rodam sem nome, porque a próxima transação pode estar em outra sessão do servidor. O formulário sugere isso para hosts terminados em <code>.pooler.supabase.com</code> e para hosts do Neon com <code>-pooler</code> no nome. Nesse modo o depurador PL/pgSQL fica desativado, e as sessões somente leitura dos assistentes de IA dependem só da verificação da instrução.</p>
 <p>Os outros servidores têm tiles próprios, que só definem padrões:</p>
 <div class="table-wrap"><table class="grid">
 <thead><tr><th>Tile</th><th>Padrões que ele define</th></tr></thead>
@@ -159,8 +159,8 @@
 <li>Todas as abas de administração acima, o depurador PL/pgSQL e as ferramentas de schema (editor de tabelas, diagrama ER, comparação).</li>
 </ul>
 <p><strong>CockroachDB e YugabyteDB</strong> abrem com o mesmo driver, mas o app descobre qual servidor é, e as ferramentas de servidor que dependem das views do próprio PostgreSQL ficam desativadas: nada de abas de sessões, locks, painel, instruções, tabelas e índices, parâmetros, usuários ou manutenção, e nada de depurador. O CockroachDB tem o próprio formato de plano (Explain e Explain analyze funcionam) e as importações vão como instruções <code>INSERT</code> em vez de <code>COPY</code>. Uma tabela do CockroachDB sem chave é editada pelo seu <code>rowid</code> oculto. TimescaleDB (testado), Supabase, Neon e AlloyDB (não testados contra os serviços) são PostgreSQL para o app, com tudo o que está acima; o que um serviço hospedado restringe para o seu papel é regra dele.</p>
-<h2 id="agentes">Agentes</h2>
-<p>Agentes somente leitura e conexões somente leitura abrem a sessão com <code>default_transaction_read_only</code> (PostgreSQL, CockroachDB e YugabyteDB), então o próprio servidor recusa gravações; atrás de um pooler em modo de transação, só a verificação da instrução o faz. <code>server_activity</code> e <code>top_queries</code> funcionam no PostgreSQL propriamente dito, não no CockroachDB nem no YugabyteDB. Veja <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agentes e a CLI</a>.</p>
+<h2 id="assistentes-de-ia">Assistentes de IA</h2>
+<p>Assistentes de IA somente leitura e conexões somente leitura abrem a sessão com <code>default_transaction_read_only</code> (PostgreSQL, CockroachDB e YugabyteDB), então o próprio servidor recusa gravações; atrás de um pooler em modo de transação, só a verificação da instrução o faz. <code>server_activity</code> e <code>top_queries</code> funcionam no PostgreSQL propriamente dito, não no CockroachDB nem no YugabyteDB. Veja <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistentes de IA e a CLI</a>.</p>
 <h2 id="limites-conhecidos">Limites conhecidos</h2>
 <ul>
 <li>Anterior ao 12: o app conecta e avisa que alguns recursos podem não funcionar.</li>
@@ -178,7 +178,7 @@
     <a href="#conectar">Conectar</a>
     <a href="#privilégios">Privilégios</a>
     <a href="#o-que-funciona">O que funciona</a>
-    <a href="#agentes">Agentes</a>
+    <a href="#assistentes-de-ia">Assistentes de IA</a>
     <a href="#limites-conhecidos">Limites conhecidos</a>
     <a href="#testado-em">Testado em</a>
   </aside>
@@ -197,7 +197,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

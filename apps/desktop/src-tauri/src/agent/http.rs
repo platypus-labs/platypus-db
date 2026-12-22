@@ -122,7 +122,7 @@ async fn handle(
     if !authorized(&request, &token) {
         return Ok(text(
             StatusCode::UNAUTHORIZED,
-            "a wrong or missing token: see Settings › Agents in PlatypusDB",
+            "a wrong or missing token: see Settings › AI assistants in PlatypusDB",
         ));
     }
     let path = request.uri().path();

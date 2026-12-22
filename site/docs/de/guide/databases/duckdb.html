@@ -51,7 +51,7 @@
 <a href="../import-export.html">Import und Export</a>
 <a href="../safety.html">Sicher arbeiten: Produktion, Schreibschutz, Bestätigungen, Maskierung</a>
 <a href="../projects-sharing.html">Projekte und Teilen</a>
-<a href="../agents.html">PlatypusDB von einem Agenten aus nutzen</a>
+<a href="../agents.html">PlatypusDB von einem KI-Assistenten aus nutzen</a>
 <a href="../troubleshooting.html">Fehlerbehebung und FAQ</a>
 <a href="index.html">Datenbanken</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -117,8 +117,8 @@
 <li>Metadatensuche, Objekt-DDL, Schema-Tools. DuckDB ändert wenig an Ort und Stelle, daher legt das Ändern einer Tabelle sie neu an und kopiert ihre Zeilen.</li>
 <li>Importe laufen über den Appender von DuckDB, in der Transaktion der Sitzung.</li>
 </ul>
-<h2 id="agenten">Agenten</h2>
-<p>Ein schreibgeschützter Agent und eine schreibgeschützte Verbindung öffnen die Datenbankdatei nur lesend, wenn keine andere Sitzung der App sie schon offen hält; eine In-Memory-Datenbank oder eine Datendatei ist nie schreibgeschützt, und die Prüfung der Anweisung hält dort Schreibzugriffe auf. Die DuckDB-Sitzungen der Agenten können weder andere Dateien lesen oder schreiben noch Erweiterungen laden und schließen die Datei nach jedem Aufruf, damit die App sie öffnen kann. <code>query_across_databases</code> läuft in einem eigenen DuckDB, das die App wie dieses herunterlädt. Siehe <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agenten und die CLI</a>.</p>
+<h2 id="ki-assistenten">KI-Assistenten</h2>
+<p>Ein schreibgeschützter KI-Assistent und eine schreibgeschützte Verbindung öffnen die Datenbankdatei nur lesend, wenn keine andere Sitzung der App sie schon offen hält; eine In-Memory-Datenbank oder eine Datendatei ist nie schreibgeschützt, und die Prüfung der Anweisung hält dort Schreibzugriffe auf. Die DuckDB-Sitzungen der KI-Assistenten können weder andere Dateien lesen oder schreiben noch Erweiterungen laden und schließen die Datei nach jedem Aufruf, damit die App sie öffnen kann. <code>query_across_databases</code> läuft in einem eigenen DuckDB, das die App wie dieses herunterlädt. Siehe <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">KI-Assistenten und die CLI</a>.</p>
 <h2 id="bekannte-grenzen">Bekannte Grenzen</h2>
 <ul>
 <li>Excel-Dateien werden mit dem eigenen Leser der App gelesen, nicht mit der Excel-Erweiterung von DuckDB.</li>
@@ -135,7 +135,7 @@
     <a href="#verbinden">Verbinden</a>
     <a href="#berechtigungen">Berechtigungen</a>
     <a href="#was-funktioniert">Was funktioniert</a>
-    <a href="#agenten">Agenten</a>
+    <a href="#ki-assistenten">KI-Assistenten</a>
     <a href="#bekannte-grenzen">Bekannte Grenzen</a>
     <a href="#getestet-auf">Getestet auf</a>
   </aside>
@@ -154,7 +154,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">

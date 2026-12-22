@@ -51,7 +51,7 @@
 <a href="../import-export.html">Importare ed esportare</a>
 <a href="../safety.html">Lavorare in sicurezza: produzione, sola lettura, conferme, mascheramento</a>
 <a href="../projects-sharing.html">Progetti e condivisione</a>
-<a href="../agents.html">Usare PlatypusDB da un agente</a>
+<a href="../agents.html">Usare PlatypusDB da un assistente AI</a>
 <a href="../troubleshooting.html">Risoluzione dei problemi e FAQ</a>
 <a href="index.html">Database</a>
 <a href="postgresql.html" class="sub">PostgreSQL</a>
@@ -71,7 +71,7 @@
 <h6>Reference</h6>
 <a href="../../../features.html">Features</a>
 <a href="../../../shortcuts.html">Keyboard shortcuts</a>
-<a href="../../../agents.html">Agents (MCP) and the CLI</a>
+<a href="../../../agents.html">AI assistants (MCP) and the CLI</a>
 <a href="../../../plugins.html">Plugins</a>
 <a href="../../../connections-file.html">The connections file (.platypusconn)</a>
 <h6>On GitHub</h6>
@@ -124,8 +124,8 @@
 <li><strong>Nessuna modifica dei dati nella griglia</strong>: un salvataggio controlla ogni modifica in una transazione, e queste connessioni non ne hanno. I risultati restano in sola lettura; usa SQL per le modifiche.</li>
 <li>La modalità terminale non è disponibile.</li>
 </ul>
-<h2 id="agenti">Agenti</h2>
-<p><code>run_query</code>, <code>sample_rows</code> e gli altri strumenti funzionano, nei limiti dei controlli. Senza una sessione in sola lettura lato server, gli agenti in sola lettura si affidano al solo controllo delle istruzioni. Le istruzioni che agiscono al di fuori di esso vengono chieste prima di girare: <code>query()</code> di Trino e le funzioni <code>SYSTEM$</code> di Snowflake. Vedi <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Agenti e la CLI</a>.</p>
+<h2 id="assistenti-ai">Assistenti AI</h2>
+<p><code>run_query</code>, <code>sample_rows</code> e gli altri strumenti funzionano, nei limiti dei controlli. Senza una sessione in sola lettura lato server, gli assistenti AI in sola lettura si affidano al solo controllo delle istruzioni. Le istruzioni che agiscono al di fuori di esso vengono chieste prima di girare: <code>query()</code> di Trino e le funzioni <code>SYSTEM$</code> di Snowflake. Vedi <a href="https://github.com/platypus-labs/platypus-db/blob/main/AGENTS.md">Assistenti AI e la CLI</a>.</p>
 <h2 id="limiti-noti">Limiti noti</h2>
 <ul>
 <li>Un accesso a un warehouse cloud diverso dai campi qui sopra (coppia di chiavi, single sign-on) non è nel modulo; il driver generico accetta le opzioni proprie del driver.</li>
@@ -143,7 +143,7 @@
     <a href="#privilegi">Privilegi</a>
     <a href="#cosa-funziona">Cosa funziona</a>
     <a href="#cosa-non-funziona">Cosa non funziona</a>
-    <a href="#agenti">Agenti</a>
+    <a href="#assistenti-ai">Assistenti AI</a>
     <a href="#limiti-noti">Limiti noti</a>
     <a href="#testato-su">Testato su</a>
   </aside>
@@ -162,7 +162,7 @@
           <li><a href="../../../../docs/guide/index.html">User guide</a></li>
           <li><a href="../../../../docs/features.html">Features</a></li>
           <li><a href="../../../../docs/shortcuts.html">Shortcuts</a></li>
-          <li><a href="../../../../docs/agents.html">Agents and the CLI</a></li>
+          <li><a href="../../../../docs/agents.html">AI assistants and the CLI</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-project">
