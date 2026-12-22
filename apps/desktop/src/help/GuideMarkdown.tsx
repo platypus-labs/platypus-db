@@ -3,7 +3,7 @@ import { type Block, type Inline, parseMarkdown } from "./markdown";
 import { classifyLink, imagePath, type LinkTarget } from "./pages";
 
 interface Context {
-  /** The page being shown: relative links and images are read from there. */
+  /** The page being shown, or its repository path when it is a translation: relative links and images are read from there. */
   page: string;
   images: Record<string, string>;
   onLink: (target: LinkTarget) => void;

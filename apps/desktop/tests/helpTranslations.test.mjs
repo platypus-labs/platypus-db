@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { parseMarkdown } from "../src/help/markdown.ts";
-import { titleOf, translationOf, withTranslations } from "../src/help/pages.ts";
+import { classifyLink, imagePath, titleOf, translationOf, translationPath, withTranslations } from "../src/help/pages.ts";
 
 test("a translated page is named by its language and the key of its English page", () => {
   assert.deepEqual(translationOf("docs/user/translations/it/guide/getting-started.md"), { lang: "it", key: "getting-started" });
@@ -21,6 +21,17 @@ test("a translated page replaces the English one; the rest stays English", () =>
   assert.deepEqual(withTranslations(english, {}), english);
   // A translation of a page that has no English original is not shown.
   assert.deepEqual(withTranslations(english, { gone: "# Altro" }), english);
+});
+
+test("the links and images of a translated page are read from where it is", () => {
+  const from = translationPath("it", "getting-started");
+  assert.equal(imagePath(from, "../../../../screenshots/guide/welcome.png"), "docs/screenshots/guide/welcome.png");
+  const key = (page, href) => classifyLink(translationPath("it", page), href).key;
+  assert.equal(key("getting-started", "connect.md#tls"), "connect");
+  assert.equal(key("getting-started", "databases/"), "databases/README");
+  assert.equal(key("databases/mysql", "../connect.md"), "connect");
+  const reference = classifyLink(from, "../../../FEATURES.md");
+  assert.deepEqual([reference.key, reference.path], [null, "docs/user/FEATURES.md"]);
 });
 
 test("the title of a translated page is its own, and its source line is not shown", () => {

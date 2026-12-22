@@ -93,6 +93,9 @@ export function translationOf(path: string): { lang: string; key: string } | nul
   return m && key ? { lang: m[1]!, key } : null;
 }
 
+/** The repository path of the translation of page `key` into `lang`: its links are relative to it. */
+export const translationPath = (lang: string, key: string) => `docs/user/translations/${lang}/guide/${key}.md`;
+
 /** The pages to show: the English ones, each replaced by its translation when there is one. */
 export const withTranslations = (english: Record<string, string>, translated: Record<string, string>): Record<string, string> => ({
   ...english,
@@ -112,7 +115,8 @@ export function classifyLink(from: string, href: string): LinkTarget {
   if (path === null) return { kind: "none" };
   const isPage = path.endsWith("/") || path.endsWith(".md") || !/\.[a-z0-9]+$/i.test(path);
   if (!isPage) return { kind: "none" };
-  return { kind: "page", key: pageKeyOf(path), path: path.endsWith("/") ? `${path}README.md` : path, anchor };
+  const page = path.endsWith("/") ? `${path}README.md` : path;
+  return { kind: "page", key: pageKeyOf(path) ?? translationOf(page)?.key ?? null, path: page, anchor };
 }
 
 /** The repository path of an image written in the page `from`, or `null` for one that is not a file of

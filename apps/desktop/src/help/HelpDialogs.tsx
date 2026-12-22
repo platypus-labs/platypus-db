@@ -5,7 +5,7 @@ import { workbench } from "../workbench";
 import { changelog, guide, translatedPages } from "./bundled";
 import { openExternal } from "./external";
 import { GuideMarkdown } from "./GuideMarkdown";
-import { changelogSection, type LinkTarget, pageSource, sortedKeys, START_PAGE, titleOf, withTranslations } from "./pages";
+import { changelogSection, type LinkTarget, pageSource, sortedKeys, START_PAGE, titleOf, translationPath, withTranslations } from "./pages";
 import { advance, arrival, back, type Place } from "./trail";
 
 // Loaded at first use, through `open.ts`: import that one, not this module.
@@ -73,6 +73,7 @@ function GuideDialog({ page, anchor, onClose }: { page: string; anchor: string |
     else if (target.kind === "page") go({ page: target.key ?? target.path, anchor: target.anchor });
   };
   const shown = pageSource(pages, here.page);
+  const isTranslated = Object.hasOwn(translated, here.page);
 
   return (
     <div className="modal-backdrop" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
@@ -110,13 +111,13 @@ function GuideDialog({ page, anchor, onClose }: { page: string; anchor: string |
                 </button>
               ))
             )}
-            {lang !== "en" && !Object.hasOwn(translated, here.page) && <p className="muted small guide-language">{t("The guide is written in English.")}</p>}
+            {lang !== "en" && !isTranslated && <p className="muted small guide-language">{t("The guide is written in English.")}</p>}
           </nav>
           <div className="guide-reader" ref={reader} tabIndex={0} data-page={here.page}>
             {"missing" in shown ? (
               <p className="guide-missing">{t("This page is not part of the guide that comes with the app: {path}", { path: shown.missing })}</p>
             ) : (
-              <GuideMarkdown text={shown.text} page={here.page} images={images} onLink={follow} />
+              <GuideMarkdown text={shown.text} page={isTranslated ? translationPath(lang, here.page) : here.page} images={images} onLink={follow} />
             )}
           </div>
         </div>
