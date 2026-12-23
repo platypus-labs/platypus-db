@@ -258,7 +258,7 @@ async function connectsAndRuns(page, vault) {
     assert.equal(state.enabled, false);
     await page.eval(`${treeRow(NAMES[PG])}.querySelector('.twisty').click()`);
   }
-  await page.waitFor(`${treeRow(NAMES[PG])}.getAttribute('aria-expanded') === 'true' && ${treeRow("platypus")} !== undefined || document.querySelector('.modal input[type=password]') !== null`, 30_000);
+  await page.waitFor(`${treeRow(NAMES[PG])}.getAttribute('aria-expanded') === 'true' && ${treeRow("public")} !== undefined || document.querySelector('.modal input[type=password]') !== null`, 30_000);
   assert.equal(await page.eval(`document.querySelector('.modal input[type=password]')`), null, "the saved password was asked again");
   assert.equal(await inv(page, "connection_has_password", { connectionId: PG }), true);
   const opened = await page.eval(`${invokeJs("open_session", { connectionId: LITE, password: null, database: null, side: true })}.then(() => 'ok', e => JSON.stringify(e))`);
