@@ -3,13 +3,15 @@
 // I/O: …" twice in the message; only the statement after it reconnects. PostgreSQL
 // reconnects on the first one.
 // Steps: two SQL Server connections; the victim stores its @@SPID in qa_conn_spid; the other
-// one KILLs it; the victim runs `SELECT 1`.
+// one KILLs it; the victim runs a SELECT.
 // Expected: 1 row (the session is reopened). Actual: Error; the next run works.
+// The victim moved to another database with USE: the reopened session is in that one.
 // Skipped when SQL Server is not running.
 import assert from "node:assert/strict";
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { needsPort, openQueryTab, run, visibleTab } from "../conn-helpers.mjs";
+import { gridTsv } from "../editor-helpers.mjs";
 
 export const skip = needsPort(51433, "SQL Server");
 
@@ -42,6 +44,7 @@ export default async function (page) {
   await run(page, "IF OBJECT_ID('dbo.qa_conn_spid') IS NULL CREATE TABLE dbo.qa_conn_spid (spid INT)");
   await run(page, "DELETE FROM dbo.qa_conn_spid");
   assert.equal(await run(page, "INSERT INTO dbo.qa_conn_spid VALUES (@@SPID)"), "1 row affected");
+  await run(page, "USE tempdb");
 
   await openQueryTab(page, "QA ms killer");
   await run(page, "DECLARE @s NVARCHAR(20) = (SELECT TOP 1 CAST(spid AS NVARCHAR(20)) FROM dbo.qa_conn_spid) EXEC('KILL ' + @s)");
@@ -54,12 +57,15 @@ export default async function (page) {
   await page.sleep(1500);
   let status;
   let text;
+  let here;
   try {
-    status = await run(page, "SELECT 1 AS one");
+    status = await run(page, "SELECT DB_NAME() AS here");
     text = await page.eval(`${visibleTab}.innerText.split('\\n').slice(-4).join(' | ')`);
+    here = await gridTsv(page);
   } finally {
     // Cleanup, again if the drop met the dropped session.
-    if ((await run(page, "DROP TABLE IF EXISTS dbo.qa_conn_spid")) === "Error") await run(page, "DROP TABLE IF EXISTS dbo.qa_conn_spid");
+    if ((await run(page, "DROP TABLE IF EXISTS platypus.dbo.qa_conn_spid")) === "Error") await run(page, "DROP TABLE IF EXISTS platypus.dbo.qa_conn_spid");
   }
   assert.equal(status, "1 row", `the first statement after the session was killed failed: ${text}`);
+  assert.equal(here.trim(), "here\ntempdb", "the reopened session left the database of the USE");
 }
