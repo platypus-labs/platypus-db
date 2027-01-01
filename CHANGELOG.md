@@ -6,6 +6,8 @@ All notable changes to PlatypusDB are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.6.15] - 2027-01-01
+
 ### Added
 
 - **Database selector in the SQL editor** (MySQL, MariaDB): the connection's name in the toolbar
@@ -699,7 +701,8 @@ First release: a desktop SQL client for PostgreSQL, MySQL, MariaDB and SQLite.
 - Dark and light themes, installers for Windows, macOS and Linux, and automatic updates.
 - `platypus` CLI to run queries from the terminal.
 
-[Unreleased]: https://github.com/platypus-labs/platypus-db/compare/v0.6.14...HEAD
+[Unreleased]: https://github.com/platypus-labs/platypus-db/compare/v0.6.15...HEAD
+[0.6.15]: https://github.com/platypus-labs/platypus-db/compare/v0.6.14...v0.6.15
 [0.6.14]: https://github.com/platypus-labs/platypus-db/compare/v0.6.13...v0.6.14
 [0.6.13]: https://github.com/platypus-labs/platypus-db/compare/v0.6.12...v0.6.13
 [0.6.12]: https://github.com/platypus-labs/platypus-db/compare/v0.6.10...v0.6.12
