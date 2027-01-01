@@ -36,6 +36,11 @@ in-app updater reads.
    - macOS: `APPLE_CERTIFICATE` (the `.p12`, base64), `APPLE_CERTIFICATE_PASSWORD`,
      `APPLE_SIGNING_IDENTITY`, and for notarization `APPLE_ID`, `APPLE_PASSWORD`
      (an app-specific password) and `APPLE_TEAM_ID`.
+     Without these the app is signed ad hoc (`signingIdentity: "-"` in `tauri.conf.json`) under
+     its bundle identifier, which the Local Network permission goes by, and the workflow checks
+     that signature. Gatekeeper still warns. An ad hoc signature changes with every build, so macOS
+     may ask for the permission again after an update: on a Mac, test a connection to a server on
+     the local network after a fresh install and after an update.
 
 ## Cutting a release
 
