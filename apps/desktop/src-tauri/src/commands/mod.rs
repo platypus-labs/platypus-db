@@ -143,6 +143,9 @@ struct Session {
     last_used: Arc<Mutex<Instant>>,
     /// A dialog's own session, beside the one the connection's tabs and navigator share.
     side: bool,
+    /// Held while the session reconnects or moves to another database, so that a reconnection
+    /// begun before the move cannot put the session back where it was.
+    changing: Arc<tokio::sync::Mutex<()>>,
 }
 
 impl Session {
@@ -161,6 +164,7 @@ impl Session {
             raw,
             last_used: Arc::new(Mutex::new(Instant::now())),
             side: false,
+            changing: Arc::default(),
         }
     }
 
@@ -344,6 +348,13 @@ impl AppState {
     /// Manual-commit mode carries over; a transaction that was open is lost, which is
     /// reported as an error instead of running the statement outside it.
     async fn live(&self, id: u64) -> CommandResult<Arc<dyn Connection>> {
+        let changing = self.session(id)?.changing;
+        let _turn = changing.lock().await;
+        self.live_in_turn(id).await
+    }
+
+    /// [`Self::live`] for a caller that holds the session's `changing`.
+    async fn live_in_turn(&self, id: u64) -> CommandResult<Arc<dyn Connection>> {
         let session = self.session(id)?;
         let idle = session.idle();
         let alive =

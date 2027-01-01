@@ -3,7 +3,7 @@
 use std::sync::Arc;
 use std::time::SystemTime;
 
-use platypus_core::Error;
+use platypus_core::{DriverKind, Error};
 use platypus_store::{HistoryStatus, NewHistoryEntry};
 use tauri::ipc::{Channel, Response};
 use tauri::{Manager, State};
@@ -38,13 +38,19 @@ pub async fn run_query(
     let before = state.session(session_id)?.conn;
     let conn = state.live(session_id).await?;
     if !Arc::ptr_eq(&before, &conn) {
-        // The statement runs, but not where the user set things up.
+        // The statement runs, but not where the user set things up; the database of a `USE` is
+        // kept (see `switch_database`).
+        let config = state.session(session_id)?.config;
+        let settings = if matches!(config.driver, DriverKind::MySql | DriverKind::SqlServer) {
+            "SET"
+        } else {
+            "SET, USE, search_path"
+        };
         let _ = on_event.send(QueryEvent::Messages {
-            lines: vec![
+            lines: vec![format!(
                 "The connection was lost and has been reopened: the session's settings \
-                 (SET, USE, search_path, temporary tables, variables) are back to their defaults."
-                    .to_owned(),
-            ],
+                 ({settings}, temporary tables, variables) are back to their defaults."
+            )],
         });
     }
     let session = state.session(session_id)?;

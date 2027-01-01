@@ -207,6 +207,58 @@ button.toggled {
   background: var(--active);
 }
 
+/* The chip that opens the list of databases (MySQL). */
+.db-picker {
+  position: relative;
+  display: inline-flex;
+}
+
+.toolbar .db-picker > button.conn-chip {
+  min-height: var(--control-sm);
+  border: 0;
+}
+
+.toolbar .db-picker > button.conn-chip:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.db-picker-pop {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  width: 280px;
+  max-width: calc(100vw - 48px);
+  padding: var(--space-8);
+  background: var(--bg-sidebar);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow);
+}
+
+.db-picker-list {
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.db-picker-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.db-picker-item.at {
+  background: var(--active);
+}
+
 .conn-chip-dot {
   width: 6px;
   height: 6px;

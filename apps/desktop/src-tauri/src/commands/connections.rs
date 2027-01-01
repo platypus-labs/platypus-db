@@ -796,6 +796,10 @@ pub(crate) async fn saved_config(
     };
     if let Some(database) = database {
         config.database = database;
+        // MySQL's default schema is a database: it would take the session away from this one.
+        if config.driver == DriverKind::MySql {
+            config.init.schema = None;
+        }
     }
     Ok(SavedConfig {
         config,

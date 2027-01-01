@@ -455,6 +455,9 @@ const pt: Record<string, string> = {
   "Opens the SQL that puts the rows back as they were": "Abre o SQL que deixa as linhas como estavam",
   "Undo script": "Script para desfazer",
   "Ctrl+Enter statement · Alt+X script": "Ctrl+Enter instrução · Alt+X script",
+  "Select database": "Selecionar banco de dados",
+  "Filter databases…": "Filtrar bancos de dados…",
+  "Change the database of this tab": "Mudar o banco de dados desta aba",
   "Statements run here": "As instruções são executadas aqui",
   // Results and the data grid
   "(empty)": "(vazio)",

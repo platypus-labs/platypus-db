@@ -3044,6 +3044,9 @@ export const api = {
   objectProperties: (sessionId: number, object: ObjectTarget) =>
     invoke<Property[]>("object_properties", { sessionId, object }),
   listDatabases: (sessionId: number) => invoke<string[]>("list_databases", { sessionId }),
+  /** Moves the session to another database (MySQL, SQL Server) and keeps it there when it
+   *  reconnects. `ran`: a `USE` the user ran already moved it. */
+  switchDatabase: (sessionId: number, database: string, ran = false) => invoke<void>("switch_database", { sessionId, database, ran }),
   /** Runs DDL or DML whose result is not shown; the affected rows when reported. */
   executeStatement: (sessionId: number, sql: string) => invoke<number | null>("execute_statement", { sessionId, sql }),
   /** `null` when the dialect has no such statement for the object. */
