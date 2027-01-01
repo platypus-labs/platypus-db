@@ -90,7 +90,9 @@ jobs:
           $json.bundle.windows | Add-Member -Force timestampUrl "http://timestamp.digicert.com"
           $json | ConvertTo-Json -Depth 20 | Set-Content $config
       # Tauri signs as soon as APPLE_CERTIFICATE is set, even empty: the variables are set only
-      # when the certificate exists, otherwise the app is left unsigned.
+      # when the certificate exists, otherwise the app is signed ad hoc (`signingIdentity` "-" in
+      # the config), which needs no account. Notarization also needs `hardenedRuntime` on, with the
+      # disable-library-validation entitlement: the app loads the drivers it downloads.
       - name: Use the macOS signing certificate
         if: runner.os == 'macOS'
         env:
@@ -101,7 +103,7 @@ jobs:
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
-          if [ -z "$APPLE_CERTIFICATE" ]; then echo "No macOS certificate: the app is not signed"; exit 0; fi
+          if [ -z "$APPLE_CERTIFICATE" ]; then echo "No macOS certificate: the app is signed ad hoc"; exit 0; fi
           for v in APPLE_CERTIFICATE APPLE_CERTIFICATE_PASSWORD APPLE_SIGNING_IDENTITY APPLE_ID APPLE_PASSWORD APPLE_TEAM_ID; do
             if [ -n "${!v}" ]; then printf '%s<<__END__\n%s\n__END__\n' "$v" "${!v}" >> "$GITHUB_ENV"; fi
           done
@@ -120,3 +122,11 @@ jobs:
           # `windows-x86_64` in latest.json points at the NSIS installer, which the app installs by default.
           updaterJsonPreferNsis: true
           args: ${{ matrix.args }}
+      # macOS gives the Local Network permission to the identity in the signature: without the
+      # bundle's own, connections to the LAN are dropped ("No route to host").
+      - name: Check the macOS signature
+        if: runner.os == 'macOS'
+        run: |
+          app=$(find target -path '*/release/bundle/macos/PlatypusDB.app' -maxdepth 6 -print -quit)
+          codesign --verify --deep --strict --verbose=2 "$app"
+          codesign -dv "$app" 2>&1 | tee /dev/stderr | grep -qx 'Identifier=dev.platypusdb.desktop'

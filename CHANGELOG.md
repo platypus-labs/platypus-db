@@ -6,6 +6,26 @@ All notable changes to PlatypusDB are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Database selector in the SQL editor** (MySQL, MariaDB): the connection's name in the toolbar
+  opens a searchable list of the databases and moves only that tab to the one picked
+  ([#7](https://github.com/platypus-labs/platypus-db/issues/7)).
+
+### Fixed
+
+- **macOS**: the app is signed (ad hoc) under its own identifier, so that the Local Network
+  permission should reach it; without that, macOS could drop connections to the local network with "No route to
+  host" ([#6](https://github.com/platypus-labs/platypus-db/issues/6)).
+- After a `USE`, a MySQL or SQL Server tab whose connection dropped reopened in the saved database
+  while the toolbar still showed the other one. It now reopens where it was, and a script that fails
+  after its `USE` updates the toolbar too.
+
+### Security
+
+- SSH tunnels: `russh` 0.65.4 with `rsa` 0.10.0, which fixes the timing leak of RSA private keys
+  known as the Marvin Attack.
+
 ## [0.6.14] - 2026-12-22
 
 ### Added

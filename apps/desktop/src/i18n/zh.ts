@@ -455,6 +455,9 @@ const zh: Record<string, string> = {
   "Opens the SQL that puts the rows back as they were": "打开将这些行恢复原样的 SQL",
   "Undo script": "撤销脚本",
   "Ctrl+Enter statement · Alt+X script": "Ctrl+Enter 运行语句 · Alt+X 运行脚本",
+  "Select database": "选择数据库",
+  "Filter databases…": "筛选数据库…",
+  "Change the database of this tab": "切换此标签页的数据库",
   "Statements run here": "在此运行的语句",
   // Results and the data grid
   "(empty)": "（空）",

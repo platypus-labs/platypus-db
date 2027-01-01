@@ -72,6 +72,7 @@ import { useResultsBeside, useSidePanelsLeft } from "../shell/layout";
 import { TransactionLogDialog } from "../guards/TransactionLogDialog";
 import { openRestore, snapshotBefore } from "../guards/SnapshotsDialog";
 import { emptyLog, noteEnd, noteStatement } from "../guards/txLog";
+import { DatabasePicker } from "./DatabasePicker";
 import { ExportDialog, type ExportSource } from "./ExportDialog";
 import { HealthBadge, useSessionHealth } from "./health";
 import { HistoryPanel } from "./HistoryPanel";
@@ -358,6 +359,8 @@ export function QueryTab({
   const [results, setResults] = useState<Result[]>([]);
   const [activeResult, setActiveResult] = useState(0);
   const [running, setRunning] = useState(false);
+  /** The session is moving to another database: nothing runs until it has. */
+  const switching = useRef(false);
   const shown = results[activeResult];
   /** The SQL field of the shown result; the grid shows its output in place of the result. */
   const resultSql = useResultSql({
@@ -772,10 +775,36 @@ export function QueryTab({
       onChange({ database });
       setSchemaShown(null);
     }
+    // A dropped connection reopens where the `USE` went.
+    if (database !== null && (connection.driver === "mysql" || connection.driver === "sqlserver")) {
+      await api.switchDatabase(sessionId, database, true).catch((e: unknown) => onError(toCommandError(e).message));
+    }
     if (schema) {
       const schemas = await api.listSchemas(sessionId).catch(() => null);
       setSchemaShown(schemas?.find((s) => s.current)?.name ?? null);
     }
+  }
+
+  /** Moves this tab's session to `database`, picked in the toolbar. */
+  async function switchDatabase(database: string) {
+    const sessionId = await ensureSession();
+    if (sessionId === null) return false;
+    // A statement started meanwhile would run in either database.
+    switching.current = true;
+    try {
+      await api.switchDatabase(sessionId, database);
+      onChange({ database });
+      setSchemaShown(null);
+      return true;
+    } finally {
+      switching.current = false;
+    }
+  }
+
+  /** The databases the user may see on the tab's server, and the one its session is in. */
+  async function readDatabases() {
+    const sessionId = await ensureSession();
+    return sessionId === null ? null : api.listSchemas(sessionId);
   }
 
   /** Asks the values of a statement's parameters that this run has not set yet; `null`
@@ -874,7 +903,7 @@ export function QueryTab({
     const history = !auto;
     const keepUndo = keepUndoOnce.current;
     keepUndoOnce.current = false;
-    if (running && !force) return;
+    if ((running && !force) || switching.current) return;
     if (!(await discardEdits())) return;
     const append = mode === "append";
     let planned: Planned[];
@@ -917,6 +946,7 @@ export function QueryTab({
       newResult(p.sql, p.offset, { kind: first ? "running" : "pending" }, limit);
     // `queue` grows when an `@include` adds a file's statements after itself.
     const queue = [...planned];
+    const succeeded: Planned[] = [];
     const own = queue.map((p, i) => resultOf(p, i === 0));
     const base = append ? results.length : replaced ? Math.max(0, results.indexOf(replaced)) : 0;
     // A copy: React runs the update later, when `own` may have grown with the results an
@@ -1081,6 +1111,7 @@ export function QueryTab({
         }
       }
       if (token !== runToken.current) return;
+      if (status.kind !== "error" && status.kind !== "skipped") succeeded.push({ ...p, sql });
       // The result the statement's last status belongs to: its last one when it had several.
       const last = seen.resultId ?? result.id;
       // runOne reports the statuses of a job; commands, exports and cancelled ones are set here.
@@ -1129,7 +1160,8 @@ export function QueryTab({
     }
     setHistoryVersion((v) => v + 1);
     await refreshTx(sessionId);
-    if (!auto && failed === null) await followContext(sessionId, queue);
+    // A script that failed after its `USE` left the session there all the same.
+    if (!auto) await followContext(sessionId, succeeded);
   }
   /** Runs the selection, or the whole editor, with the database's command-line client. */
   async function runCli() {
@@ -1888,7 +1920,17 @@ export function QueryTab({
             </button>
           )}
           <span className="divider" />
-          <ConnectionChip connection={connection} database={tab.database ?? null} schema={schemaShown ?? catalog?.default_schema ?? null} />
+          {connection.driver === "mysql" && !tab.table ? (
+            <DatabasePicker
+              connection={connection}
+              database={tab.database ?? catalog?.default_schema ?? (connection.database || null)}
+              disabled={running || readingRows}
+              read={readDatabases}
+              onPick={switchDatabase}
+            />
+          ) : (
+            <ConnectionChip connection={connection} database={tab.database ?? null} schema={schemaShown ?? catalog?.default_schema ?? null} />
+          )}
           <button
             className={connection.read_only ? "toggled" : ""}
             onClick={() => onChange({ readOnly: !tab.readOnly })}

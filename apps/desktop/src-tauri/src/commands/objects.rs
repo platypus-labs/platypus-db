@@ -2,13 +2,15 @@
 //! and the statements that change objects (drop, rename, truncate).
 
 use futures::TryStreamExt;
-use platypus_core::{DriverKind, ExecOptions, ExecResult, ObjectKind, ObjectRef, Property};
+use platypus_core::{
+    DriverKind, ExecOptions, ExecResult, ObjectKind, ObjectRef, Property, unsupported,
+};
 use platypus_plugins::QueryStatus;
 use platypus_sql::{Dialect, ObjectName};
 use serde::{Deserialize, Serialize};
 use tauri::State;
 
-use super::{AppState, one_off, plugins};
+use super::{AppState, lock, one_off, plugins};
 use crate::error::CommandResult;
 
 /// An object as the UI identifies it.
@@ -86,6 +88,38 @@ pub async fn list_databases(
 ) -> CommandResult<Vec<String>> {
     let conn = state.live(session_id).await?;
     Ok(conn.databases().await?)
+}
+
+/// Moves a tab's session to another database of the server with `USE` (MySQL, SQL Server), and
+/// remembers it, so that a dropped connection reopens there and not on the saved database.
+/// `ran` when the user's own `USE` already moved it. It changes no data, so it runs on
+/// read-only connections, and inside an open transaction without ending it.
+#[tauri::command]
+pub async fn switch_database(
+    state: State<'_, AppState>,
+    session_id: u64,
+    database: String,
+    ran: bool,
+) -> CommandResult<()> {
+    let session = state.session(session_id)?;
+    let driver = session.config.driver;
+    if !matches!(driver, DriverKind::MySql | DriverKind::SqlServer) {
+        return Err(unsupported("switching databases").into());
+    }
+    let _turn = session.changing.lock().await;
+    if !ran {
+        let sql = format!("USE {}", Dialect::from(driver).quote_ident(&database));
+        let conn = state.live_in_turn(session_id).await?;
+        conn.execute(&sql, &ExecOptions::default()).await?;
+    }
+    if let Some(session) = lock(&state.sessions).get_mut(&session_id) {
+        session.config.database = database;
+        // MySQL's default schema is a database, which a reconnection would go back to.
+        if driver == DriverKind::MySql {
+            session.config.init.schema = None;
+        }
+    }
+    Ok(())
 }
 
 /// Runs a statement that returns nothing worth showing (DDL from the navigator), reading

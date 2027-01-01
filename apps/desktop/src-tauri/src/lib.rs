@@ -635,6 +635,7 @@ fn handlers() -> impl Fn(tauri::ipc::Invoke) -> bool + Send + Sync + 'static {
         commands::objects::objects_ddl,
         commands::objects::object_properties,
         commands::objects::list_databases,
+        commands::objects::switch_database,
         commands::objects::execute_statement,
         commands::objects::generate_sql,
         commands::objects::dialect_support,

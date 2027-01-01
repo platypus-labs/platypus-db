@@ -248,6 +248,9 @@ to the package manager.
   (SELECT, INSERT, UPDATE…). The results panel opens with the first run: until then, and on a
   DDL, the editor takes the whole tab. Errors are pointed out in the text, and the error panel
   gives their line and column with *Go to the error*.
+- On MySQL and MariaDB, the connection's name in the toolbar opens a **searchable list of the
+  databases** and moves only this tab to the one picked, keeping its text and results; a `USE`
+  you run updates it too. If the connection drops, the tab reopens in the same database.
 - **Completion** of keywords, tables, columns and built-in functions with their signature. The
   columns offered are those of the tables the statement under the cursor reads (even when FROM
   comes later), and `alias.` completes the columns of a table, a CTE or a subquery. A column
