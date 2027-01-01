@@ -50,6 +50,10 @@
         "role": "Editor"
       }
     ],
+    "macOS": {
+      "signingIdentity": "-",
+      "hardenedRuntime": false
+    },
     "windows": {
       "nsis": {
         "installMode": "currentUser",
